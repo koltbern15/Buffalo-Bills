@@ -617,18 +617,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4831989.png"
         },
         {
-          "id": "4682749",
-          "name": "Kani Walker",
-          "jersey": "41",
-          "position": "CB",
-          "age": 23,
-          "height": "6' 2\"",
-          "weight": "204 lbs",
-          "experience": 0,
-          "college": "Arkansas",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682749.png"
-        },
-        {
           "id": "3042717",
           "name": "Tre'Davious White",
           "jersey": "27",
@@ -895,6 +883,18 @@
           "experience": 7,
           "college": "Iowa",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240575.png"
+        },
+        {
+          "id": "4682749",
+          "name": "Kani Walker",
+          "jersey": "41",
+          "position": "CB",
+          "age": 23,
+          "height": "6' 2\"",
+          "weight": "204 lbs",
+          "experience": 0,
+          "college": "Arkansas",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682749.png"
         }
       ]
     }
