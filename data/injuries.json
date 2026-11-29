@@ -3,6 +3,26 @@
     {
       "status": "Active",
       "type": "active",
+      "date": "2026-11-29T18:18Z",
+      "athlete": {
+        "name": "Greg Rousseau",
+        "position": "LB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
+      }
+    },
+    {
+      "status": "Active",
+      "type": "active",
+      "date": "2026-11-29T18:12Z",
+      "athlete": {
+        "name": "Amani Hooker",
+        "position": "S",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036134.png"
+      }
+    },
+    {
+      "status": "Active",
+      "type": "active",
       "date": "2026-11-28T05:09Z",
       "athlete": {
         "name": "Keleki Latu",
@@ -219,16 +239,6 @@
     {
       "status": "Active",
       "type": "active",
-      "date": "2026-11-25T00:57Z",
-      "athlete": {
-        "name": "Greg Rousseau",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
-      }
-    },
-    {
-      "status": "Active",
-      "type": "active",
       "date": "2026-11-24T22:37Z",
       "athlete": {
         "name": "Spencer Brown",
@@ -244,16 +254,6 @@
         "name": "Damar Hamlin",
         "position": "S",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036060.png"
-      }
-    },
-    {
-      "status": "Active",
-      "type": "active",
-      "date": "2026-11-24T03:39Z",
-      "athlete": {
-        "name": "Amani Hooker",
-        "position": "S",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036134.png"
       }
     },
     {
