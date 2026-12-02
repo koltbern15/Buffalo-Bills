@@ -170,8 +170,8 @@
     {
       "competitions": [
         {
-          "attendance": 60223,
-          "boxscoreAvailable": true,
+          "attendance": 0,
+          "boxscoreAvailable": false,
           "broadcasts": [
             {
               "lang": "en",
@@ -180,7 +180,7 @@
                 "type": "National"
               },
               "media": {
-                "shortName": "NBC"
+                "shortName": "CBS"
               },
               "partnered": false,
               "region": "us",
@@ -196,39 +196,330 @@
                 "current": 99
               },
               "homeAway": "home",
-              "id": "2",
+              "id": "17",
               "order": 0,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "10-1",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "5-1",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "5-0",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "13",
-                "value": 13
+              "team": {
+                "abbreviation": "NE",
+                "displayName": "New England Patriots",
+                "id": "17",
+                "links": [
+                  {
+                    "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots",
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Clubhouse"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/ne/new-england-patriots",
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Roster"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=roster",
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Roster"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/ne/new-england-patriots",
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Statistics"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=stats",
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Statistics"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/ne",
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Schedule"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=scores",
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Schedule"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/photos/_/name/ne",
+                    "rel": [
+                      "photos",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "photos"
+                  },
+                  {
+                    "href": "https://www.vividseats.com/new-england-patriots-tickets--sports-nfl-football/performer/592?wsUser=717",
+                    "rel": [
+                      "tickets",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Tickets"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/draft/teams/_/name/ne/new-england-patriots",
+                    "rel": [
+                      "draftpicks",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Draft Picks"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/transactions/_/name/ne",
+                    "rel": [
+                      "transactions",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Transactions"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/injuries/_/name/ne",
+                    "rel": [
+                      "injuries",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Injuries"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/depth/_/name/ne",
+                    "rel": [
+                      "depthchart",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Depth Chart"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=depthchart",
+                    "rel": [
+                      "depthchart",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Depth Chart"
+                  }
+                ],
+                "location": "New England",
+                "logos": [
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+                    "rel": [
+                      "full",
+                      "default"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
+                    "rel": [
+                      "full",
+                      "dark"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+                    "rel": [
+                      "full",
+                      "scoreboard"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+                    "rel": [
+                      "full",
+                      "scoreboard",
+                      "dark"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/grayscale.png",
+                    "rel": [
+                      "full",
+                      "grayscale"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_white_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_white_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_black_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_black_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_primary_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_primary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_secondary_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_secondary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_black.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_black"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_white.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_white"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_white_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_white_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_black_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_black_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_primary_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_primary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_secondary_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_secondary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_black.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_black"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_white.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_white"
+                    ],
+                    "width": 4096
+                  }
+                ],
+                "nickname": "Patriots",
+                "shortDisplayName": "Patriots"
               },
+              "type": "team"
+            },
+            {
+              "curatedRank": {
+                "current": 99
+              },
+              "homeAway": "away",
+              "id": "2",
+              "order": 1,
               "team": {
                 "abbreviation": "BUF",
                 "displayName": "Buffalo Bills",
@@ -542,384 +833,58 @@
                 "nickname": "Bills",
                 "shortDisplayName": "Bills"
               },
-              "type": "team",
-              "winner": true
-            },
-            {
-              "curatedRank": {
-                "current": 99
-              },
-              "homeAway": "away",
-              "id": "12",
-              "order": 1,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "8-3",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "5-0",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "3-3",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "10",
-                "value": 10
-              },
-              "team": {
-                "abbreviation": "KC",
-                "displayName": "Kansas City Chiefs",
-                "id": "12",
-                "links": [
-                  {
-                    "href": "https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs",
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Clubhouse"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/kc/kansas-city-chiefs",
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Roster"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:12&section=roster",
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Roster"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/kc/kansas-city-chiefs",
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Statistics"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:12&section=stats",
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Statistics"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/kc",
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Schedule"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:12&section=scores",
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Schedule"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/photos/_/name/kc",
-                    "rel": [
-                      "photos",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "photos"
-                  },
-                  {
-                    "href": "https://www.vividseats.com/kansas-city-chiefs-tickets--sports-nfl-football/performer/427?wsUser=717",
-                    "rel": [
-                      "tickets",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Tickets"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/draft/teams/_/name/kc/kansas-city-chiefs",
-                    "rel": [
-                      "draftpicks",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Draft Picks"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/transactions/_/name/kc",
-                    "rel": [
-                      "transactions",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Transactions"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/injuries/_/name/kc",
-                    "rel": [
-                      "injuries",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Injuries"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/depth/_/name/kc",
-                    "rel": [
-                      "depthchart",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Depth Chart"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:12&section=depthchart",
-                    "rel": [
-                      "depthchart",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Depth Chart"
-                  }
-                ],
-                "location": "Kansas City",
-                "logos": [
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-                    "rel": [
-                      "full",
-                      "default"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/kc.png",
-                    "rel": [
-                      "full",
-                      "dark"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-                    "rel": [
-                      "full",
-                      "scoreboard"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/kc.png",
-                    "rel": [
-                      "full",
-                      "scoreboard",
-                      "dark"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/grayscale.png",
-                    "rel": [
-                      "full",
-                      "grayscale"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_on_white_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_white_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_on_black_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_black_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_on_primary_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_primary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_on_secondary_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_secondary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_black.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_black"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/primary_logo_white.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_white"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_on_white_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_white_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_on_black_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_black_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_on_primary_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_primary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_on_secondary_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_secondary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_black.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_black"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/f68f2343-8ceb-7a02-740d-af6338be21d2/logos/secondary_logo_white.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_white"
-                    ],
-                    "width": 4096
-                  }
-                ],
-                "nickname": "Chiefs",
-                "shortDisplayName": "Chiefs"
-              },
-              "type": "team",
-              "winner": false
+              "type": "team"
             }
           ],
-          "date": "2026-11-27T01:20Z",
-          "id": "401873082",
+          "date": "2026-12-06T21:25Z",
+          "id": "401873105",
           "neutralSite": false,
           "notes": [],
           "status": {
             "clock": 0,
             "displayClock": "0:00",
             "isTBDFlex": false,
-            "period": 4,
+            "period": 0,
             "type": {
-              "completed": true,
-              "description": "Final",
-              "detail": "Final",
-              "id": "3",
-              "name": "STATUS_FINAL",
-              "shortDetail": "Final",
-              "state": "post"
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Sun, December 6th at 4:25 PM EST",
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "shortDetail": "12/6 - 4:25 PM EST",
+              "state": "pre"
             }
           },
-          "ticketsAvailable": false,
+          "tickets": [
+            {
+              "description": "Buffalo Bills at New England Patriots",
+              "id": "6492590",
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/new-england-patriots-tickets-foxborough-gillette-stadium-3-1-2027/production/6492590?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "event"
+                  ]
+                },
+                {
+                  "href": "https://www.vividseats.com/gillette-stadium-tickets/venue/2429?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "venue"
+                  ]
+                }
+              ],
+              "maxPrice": 82751,
+              "numberAvailable": 1895,
+              "startingPrice": 159,
+              "summary": "Tickets as low as $159",
+              "totalPostings": 701
+            }
+          ],
+          "ticketsAvailable": true,
           "timeValid": true,
           "type": {
             "abbreviation": "STD",
@@ -930,20 +895,20 @@
           },
           "venue": {
             "address": {
-              "city": "Orchard Park",
+              "city": "Foxborough",
               "country": "USA",
-              "state": "NY",
-              "zipCode": "14127"
+              "state": "MA",
+              "zipCode": "02035"
             },
-            "fullName": "Highmark Stadium"
+            "fullName": "Gillette Stadium"
           }
         }
       ],
-      "date": "2026-11-27T01:20Z",
-      "id": "401873082",
+      "date": "2026-12-06T21:25Z",
+      "id": "401873105",
       "links": [
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -956,7 +921,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873082",
+          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873105",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -970,7 +935,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873082",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873105",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -983,126 +948,7 @@
           "text": "Now"
         },
         {
-          "href": "https://www.espn.com/nfl/matchup?gameId=401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "teamstats",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Team Stats",
-          "text": "Team Stats"
-        },
-        {
-          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "http://m.espn.com/nfl/gamecast?gameId=401873082&action=summary",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "mobile",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "https://www.espn.com/nfl/recap?gameId=401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Recap",
-          "text": "Recap"
-        },
-        {
-          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "pbp",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Play-by-Play",
-          "text": "Play-by-Play"
-        },
-        {
-          "href": "https://www.espn.com/nfl/video?gameId=401873082",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "videos",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Videos",
-          "text": "Videos"
-        },
-        {
-          "href": "https://www.espn.com/nfl/odds/_/gameId/401873082",
+          "href": "https://www.espn.com/nfl/odds/_/gameId/401873105",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1115,7 +961,7 @@
           "text": "Odds"
         },
         {
-          "href": "https://m.espn.com/nfl/odds/_/gameId/401873082",
+          "href": "https://m.espn.com/nfl/odds/_/gameId/401873105",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1128,7 +974,7 @@
           "text": "Odds"
         }
       ],
-      "name": "Kansas City Chiefs at Buffalo Bills",
+      "name": "Buffalo Bills at New England Patriots",
       "season": {
         "displayName": "2026",
         "year": 2026
@@ -1139,11 +985,11 @@
         "name": "Regular Season",
         "type": 2
       },
-      "shortName": "KC @ BUF",
+      "shortName": "BUF @ NE",
       "timeValid": true,
       "week": {
-        "number": 12,
-        "text": "Week 12"
+        "number": 13,
+        "text": "Week 13"
       }
     }
   ]

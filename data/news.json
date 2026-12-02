@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-01T21:11:45Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "published": "2026-12-01T19:40:15Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+      "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
+      "description": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
+      "published": "2026-12-01T23:11:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
+      "image": "https://a.espncdn.com/photo/2026/1130/nfl_power_rankings_608x342.png",
+      "type": "Story"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+      "description": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+      "published": "2026-12-01T19:23:17Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
       "description": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
       "published": "2026-12-01T00:56:04Z",
@@ -22,22 +54,6 @@
       "published": "2026-11-30T16:25:11Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
       "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-11-30T16:49:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-      "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick, more",
-      "description": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
-      "published": "2026-11-30T11:00:08Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
       "type": "Story"
     },
     {
@@ -123,7 +139,7 @@
     {
       "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in KC",
       "description": "Kansas City traded up for Patrick Mahomes, while Buffalo got a franchise left tackle and several Pro Bowlers.",
-      "published": "2026-11-26T11:00:03Z",
+      "published": "2026-12-01T20:24:31Z",
       "url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
       "image": "https://a.espncdn.com/photo/2026/1116/nfl_chiefs-bills-trades_16x9.jpg",
       "type": "Story"
@@ -151,14 +167,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50596159/bills-kincaid-benford-5-starters-listed-questionable",
       "image": "https://a.espncdn.com/photo/2024/0722/r1361693_600x400_3-2.jpg",
       "type": "HeadlineNews"
-    },
-    {
-      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "published": "2026-11-24T17:36:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
-      "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
-      "type": "Story"
     },
     {
       "headline": "NFL Power Rankings: Stacking all 32 teams for Week 12, plus extension candidates",
@@ -310,14 +318,6 @@
       "published": "2026-11-17T20:45:39Z",
       "url": "https://www.espn.com/nfl/story/_/id/50503226/nfl-power-rankings-week-11-non-quarterback-mvps-midseason",
       "image": "https://a.espncdn.com/photo/2026/1116/nfl_power_rankings_608x342.png",
-      "type": "Story"
-    },
-    {
-      "headline": "Kyle Hamilton rocks Christmas sweater ahead of 'MNF,' leads NFL Week 10 arrivals",
-      "description": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "published": "2026-11-16T23:53:27Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50465223/nfl-week-10-fashionable-arrivals",
-      "image": "https://a.espncdn.com/photo/2026/1116/r1746900_545x307_16-9.png",
       "type": "Story"
     }
   ]
