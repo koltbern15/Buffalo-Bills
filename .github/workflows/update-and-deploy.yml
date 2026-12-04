@@ -1,0 +1,73 @@
+name: Update data & deploy
+
+# One run = fetch fresh data, commit it, publish the site.
+#
+# This used to be two workflows (fetch every 15 min, deploy every 30 min).
+# GitHub runs scheduled workflows on a best-effort basis and was starting each
+# one only a couple of times a day, so a fresh snapshot then waited hours more
+# for the separately-scheduled deploy. Doing both in the same run means every
+# refresh that GitHub does start goes live straight away.
+on:
+  schedule:
+    - cron: '*/15 * * * *' # best effort; GitHub may run it far less often
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - name: Fetch latest data
+        run: node scripts/fetch-data.js
+
+      - name: Commit if changed
+        run: |
+          git config user.name "bills-data-bot"
+          git config user.email "actions@github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "chore(data): refresh Bills data snapshot"
+            # main may have moved while we were fetching
+            git pull --rebase origin main
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: '.'
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # Pages occasionally answers "Deployment failed, try again later".
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
