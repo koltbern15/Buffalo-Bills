@@ -30,12 +30,13 @@ during games, and **❄️ Bills weather alerts** for snow / wind / cold.
 Two layers, so the page is always fresh:
 
 1. **In your browser** — `assets/js/app.js` re-reads the data snapshots every
-   minute, and during a live game polls ESPN directly every 20s for
-   instant scores + win probability.
-2. **The cron robot** — `.github/workflows/update-data.yml` runs
-   `scripts/fetch-data.js` every 15 minutes, pulls fresh data into `data/*.json`,
-   and commits it. So the page is current the moment you open it, even if
-   nobody's had it open.
+   minute. From 15 minutes before kickoff until the game is final it polls
+   ESPN directly every 20s for live scores + win probability, so game day
+   never depends on the snapshots being fresh.
+2. **The cron robot** — `.github/workflows/update-and-deploy.yml` runs
+   `scripts/fetch-data.js`, commits the fresh `data/*.json`, and publishes the
+   site, all in one run. It asks for every 15 minutes, but GitHub treats
+   schedules as best effort and in practice starts it a few times a day.
 
 ### Data sources (all free, no keys)
 - **ESPN public API** — team, schedule, scoreboard, summary (win probability),
@@ -54,13 +55,13 @@ Two layers, so the page is always fresh:
 
 ## Setup notes
 
-- The deploy workflow uses `configure-pages` with `enablement: true`, so it
-  **turns Pages on by itself** — no manual Settings toggle needed.
-- The `Update Bills data` workflow commits fresh snapshots to `main` every 15
-  minutes (wired with `permissions: contents: write`).
-- Because the data-bot commits with the Actions token (which by design does
-  **not** re-trigger workflows), `Deploy to GitHub Pages` also runs on a
-  schedule so the deployed `data/*.json` stays current.
+- Pages must be set to **Settings → Pages → Source: GitHub Actions** (already
+  done for this repo).
+- `Update data & deploy` runs on its schedule, on every push to `main`, and
+  on demand from the Actions tab (**Run workflow**). It deploys in the same run
+  because commits made with the Actions token don't trigger other workflows.
+- If a Pages deploy hits GitHub's transient "Deployment failed, try again
+  later", the workflow waits 30s and retries once.
 
 ## Run / develop locally
 
@@ -89,7 +90,7 @@ assets/js/util.js          # DOM + formatting helpers
 assets/js/app.js           # data loading, router, hero, all 8 tab renderers
 scripts/fetch-data.js      # the cron data fetcher (Node)
 data/*.json                # committed snapshots (auto-refreshed)
-.github/workflows/         # update-data (cron) + deploy-pages
+.github/workflows/         # update-and-deploy (fetch → commit → publish)
 ```
 
 Go Bills. 🦬

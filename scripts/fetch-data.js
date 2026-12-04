@@ -92,6 +92,15 @@ async function task(label, fn) {
   }
 }
 
+// ESPN sends scores as a plain string on the scoreboard but as
+// { value, displayValue } on the team schedule. Normalize to a number.
+function scoreValue(s) {
+  if (s == null || s === '') return null;
+  if (typeof s === 'object') s = s.value != null ? s.value : s.displayValue;
+  const n = Number(s);
+  return Number.isFinite(n) ? n : null;
+}
+
 // ---- individual sources -------------------------------------------------
 
 async function fetchTeam() {
@@ -131,7 +140,7 @@ async function fetchSchedule() {
       opponent: them.team
         ? { abbr: them.team.abbreviation, name: them.team.displayName, logo: (them.team.logos && them.team.logos[0] && them.team.logos[0].href) || `https://a.espncdn.com/i/teamlogos/nfl/500/${(them.team.abbreviation || '').toLowerCase()}.png` }
         : null,
-      score: { us: us.score || null, them: them.score || null },
+      score: { us: scoreValue(us.score), them: scoreValue(them.score) },
       result: us.winner === true ? 'W' : them.winner === true ? 'L' : null,
       homeAbbr: home.team && home.team.abbreviation,
       awayAbbr: away.team && away.team.abbreviation,
@@ -271,6 +280,8 @@ async function fetchInjuries() {
   for (const s of settled) {
     if (s.status !== 'fulfilled') continue;
     const inj = s.value;
+    // ESPN keeps players on this list after they're cleared; skip those.
+    if (/^active$/i.test(inj.status || '')) continue;
     let athlete = null;
     if (inj.athlete && inj.athlete.$ref) {
       try {
