@@ -1,6 +1,70 @@
 {
   "articles": [
     {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-04T04:41:29Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+      "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-04T02:09:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755333_404x227_16-9.png",
+      "type": "Story"
+    },
+    {
+      "headline": "Bills DB Davison Igbinosun breaks down use of matching glove color",
+      "description": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
+      "published": "2026-12-04T00:48:29Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Patriots expecting to get Josh Allen’s best when division-leading Bills visit New England",
+      "description": "— Mike Vrabel doesn’t mind that his team will be a heavy underdog Sunday when New England hosts division rival ",
+      "published": "2026-12-03T22:41:45Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873105",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1",
+      "type": "Preview"
+    },
+    {
+      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+      "description": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+      "published": "2026-12-03T16:27:32Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754852_590x332_16-9.png",
+      "type": "Story"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-03T16:00:17Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
+      "description": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+      "published": "2026-12-03T18:19:28Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1754517_2_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-03T16:50:22Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "Bills draw inspiration from Tiger Woods",
       "description": "Nick Suss reports on Joe Brady and the Bills being inspired by Tiger Woods.",
       "published": "2026-12-03T00:05:14Z",
@@ -14,14 +78,6 @@
       "published": "2026-12-02T19:58:42Z",
       "url": "https://www.espn.com/fantasy/football/story/_/id/50664841/nfl-survivor-week-13-survivor-pool-strategy-advice-picks",
       "image": "https://a.espncdn.com/photo/2026/1202/r1754522_1296x729_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-01T21:11:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-      "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
       "type": "Story"
     },
     {
@@ -54,22 +110,6 @@
       "published": "2026-12-01T00:56:04Z",
       "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals",
       "image": "https://a.espncdn.com/photo/2026/1201/r1753816_608x342_16-9.png",
-      "type": "Story"
-    },
-    {
-      "headline": "Why has Josh Allen been struggling lately?",
-      "description": "Nick Suss reports on Josh Allen's struggles and what the Bills need to do for him to turn it around.",
-      "published": "2026-11-30T21:07:08Z",
-      "url": "https://www.espn.com/video/clip/_/id/50647281/why-josh-allen-struggling-lately",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1130/dm_261130_Why_has_Josh_Allen_been_struggling_lately/dm_261130_Why_has_Josh_Allen_been_struggling_lately.jpg",
-      "type": "Media"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
-      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-11-30T16:25:11Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
       "type": "Story"
     },
     {
@@ -278,46 +318,6 @@
       "published": "2026-11-20T20:13:57Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
       "image": "https://a.espncdn.com/photo/2026/1116/r1746635_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 11 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "description": "Joe Burrow vs. Jayden Daniels? Fernando Mendoza vs. Bo Nix? There are 12 more games in Week 11, and we have picks, predictions and more for all of them.",
-      "published": "2026-11-20T18:48:27Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50522208/week-11-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2025/0819/r1533632_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Bills get chance to feast on another backup QB with Kyle McCord and Miami Dolphins up next",
-      "description": "— Ed Oliver bristled at the notion of the Bills’ defensive turnaround being the result of Buffalo spending the past three weeks feasting on backup...",
-      "published": "2026-11-19T22:24:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873070",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873070.png?templateId=espn.applewatch.awayhome.1",
-      "type": "Preview"
-    },
-    {
-      "headline": "Whether it's against backup QBs or not, the Bills' defense is rolling",
-      "description": "Buffalo will face another backup QB in Week 11 with Kyle McCord set to start in place of Malik Willis for the Dolphins.",
-      "published": "2026-11-19T17:33:20Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50531689/bills-defense-backup-qbs-amani-hooker",
-      "image": "https://a.espncdn.com/photo/2026/1119/r1748136_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Midseason reports on every NFL team's offensive coordinator, playcaller",
-      "description": "Here's the good and the bad for each offensive coordinator or playcaller through Week 10, plus keys to their success the rest of the way.",
-      "published": "2026-11-19T17:37:25Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50520404/nfl-offensive-coordinators-playcallers-midseason-report",
-      "image": "https://a.espncdn.com/photo/2026/1118/32_for_32_midseason_look_608x342.png",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL survivor power rankings: Why this is the week to use the Bills or the Texans",
-      "description": "ESPN NFL survivor pool strategy, predictions and ranking the top six options for Week 11.",
-      "published": "2026-11-18T19:26:57Z",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50520032/nfl-survivor-week-11-survivor-pool-strategy-advice-picks",
-      "image": "https://a.espncdn.com/photo/2026/1118/r1747739_1296x729_16-9.jpg",
       "type": "Story"
     }
   ]

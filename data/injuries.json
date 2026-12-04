@@ -3,6 +3,17 @@
     {
       "status": "Questionable",
       "type": "questionable",
+      "detail": "Illness",
+      "date": "2026-12-03T20:03Z",
+      "athlete": {
+        "name": "James Cook III",
+        "position": "RB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png"
+      }
+    },
+    {
+      "status": "Questionable",
+      "type": "questionable",
       "detail": "Shoulder",
       "date": "2026-12-03T01:38Z",
       "athlete": {
@@ -211,16 +222,6 @@
         "name": "Josh Allen",
         "position": "QB",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
-      }
-    },
-    {
-      "status": "Active",
-      "type": "active",
-      "date": "2026-11-27T04:49Z",
-      "athlete": {
-        "name": "James Cook III",
-        "position": "RB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png"
       }
     },
     {
@@ -468,7 +469,7 @@
     {
       "status": "Injured Reserve",
       "type": "Injured Reserve",
-      "detail": "Undisclosed",
+      "detail": "Neck",
       "date": "2026-09-08T20:42Z",
       "athlete": {
         "name": "Zane Durant",
