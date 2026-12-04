@@ -1,10 +1,9 @@
 {
   "injuries": [
     {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Illness",
-      "date": "2026-12-03T20:03Z",
+      "status": "Active",
+      "type": "active",
+      "date": "2026-12-04T19:50Z",
       "athlete": {
         "name": "James Cook III",
         "position": "RB",
