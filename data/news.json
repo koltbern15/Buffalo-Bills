@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+      "published": "2026-12-05T11:34:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+      "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+      "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+      "published": "2026-12-05T11:00:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
+      "image": "https://a.espncdn.com/photo/2026/1204/r1755513_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
       "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "published": "2026-12-04T19:43:09Z",
@@ -35,7 +51,7 @@
     {
       "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "description": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-04T16:04:23Z",
+      "published": "2026-12-05T06:05:36Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
       "image": "https://a.espncdn.com/photo/2026/1204/r1755351_608x342_16-9.jpg",
       "type": "Story"
@@ -303,22 +319,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50566642/joe-brady-better-bills-win-vs-dolphins",
       "image": "https://a.espncdn.com/photo/2026/1122/r1749876_600x600_1-1.jpg",
       "type": "HeadlineNews"
-    },
-    {
-      "headline": "Bills' defense feasts in 26-9 win over injury-depleted Dolphins",
-      "description": "— Stingy as Buffalo has been while not allowing a touchdown over the past 15-plus quarters, defensive tackle Deone Walker remains unsatisfied.",
-      "published": "2026-11-22T23:30:32Z",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873070",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873070.png?templateId=espn.applewatch.awayhome.1",
-      "type": "Recap"
-    },
-    {
-      "headline": "NFL Week 11 uniforms: Texans debut Rivalries look, Commanders rock 'Hail Raiser'",
-      "description": "Here's a look at what each NFL team is wearing in Week 11, led by Houston debuting its Rivalries combination.",
-      "published": "2026-11-20T22:49:33Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50514892/nfl-week-11-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1117/commanders-texans-week-11-unis16x9.jpg",
-      "type": "Story"
     }
   ]
 }
