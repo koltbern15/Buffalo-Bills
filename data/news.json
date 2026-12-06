@@ -17,9 +17,9 @@
       "type": "Story"
     },
     {
-      "headline": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+      "headline": "Igbinosun has been one of NFL's best since giving up game winner vs. Patriots",
       "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "published": "2026-12-05T11:00:02Z",
+      "published": "2026-12-05T23:37:21Z",
       "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
       "image": "https://a.espncdn.com/photo/2026/1204/r1755513_608x342_16-9.jpg",
       "type": "Story"
@@ -111,14 +111,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
       "image": "https://a.espncdn.com/photo/2026/0828/nfl_data_viz_garrett_cr_16x9_608x342.jpg",
       "type": "Story"
-    },
-    {
-      "headline": "Bills draw inspiration from Tiger Woods",
-      "description": "Nick Suss reports on Joe Brady and the Bills being inspired by Tiger Woods.",
-      "published": "2026-12-03T00:05:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50669003/bills-draw-inspiration-tiger-woods",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1202/dm_261202_SC4U_16x9_Bills_IA_12-2/dm_261202_SC4U_16x9_Bills_IA_12-2.jpg",
-      "type": "Media"
     },
     {
       "headline": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills",
@@ -319,6 +311,14 @@
       "url": "https://www.espn.com/nfl/story/_/id/50566642/joe-brady-better-bills-win-vs-dolphins",
       "image": "https://a.espncdn.com/photo/2026/1122/r1749876_600x600_1-1.jpg",
       "type": "HeadlineNews"
+    },
+    {
+      "headline": "Bills' defense feasts in 26-9 win over injury-depleted Dolphins",
+      "description": "— Stingy as Buffalo has been while not allowing a touchdown over the past 15-plus quarters, defensive tackle Deone Walker remains unsatisfied.",
+      "published": "2026-11-22T23:30:32Z",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873070",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873070.png?templateId=espn.applewatch.awayhome.1",
+      "type": "Recap"
     }
   ]
 }
