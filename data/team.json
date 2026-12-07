@@ -1063,6 +1063,19 @@
           "text": "Gamecast"
         },
         {
+          "href": "https://www.espn.com/nfl/recap?gameId=401873105",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Recap",
+          "text": "Recap"
+        },
+        {
           "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873105",
           "isExternal": false,
           "isPremium": false,
