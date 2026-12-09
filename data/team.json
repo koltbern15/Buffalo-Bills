@@ -170,8 +170,8 @@
     {
       "competitions": [
         {
-          "attendance": 64628,
-          "boxscoreAvailable": true,
+          "attendance": 0,
+          "boxscoreAvailable": false,
           "broadcasts": [
             {
               "lang": "en",
@@ -180,7 +180,7 @@
                 "type": "National"
               },
               "media": {
-                "shortName": "CBS"
+                "shortName": "NBC"
               },
               "partnered": false,
               "region": "us",
@@ -196,46 +196,15 @@
                 "current": 99
               },
               "homeAway": "home",
-              "id": "17",
+              "id": "9",
               "order": 0,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "7-5",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "4-1",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "3-4",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "26",
-                "value": 26
-              },
               "team": {
-                "abbreviation": "NE",
-                "displayName": "New England Patriots",
-                "id": "17",
+                "abbreviation": "GB",
+                "displayName": "Green Bay Packers",
+                "id": "9",
                 "links": [
                   {
-                    "href": "https://www.espn.com/nfl/team/_/name/ne/new-england-patriots",
+                    "href": "https://www.espn.com/nfl/team/_/name/gb/green-bay-packers",
                     "rel": [
                       "clubhouse",
                       "desktop",
@@ -244,7 +213,7 @@
                     "text": "Clubhouse"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/ne/new-england-patriots",
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/gb/green-bay-packers",
                     "rel": [
                       "roster",
                       "desktop",
@@ -253,7 +222,7 @@
                     "text": "Roster"
                   },
                   {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=roster",
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=roster",
                     "rel": [
                       "roster",
                       "sportscenter",
@@ -263,7 +232,7 @@
                     "text": "Roster"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/ne/new-england-patriots",
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/gb/green-bay-packers",
                     "rel": [
                       "stats",
                       "desktop",
@@ -272,7 +241,7 @@
                     "text": "Statistics"
                   },
                   {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=stats",
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=stats",
                     "rel": [
                       "stats",
                       "sportscenter",
@@ -282,7 +251,7 @@
                     "text": "Statistics"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/ne",
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/gb",
                     "rel": [
                       "schedule",
                       "desktop",
@@ -291,7 +260,7 @@
                     "text": "Schedule"
                   },
                   {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=scores",
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=scores",
                     "rel": [
                       "schedule",
                       "sportscenter",
@@ -301,7 +270,7 @@
                     "text": "Schedule"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/photos/_/name/ne",
+                    "href": "https://www.espn.com/nfl/team/photos/_/name/gb",
                     "rel": [
                       "photos",
                       "desktop",
@@ -310,7 +279,7 @@
                     "text": "photos"
                   },
                   {
-                    "href": "https://www.vividseats.com/new-england-patriots-tickets--sports-nfl-football/performer/592?wsUser=717",
+                    "href": "https://www.vividseats.com/green-bay-packers-tickets--sports-nfl-football/performer/339?wsUser=717",
                     "rel": [
                       "tickets",
                       "desktop",
@@ -319,7 +288,7 @@
                     "text": "Tickets"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/draft/teams/_/name/ne/new-england-patriots",
+                    "href": "https://www.espn.com/nfl/draft/teams/_/name/gb/green-bay-packers",
                     "rel": [
                       "draftpicks",
                       "desktop",
@@ -328,7 +297,7 @@
                     "text": "Draft Picks"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/transactions/_/name/ne",
+                    "href": "https://www.espn.com/nfl/team/transactions/_/name/gb",
                     "rel": [
                       "transactions",
                       "desktop",
@@ -337,7 +306,7 @@
                     "text": "Transactions"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/injuries/_/name/ne",
+                    "href": "https://www.espn.com/nfl/team/injuries/_/name/gb",
                     "rel": [
                       "injuries",
                       "desktop",
@@ -346,7 +315,7 @@
                     "text": "Injuries"
                   },
                   {
-                    "href": "https://www.espn.com/nfl/team/depth/_/name/ne",
+                    "href": "https://www.espn.com/nfl/team/depth/_/name/gb",
                     "rel": [
                       "depthchart",
                       "desktop",
@@ -355,7 +324,7 @@
                     "text": "Depth Chart"
                   },
                   {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:17&section=depthchart",
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:9&section=depthchart",
                     "rel": [
                       "depthchart",
                       "sportscenter",
@@ -365,12 +334,12 @@
                     "text": "Depth Chart"
                   }
                 ],
-                "location": "New England",
+                "location": "Green Bay",
                 "logos": [
                   {
                     "alt": "",
                     "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
                     "rel": [
                       "full",
                       "default"
@@ -380,7 +349,7 @@
                   {
                     "alt": "",
                     "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/ne.png",
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/gb.png",
                     "rel": [
                       "full",
                       "dark"
@@ -390,7 +359,7 @@
                   {
                     "alt": "",
                     "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
                     "rel": [
                       "full",
                       "scoreboard"
@@ -400,7 +369,7 @@
                   {
                     "alt": "",
                     "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/ne.png",
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/gb.png",
                     "rel": [
                       "full",
                       "scoreboard",
@@ -411,7 +380,7 @@
                   {
                     "alt": "",
                     "height": 500,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/grayscale.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/grayscale.png",
                     "rel": [
                       "full",
                       "grayscale"
@@ -421,7 +390,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_white_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_on_white_color.png",
                     "rel": [
                       "full",
                       "primary_logo_on_white_color"
@@ -431,7 +400,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_black_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_on_black_color.png",
                     "rel": [
                       "full",
                       "primary_logo_on_black_color"
@@ -441,7 +410,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_primary_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_on_primary_color.png",
                     "rel": [
                       "full",
                       "primary_logo_on_primary_color"
@@ -451,7 +420,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_on_secondary_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_on_secondary_color.png",
                     "rel": [
                       "full",
                       "primary_logo_on_secondary_color"
@@ -461,7 +430,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_black.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_black.png",
                     "rel": [
                       "full",
                       "primary_logo_black"
@@ -471,7 +440,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/primary_logo_white.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/primary_logo_white.png",
                     "rel": [
                       "full",
                       "primary_logo_white"
@@ -481,7 +450,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_white_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_on_white_color.png",
                     "rel": [
                       "full",
                       "secondary_logo_on_white_color"
@@ -491,7 +460,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_black_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_on_black_color.png",
                     "rel": [
                       "full",
                       "secondary_logo_on_black_color"
@@ -501,7 +470,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_primary_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_on_primary_color.png",
                     "rel": [
                       "full",
                       "secondary_logo_on_primary_color"
@@ -511,7 +480,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_on_secondary_color.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_on_secondary_color.png",
                     "rel": [
                       "full",
                       "secondary_logo_on_secondary_color"
@@ -521,7 +490,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_black.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_black.png",
                     "rel": [
                       "full",
                       "secondary_logo_black"
@@ -531,7 +500,7 @@
                   {
                     "alt": "",
                     "height": 4096,
-                    "href": "https://a.espncdn.com/guid/0078f353-fe3e-67ed-a42c-43cca0568e21/logos/secondary_logo_white.png",
+                    "href": "https://a.espncdn.com/guid/06cd3bcf-7a86-53d4-28e7-aa049dd36261/logos/secondary_logo_white.png",
                     "rel": [
                       "full",
                       "secondary_logo_white"
@@ -539,11 +508,10 @@
                     "width": 4096
                   }
                 ],
-                "nickname": "Patriots",
-                "shortDisplayName": "Patriots"
+                "nickname": "Packers",
+                "shortDisplayName": "Packers"
               },
-              "type": "team",
-              "winner": true
+              "type": "team"
             },
             {
               "curatedRank": {
@@ -552,37 +520,6 @@
               "homeAway": "away",
               "id": "2",
               "order": 1,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "10-2",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "5-1",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "5-1",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "24",
-                "value": 24
-              },
               "team": {
                 "abbreviation": "BUF",
                 "displayName": "Buffalo Bills",
@@ -896,30 +833,58 @@
                 "nickname": "Bills",
                 "shortDisplayName": "Bills"
               },
-              "type": "team",
-              "winner": false
+              "type": "team"
             }
           ],
-          "date": "2026-12-06T21:25Z",
-          "id": "401873105",
+          "date": "2026-12-14T01:20Z",
+          "id": "401873122",
           "neutralSite": false,
           "notes": [],
           "status": {
             "clock": 0,
             "displayClock": "0:00",
             "isTBDFlex": false,
-            "period": 4,
+            "period": 0,
             "type": {
-              "completed": true,
-              "description": "Final",
-              "detail": "Final",
-              "id": "3",
-              "name": "STATUS_FINAL",
-              "shortDetail": "Final",
-              "state": "post"
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Sun, December 13th at 8:20 PM EST",
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "shortDetail": "12/13 - 8:20 PM EST",
+              "state": "pre"
             }
           },
-          "ticketsAvailable": false,
+          "tickets": [
+            {
+              "description": "Buffalo Bills at Green Bay Packers (Sunday Night Football)",
+              "id": "6489941",
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/green-bay-packers-tickets-green-bay-lambeau-field-3-5-2026/production/6489941?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "event"
+                  ]
+                },
+                {
+                  "href": "https://www.vividseats.com/lambeau-field-tickets/venue/895?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "venue"
+                  ]
+                }
+              ],
+              "maxPrice": 3197,
+              "numberAvailable": 1353,
+              "startingPrice": 201,
+              "summary": "Tickets as low as $201",
+              "totalPostings": 541
+            }
+          ],
+          "ticketsAvailable": true,
           "timeValid": true,
           "type": {
             "abbreviation": "STD",
@@ -930,20 +895,20 @@
           },
           "venue": {
             "address": {
-              "city": "Foxborough",
+              "city": "Green Bay",
               "country": "USA",
-              "state": "MA",
-              "zipCode": "02035"
+              "state": "WI",
+              "zipCode": "54304"
             },
-            "fullName": "Gillette Stadium"
+            "fullName": "Lambeau Field"
           }
         }
       ],
-      "date": "2026-12-06T21:25Z",
-      "id": "401873105",
+      "date": "2026-12-14T01:20Z",
+      "id": "401873122",
       "links": [
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -956,7 +921,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873105",
+          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873122",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -970,7 +935,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873105",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873122",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -983,126 +948,7 @@
           "text": "Now"
         },
         {
-          "href": "https://www.espn.com/nfl/matchup?gameId=401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "teamstats",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Team Stats",
-          "text": "Team Stats"
-        },
-        {
-          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "http://m.espn.com/nfl/gamecast?gameId=401873105&action=summary",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "mobile",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "https://www.espn.com/nfl/recap?gameId=401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Recap",
-          "text": "Recap"
-        },
-        {
-          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "pbp",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Play-by-Play",
-          "text": "Play-by-Play"
-        },
-        {
-          "href": "https://www.espn.com/nfl/video?gameId=401873105",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "videos",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Videos",
-          "text": "Videos"
-        },
-        {
-          "href": "https://www.espn.com/nfl/odds/_/gameId/401873105",
+          "href": "https://www.espn.com/nfl/odds/_/gameId/401873122",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1115,7 +961,7 @@
           "text": "Odds"
         },
         {
-          "href": "https://m.espn.com/nfl/odds/_/gameId/401873105",
+          "href": "https://m.espn.com/nfl/odds/_/gameId/401873122",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1128,7 +974,7 @@
           "text": "Odds"
         }
       ],
-      "name": "Buffalo Bills at New England Patriots",
+      "name": "Buffalo Bills at Green Bay Packers",
       "season": {
         "displayName": "2026",
         "year": 2026
@@ -1139,11 +985,11 @@
         "name": "Regular Season",
         "type": 2
       },
-      "shortName": "BUF @ NE",
+      "shortName": "BUF @ GB",
       "timeValid": true,
       "week": {
-        "number": 13,
-        "text": "Week 13"
+        "number": 14,
+        "text": "Week 14"
       }
     }
   ]
