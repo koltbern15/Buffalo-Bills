@@ -27,7 +27,7 @@
     {
       "headline": "NFL Power Rankings: Stacking 32 teams for Week 14, plus final stretch X factors",
       "description": "How does every NFL team stack up heading into Week 14? We made our 1-32 list and picked players who could impact how the rest of the season plays out.",
-      "published": "2026-12-08T17:05:42Z",
+      "published": "2026-12-09T01:13:45Z",
       "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
       "image": "https://a.espncdn.com/photo/2026/1207/nfl_power_rankings_608x342.png",
       "type": "Story"
@@ -151,14 +151,6 @@
       "url": "http://www.espn.com/nfl/recap?gameId=401873105",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1",
       "type": "Recap"
-    },
-    {
-      "headline": "Tommy DeVito, Patriots stun Bills 26-24",
-      "description": "Tommy DeVito, Patriots stun Bills 26-24",
-      "published": "2026-12-08T13:15:58Z",
-      "url": "https://www.espn.com/video/clip/_/id/50709363/tommy-devito-patriots-stun-bills-26-24",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.jpg",
-      "type": "Media"
     },
     {
       "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
@@ -319,6 +311,14 @@
       "url": "https://www.espn.com/nfl/story/_/id/50609813/bills-qb-josh-allen-struggles-vs-chiefs-grossest-conditions",
       "image": "https://a.espncdn.com/photo/2026/1127/r1751963_600x400_3-2.jpg",
       "type": "HeadlineNews"
+    },
+    {
+      "headline": "Tyler Bass hits 57-yard field goal as time expires to lift Bills past Chiefs, 13-10",
+      "description": "— After sharing top billing, Buffalo’s Josh Allen and Kansas City’s Patrick Mahomes proved no match for the elements in the latest showdown of...",
+      "published": "2026-11-27T07:25:32Z",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873082",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873082.png?templateId=espn.applewatch.awayhome.1",
+      "type": "Recap"
     }
   ]
 }
