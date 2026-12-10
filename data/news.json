@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "headline": "Josh Allen, Joe Brady defend Bills offense amid struggles",
+      "description": "Nick Suss breaks down the Bills' offensive struggles and whether they can turn things around before the postseason.",
+      "published": "2026-12-10T01:17:11Z",
+      "url": "https://www.espn.com/video/clip/_/id/50736796/josh-allen-joe-brady-defend-bills-offense-amid-struggles",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
+      "description": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
+      "published": "2026-12-09T20:41:51Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
       "description": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
       "published": "2026-12-09T15:53:55Z",
@@ -302,22 +318,6 @@
       "published": "2026-11-27T23:48:52Z",
       "url": "https://www.espn.com/nfl/story/_/id/50599365/nfl-week-12-highlights-touchdowns-plays",
       "image": "https://a.espncdn.com/photo/2026/1127/r1752168_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Thanksgiving NFL football had it all: Comebacks, walk-offs and plenty of points",
-      "description": "Three go-ahead scores in the final minute? Two comebacks from double-digit deficits? And 174 combined points across the three games? Yeah, Thursday was awesome.",
-      "published": "2026-11-27T15:23:37Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50609153/thanksgiving-games-bears-lions-eagles-cowboys-bills-chiefs",
-      "image": "https://a.espncdn.com/photo/2026/1127/r1751950_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 12 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "description": "Seahawks vs. 49ers? Kirk Cousins against Atlanta? There are 12 more games in Week 12, and we have picks, predictions and more for all of them.",
-      "published": "2026-11-28T01:43:38Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2026/1125/r1751058_608x342_16-9.jpg",
       "type": "Story"
     }
   ]
