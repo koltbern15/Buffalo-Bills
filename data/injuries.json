@@ -1,6 +1,17 @@
 {
   "injuries": [
     {
+      "status": "Out",
+      "type": "out",
+      "detail": "Knee",
+      "date": "2026-12-11T19:06Z",
+      "athlete": {
+        "name": "Greg Rousseau",
+        "position": "LB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
+      }
+    },
+    {
       "status": "Active",
       "type": "active",
       "date": "2026-12-10T04:05Z",
@@ -28,17 +39,6 @@
         "name": "T.J. Sanders",
         "position": "DT",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4684527.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Knee",
-      "date": "2026-12-09T20:40Z",
-      "athlete": {
-        "name": "Greg Rousseau",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
       }
     },
     {

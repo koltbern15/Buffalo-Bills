@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "headline": "Bills rule out Greg Rousseau against Packers",
+      "description": "Nick Suss reports on the Bills' plans to replace Greg Rousseau and the uncertainty surrounding his return.",
+      "published": "2026-12-11T21:53:35Z",
+      "url": "https://www.espn.com/video/clip/_/id/50754977/bills-rule-greg-rousseau-packers",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_bills/dm_261211_bills.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "published": "2026-12-11T21:34:16Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+      "description": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+      "published": "2026-12-11T19:49:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+      "image": "https://a.espncdn.com/photo/2026/1116/r1746745_600x400_3-2.jpg",
+      "type": "HeadlineNews"
+    },
+    {
       "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
       "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
       "published": "2026-12-11T14:05:46Z",
@@ -11,7 +35,7 @@
     {
       "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "description": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
-      "published": "2026-12-11T14:59:25Z",
+      "published": "2026-12-11T15:22:07Z",
       "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758390_608x342_16-9.jpg",
       "type": "Story"
@@ -19,7 +43,7 @@
     {
       "headline": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
       "description": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "published": "2026-12-11T11:36:08Z",
+      "published": "2026-12-12T00:08:56Z",
       "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758320_608x342_16-9.jpg",
       "type": "Story"
@@ -46,14 +70,6 @@
       "published": "2026-12-11T00:23:45Z",
       "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758438_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-10T23:04:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
       "type": "Story"
     },
     {
@@ -302,22 +318,6 @@
       "published": "2026-12-04T00:48:29Z",
       "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
       "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Patriots expecting to get Josh Allen’s best when division-leading Bills visit New England",
-      "description": "— Mike Vrabel doesn’t mind that his team will be a heavy underdog Sunday when New England hosts division rival ",
-      "published": "2026-12-03T22:41:45Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873105",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1",
-      "type": "Preview"
-    },
-    {
-      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
-      "description": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
-      "published": "2026-12-03T16:27:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754852_590x332_16-9.png",
       "type": "Story"
     }
   ]
