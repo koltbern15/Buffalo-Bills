@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "published": "2026-12-12T20:47:26Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+      "description": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+      "published": "2026-12-12T12:49:04Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
+      "image": "https://a.espncdn.com/photo/2026/1209/nfl_heartbreak-hard-luck-humor_16x9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "description": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "published": "2026-12-12T11:40:38Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753265_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "Bills rule out Greg Rousseau against Packers",
       "description": "Nick Suss reports on the Bills' plans to replace Greg Rousseau and the uncertainty surrounding his return.",
       "published": "2026-12-11T21:53:35Z",
@@ -9,12 +33,12 @@
       "type": "Media"
     },
     {
-      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "description": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-11T21:34:16Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1208/wk14-uniforms-16x9.jpg",
-      "type": "Story"
+      "headline": "How fans handle Super Bowl losses",
+      "description": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "published": "2026-12-12T11:52:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_NFL_Fans_Video_final/dm_261211_NFL_Fans_Video_final.jpg",
+      "type": "Media"
     },
     {
       "headline": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
@@ -294,30 +318,6 @@
       "published": "2026-12-04T19:30:35Z",
       "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
       "image": "https://a.espncdn.com/photo/2026/1106/r1741948_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
-      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-04T16:12:21Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "description": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-05T06:05:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755351_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Bills DB Davison Igbinosun breaks down use of matching glove color",
-      "description": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
-      "published": "2026-12-04T00:48:29Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
       "type": "Story"
     }
   ]
