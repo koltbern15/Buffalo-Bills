@@ -121,14 +121,6 @@
       "type": "Story"
     },
     {
-      "headline": "Josh Allen, Joe Brady defend Bills offense amid struggles",
-      "description": "Nick Suss breaks down the Bills' offensive struggles and whether they can turn things around before the postseason.",
-      "published": "2026-12-10T01:17:11Z",
-      "url": "https://www.espn.com/video/clip/_/id/50736796/josh-allen-joe-brady-defend-bills-offense-amid-struggles",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1209/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles/dm_261209_Josh_Allen_Joe_Brady_defend_Bills_offense_amid_struggles.jpg",
-      "type": "Media"
-    },
-    {
       "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
       "description": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
       "published": "2026-12-09T20:41:51Z",
@@ -318,6 +310,14 @@
       "published": "2026-12-04T19:30:35Z",
       "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
       "image": "https://a.espncdn.com/photo/2026/1106/r1741948_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
+      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-04T16:12:21Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
+      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
       "type": "Story"
     }
   ]
