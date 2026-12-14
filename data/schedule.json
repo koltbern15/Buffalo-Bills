@@ -495,13 +495,13 @@
       "week": 14,
       "seasonType": 2,
       "status": {
-        "id": "2",
-        "name": "STATUS_IN_PROGRESS",
-        "state": "in",
-        "completed": false,
-        "description": "In Progress",
-        "detail": "0:31 - 1st Quarter",
-        "shortDetail": "0:31 - 1st"
+        "id": "3",
+        "name": "STATUS_FINAL",
+        "state": "post",
+        "completed": true,
+        "description": "Final",
+        "detail": "Final",
+        "shortDetail": "Final"
       },
       "venue": {
         "name": "Lambeau Field",
@@ -515,10 +515,16 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
       },
       "score": {
-        "us": null,
-        "them": null
+        "us": {
+          "value": 40,
+          "displayValue": "40"
+        },
+        "them": {
+          "value": 37,
+          "displayValue": "37"
+        }
       },
-      "result": null,
+      "result": "W",
       "homeAbbr": "GB",
       "awayAbbr": "BUF"
     },

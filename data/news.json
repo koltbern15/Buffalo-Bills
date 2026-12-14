@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-14T16:03:50Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "image": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Why this Bills team never stops believing in themselves",
+      "description": "Nick Suss discusses the Bills thrilling 40-37 victory over the Packers.",
+      "published": "2026-12-14T15:28:22Z",
+      "url": "https://www.espn.com/video/clip/_/id/50780660/why-bills-team-never-stops-believing",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/dm_261214_Bills_beat_Packers_IA/dm_261214_Bills_beat_Packers_IA.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "What did Josh Allen, Bills prove in win over Packers?",
+      "description": "What did Josh Allen, Bills prove in win over Packers?",
+      "published": "2026-12-14T13:46:42Z",
+      "url": "https://www.espn.com/video/clip/_/id/50779481/what-did-josh-allen-bills-prove-win-packers",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_082758820_3790553/ss_20261214_082758820_3790553.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+      "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
+      "published": "2026-12-14T11:00:07Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Matt LaFleur regrets 59-yard field goal try that swung momentum from Packers",
+      "description": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
+      "published": "2026-12-14T08:18:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759817_600x400_3-2.jpg",
+      "type": "HeadlineNews"
+    },
+    {
+      "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
+      "description": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+      "published": "2026-12-14T07:35:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759811_600x400_3-2.jpg",
+      "type": "HeadlineNews"
+    },
+    {
+      "headline": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+      "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
+      "published": "2026-12-14T13:28:06Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759700_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "From Philly to Lambeau: Colts and Bills lead NFL Week 14's best trolls",
+      "description": "The Colts went full Philly on the Eagles, and the Panthers went into the archives after scoring 52 points.",
+      "published": "2026-12-14T05:20:39Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
+      "image": "https://a.espncdn.com/photo/2026/1213/r1759611_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37",
+      "description": "— Josh Allen made sure he didn't get stopped just shy of the goal line with the game on the line for a second straight week.",
+      "published": "2026-12-14T12:18:47Z",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873122",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873122.png?templateId=espn.applewatch.awayhome.1",
+      "type": "Recap"
+    },
+    {
+      "headline": "Josh Allen, Bills erase 17-point deficit to stun Packers",
+      "description": "Josh Allen, Bills erase 17-point deficit to stun Packers ",
+      "published": "2026-12-14T04:57:23Z",
+      "url": "https://www.espn.com/video/clip/_/id/50777511/josh-allen-bills-erase-17-point-deficit-stun-packers",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1214/e453eaf8-01d6-4438-b50c-88179c4aaa74/e453eaf8-01d6-4438-b50c-88179c4aaa74.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "Bills overcome 17-point deficit to shock Packers at Lambeau, maintain AFC lead",
+      "description": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+      "published": "2026-12-14T05:41:33Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759795_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Week 14 arrivals: Christian Watson arrives to Bills-Packers in style",
       "description": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
       "published": "2026-12-14T00:35:54Z",
@@ -22,14 +110,6 @@
       "published": "2026-12-13T22:15:59Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
       "image": "https://a.espncdn.com/photo/2026/1213/r1759351_2_1296x729_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "description": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
-      "published": "2026-12-13T19:11:38Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
       "type": "Story"
     },
     {
@@ -177,14 +257,6 @@
       "type": "Story"
     },
     {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "description": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-07T16:53:39Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
-      "image": "https://a.espncdn.com/photo/2026/0928/nfl_data_viz_von_miller_cr_608x342.jpg",
-      "type": "Story"
-    },
-    {
       "headline": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
       "description": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
       "published": "2026-12-07T14:53:31Z",
@@ -247,78 +319,6 @@
       "url": "http://www.espn.com/nfl/recap?gameId=401873105",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1",
       "type": "Recap"
-    },
-    {
-      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "description": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
-      "published": "2026-12-06T14:29:20Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755144_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "description": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-06T02:28:13Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1202/1x1.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "description": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
-      "published": "2026-12-05T11:34:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755298_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Igbinosun has been one of NFL's best since giving up game winner vs. Patriots",
-      "description": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "published": "2026-12-05T23:37:21Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755513_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
-      "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-04T16:12:21Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753602_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "description": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-05T06:05:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2026/1204/r1755351_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Bills DB Davison Igbinosun breaks down use of matching glove color",
-      "description": "The Bills' defensive backs adopted a position-wide glove-matching approach midseason, and the change matches an uptick in success. But it's not just the gloves.",
-      "published": "2026-12-04T00:48:29Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50679101/buffalo-bills-davison-igbinosun-matching-gloves",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1755290_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Patriots expecting to get Josh Allen’s best when division-leading Bills visit New England",
-      "description": "— Mike Vrabel doesn’t mind that his team will be a heavy underdog Sunday when New England hosts division rival ",
-      "published": "2026-12-03T22:41:45Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873105",
-      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873105.png?templateId=espn.applewatch.awayhome.1",
-      "type": "Preview"
-    },
-    {
-      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
-      "description": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
-      "published": "2026-12-03T16:27:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026",
-      "image": "https://a.espncdn.com/photo/2026/1203/r1754852_590x332_16-9.png",
-      "type": "Story"
     }
   ]
 }
