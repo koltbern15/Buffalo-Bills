@@ -495,13 +495,13 @@
       "week": 14,
       "seasonType": 2,
       "status": {
-        "id": "1",
-        "name": "STATUS_SCHEDULED",
-        "state": "pre",
+        "id": "2",
+        "name": "STATUS_IN_PROGRESS",
+        "state": "in",
         "completed": false,
-        "description": "Scheduled",
-        "detail": "Sun, December 13th at 8:20 PM EST",
-        "shortDetail": "12/13 - 8:20 PM EST"
+        "description": "In Progress",
+        "detail": "0:31 - 1st Quarter",
+        "shortDetail": "0:31 - 1st"
       },
       "venue": {
         "name": "Lambeau Field",

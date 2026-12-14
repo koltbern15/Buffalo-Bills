@@ -3,42 +3,41 @@
     "id": "401873122",
     "name": "BUF @ GB",
     "date": "2026-12-14T01:20Z",
-    "state": "pre",
+    "state": "in",
     "status": {
-      "id": "1",
-      "name": "STATUS_SCHEDULED",
-      "state": "pre",
+      "id": "2",
+      "name": "STATUS_IN_PROGRESS",
+      "state": "in",
       "completed": false,
-      "description": "Scheduled",
-      "detail": "Sun, December 13th at 8:20 PM EST",
-      "shortDetail": "12/13 - 8:20 PM EST"
+      "description": "In Progress",
+      "detail": "0:31 - 1st Quarter",
+      "shortDetail": "0:31 - 1st"
     },
-    "clock": "0:00",
-    "period": 0,
+    "clock": "0:31",
+    "period": 1,
     "us": {
       "abbr": "BUF",
-      "score": "0",
+      "score": "7",
       "homeAway": "away",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
     },
     "them": {
       "abbr": "GB",
       "name": "Green Bay Packers",
-      "score": "0",
+      "score": "3",
       "homeAway": "home",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
     },
-    "odds": {
-      "details": "BUF -2.5",
-      "overUnder": 50.5
-    },
-    "broadcast": "NBC"
+    "odds": null,
+    "broadcast": "NBC",
+    "winProbability": 56,
+    "lastPlay": "Official Timeout at 00:31."
   },
   "next": {
-    "id": "401873122",
-    "date": "2026-12-14T01:20Z",
-    "name": "BUF @ GB",
-    "week": 14,
+    "id": "401873126",
+    "date": "2026-12-20T01:20Z",
+    "name": "CHI @ BUF",
+    "week": 15,
     "seasonType": 2,
     "status": {
       "id": "1",
@@ -46,26 +45,26 @@
       "state": "pre",
       "completed": false,
       "description": "Scheduled",
-      "detail": "Sun, December 13th at 8:20 PM EST",
-      "shortDetail": "12/13 - 8:20 PM EST"
+      "detail": "Sat, December 19th at 8:20 PM EST",
+      "shortDetail": "12/19 - 8:20 PM EST"
     },
     "venue": {
-      "name": "Lambeau Field",
-      "city": "Green Bay",
-      "state": "WI"
+      "name": "Highmark Stadium",
+      "city": "Orchard Park",
+      "state": "NY"
     },
-    "isHome": false,
+    "isHome": true,
     "opponent": {
-      "abbr": "GB",
-      "name": "Green Bay Packers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
+      "abbr": "CHI",
+      "name": "Chicago Bears",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
     },
     "score": {
       "us": null,
       "them": null
     },
     "result": null,
-    "homeAbbr": "GB",
-    "awayAbbr": "BUF"
+    "homeAbbr": "BUF",
+    "awayAbbr": "CHI"
   }
 }
