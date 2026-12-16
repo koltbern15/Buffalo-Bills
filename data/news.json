@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "headline": "Can the Bills slow down Jeffery Simmons?",
+      "description": "Nick Suss breaks down how the Bills will try and slow down Jeffery Simmons.",
+      "published": "2026-12-16T22:43:39Z",
+      "url": "https://www.espn.com/video/clip/_/id/50802825/can-bills-slow-jeffery-simmons",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/dm_261216_Bills_IA_on_Jeffery_Simmons/dm_261216_Bills_IA_on_Jeffery_Simmons.jpg",
+      "type": "Media"
+    },
+    {
       "headline": "Why Stephen A. says Bears-Bills game is more important for Chicago",
       "description": "Why Stephen A. says Bears-Bills game is more important for Chicago",
       "published": "2026-12-16T15:43:24Z",
@@ -71,14 +79,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
       "image": "https://a.espncdn.com/photo/2026/1106/r1741948_608x342_16-9.jpg",
       "type": "Story"
-    },
-    {
-      "headline": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
-      "description": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
-      "published": "2026-12-14T18:33:54Z",
-      "url": "https://www.espn.com/video/clip/_/id/50782000/world-needs-understand-josh-allen-never-left",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/ss_20261214_132020716_3790732813/ss_20261214_132020716_3790732813.jpg",
-      "type": "Media"
     },
     {
       "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
