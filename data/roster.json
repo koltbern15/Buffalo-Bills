@@ -305,18 +305,6 @@
       "position": "defense",
       "items": [
         {
-          "id": "4401823",
-          "name": "Dee Alford",
-          "jersey": "23",
-          "position": "CB",
-          "age": 29,
-          "height": "5' 11\"",
-          "weight": "180 lbs",
-          "experience": 5,
-          "college": "Tusculum",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
-        },
-        {
           "id": "4366349",
           "name": "Joe Andreessen",
           "jersey": "44",
@@ -387,6 +375,18 @@
           "experience": 9,
           "college": "NC State",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116733.png"
+        },
+        {
+          "id": "4427348",
+          "name": "Te'Cory Couch",
+          "jersey": "33",
+          "position": "CB",
+          "age": 27,
+          "height": "5' 10\"",
+          "weight": "185 lbs",
+          "experience": 1,
+          "college": "Miami",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427348.png"
         },
         {
           "id": "3915487",
@@ -687,6 +687,18 @@
       "position": "injuredReserveOrOut",
       "items": [
         {
+          "id": "4401823",
+          "name": "Dee Alford",
+          "jersey": "23",
+          "position": "CB",
+          "age": 29,
+          "height": "5' 11\"",
+          "weight": "180 lbs",
+          "experience": 5,
+          "college": "Tusculum",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
+        },
+        {
           "id": "4685347",
           "name": "Zane Durant",
           "jersey": "92",
@@ -767,18 +779,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5209587.png"
         },
         {
-          "id": "4427348",
-          "name": "Te'Cory Couch",
-          "jersey": "33",
-          "position": "CB",
-          "age": 27,
-          "height": "5' 10\"",
-          "weight": "185 lbs",
-          "experience": 1,
-          "college": "Miami",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427348.png"
-        },
-        {
           "id": "4429805",
           "name": "Frank Gore Jr.",
           "jersey": "20",
@@ -813,17 +813,6 @@
           "experience": 1,
           "college": "Virginia Tech",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4577066.png"
-        },
-        {
-          "id": "4291489",
-          "name": "Kader Kohou",
-          "position": "CB",
-          "age": 28,
-          "height": "5' 10\"",
-          "weight": "197 lbs",
-          "experience": 5,
-          "college": "East Texas A&M",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4291489.png"
         },
         {
           "id": "4875767",
@@ -883,6 +872,16 @@
           "experience": 7,
           "college": "Iowa",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240575.png"
+        },
+        {
+          "id": "4371946",
+          "name": "Reese Taylor",
+          "position": "CB",
+          "age": 27,
+          "height": "5' 9\"",
+          "weight": "188 lbs",
+          "college": "Purdue",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4371946.png"
         },
         {
           "id": "4360175",

@@ -1,14 +1,67 @@
 {
   "injuries": [
     {
+      "status": "Active",
+      "type": "active",
+      "date": "2026-12-16T02:55Z",
+      "athlete": {
+        "name": "Ray Davis",
+        "position": "RB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429501.png"
+      }
+    },
+    {
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Thumb",
+      "date": "2026-12-16T00:36Z",
+      "athlete": {
+        "name": "Keleki Latu",
+        "position": "TE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
+      }
+    },
+    {
       "status": "Questionable",
       "type": "questionable",
       "detail": "Knee",
-      "date": "2026-12-15T12:03Z",
+      "date": "2026-12-16T00:33Z",
       "athlete": {
         "name": "Greg Rousseau",
         "position": "LB",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
+      }
+    },
+    {
+      "status": "Active",
+      "type": "active",
+      "date": "2026-12-15T20:38Z",
+      "athlete": {
+        "name": "Te'Cory Couch",
+        "position": "CB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427348.png"
+      }
+    },
+    {
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Hamstring",
+      "date": "2026-12-15T20:18Z",
+      "athlete": {
+        "name": "Joshua Palmer",
+        "position": "WR",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242433.png"
+      }
+    },
+    {
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Forearm",
+      "date": "2026-12-15T19:25Z",
+      "athlete": {
+        "name": "Dee Alford",
+        "position": "CB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
       }
     },
     {
@@ -102,17 +155,6 @@
       }
     },
     {
-      "status": "Out",
-      "type": "out",
-      "detail": "Forearm",
-      "date": "2026-12-14T15:46Z",
-      "athlete": {
-        "name": "Dee Alford",
-        "position": "CB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
-      }
-    },
-    {
       "status": "Active",
       "type": "active",
       "date": "2026-12-14T05:27Z",
@@ -203,17 +245,6 @@
       }
     },
     {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Hamstring",
-      "date": "2026-12-09T18:56Z",
-      "athlete": {
-        "name": "Joshua Palmer",
-        "position": "WR",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242433.png"
-      }
-    },
-    {
       "status": "Active",
       "type": "active",
       "date": "2026-12-08T16:07Z",
@@ -221,16 +252,6 @@
         "name": "Greg Dortch",
         "position": "WR",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4037235.png"
-      }
-    },
-    {
-      "status": "Active",
-      "type": "active",
-      "date": "2026-12-08T02:31Z",
-      "athlete": {
-        "name": "Ray Davis",
-        "position": "RB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429501.png"
       }
     },
     {
@@ -271,16 +292,6 @@
         "name": "Amani Hooker",
         "position": "S",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036134.png"
-      }
-    },
-    {
-      "status": "Active",
-      "type": "active",
-      "date": "2026-11-28T05:09Z",
-      "athlete": {
-        "name": "Keleki Latu",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
       }
     },
     {
