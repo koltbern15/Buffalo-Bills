@@ -877,11 +877,11 @@
                   ]
                 }
               ],
-              "maxPrice": 11582,
-              "numberAvailable": 1510,
-              "startingPrice": 418,
-              "summary": "Tickets as low as $418",
-              "totalPostings": 600
+              "maxPrice": 3421,
+              "numberAvailable": 1447,
+              "startingPrice": 433,
+              "summary": "Tickets as low as $433",
+              "totalPostings": 576
             }
           ],
           "ticketsAvailable": true,
@@ -946,6 +946,19 @@
           ],
           "shortText": "Now",
           "text": "Now"
+        },
+        {
+          "href": "https://www.espn.com/nfl/preview/_/gameId/401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "preview",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Preview",
+          "text": "Preview"
         },
         {
           "href": "https://www.espn.com/nfl/odds/_/gameId/401873126",
