@@ -1,10 +1,21 @@
 {
   "injuries": [
     {
+      "status": "Out",
+      "type": "out",
+      "detail": "Thumb",
+      "date": "2026-12-17T18:27Z",
+      "athlete": {
+        "name": "Keleki Latu",
+        "position": "TE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
+      }
+    },
+    {
       "status": "Questionable",
       "type": "questionable",
       "detail": "Knee",
-      "date": "2026-12-17T00:24Z",
+      "date": "2026-12-17T18:25Z",
       "athlete": {
         "name": "Greg Rousseau",
         "position": "LB",
@@ -19,17 +30,6 @@
         "name": "Ray Davis",
         "position": "RB",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429501.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Thumb",
-      "date": "2026-12-16T00:36Z",
-      "athlete": {
-        "name": "Keleki Latu",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
       }
     },
     {

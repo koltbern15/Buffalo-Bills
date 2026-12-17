@@ -850,6 +850,17 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241468.png"
         },
         {
+          "id": "4428232",
+          "name": "Dell Pettus",
+          "position": "S",
+          "age": 25,
+          "height": "5' 11\"",
+          "weight": "200 lbs",
+          "experience": 3,
+          "college": "Troy",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428232.png"
+        },
+        {
           "id": "3122168",
           "name": "Trent Sherfield",
           "jersey": "81",

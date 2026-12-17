@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "published": "2026-12-17T20:16:32Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+      "description": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
+      "published": "2026-12-17T18:21:51Z",
+      "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_130805765_3794986/ss_20261217_130805765_3794986.jpg",
+      "type": "Media"
+    },
+    {
       "headline": "Can the Bills slow down Jeffery Simmons?",
       "description": "Nick Suss breaks down how the Bills will try and slow down Jeffery Simmons.",
       "published": "2026-12-17T14:31:24Z",
@@ -302,22 +318,6 @@
       "published": "2026-12-07T16:27:39Z",
       "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
       "image": "https://a.espncdn.com/photo/2026/1206/barnwell-wk13-16x9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
-      "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "published": "2026-12-07T16:58:30Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756635_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "description": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-12-07T04:34:01Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756462_608x342_16-9.jpg",
       "type": "Story"
     }
   ]
