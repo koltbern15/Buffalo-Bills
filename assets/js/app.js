@@ -17,6 +17,14 @@
   const data = {}; // cache of loaded snapshots, keyed by name
   let liveTimer = null;
   let countdownTimer = null;
+  let polled = null; // freshest Bills game from polling ESPN directly; beats stale snapshots
+
+  // Score as a display string. Older snapshots stored ESPN's { value, displayValue }.
+  const sc = (s) => {
+    if (s == null || s === '') return '0';
+    if (typeof s === 'object') return String(s.displayValue != null ? s.displayValue : s.value != null ? s.value : 0);
+    return String(s);
+  };
 
   // ---- data loading -----------------------------------------------------
 
@@ -36,6 +44,16 @@
       ['team', 'schedule', 'roster', 'standings', 'news', 'game', 'injuries', 'weather', 'meta']
         .map((n) => snap(n))
     );
+    applyPolled();
+  }
+
+  // Snapshots can be hours old (GitHub runs scheduled jobs late), so they must
+  // not overwrite what we just polled live for the same game.
+  function applyPolled() {
+    if (!polled) return;
+    data.game = data.game || {};
+    const snapLive = data.game.live;
+    if (!snapLive || snapLive.id === polled.id) data.game.live = Object.assign({}, snapLive, polled);
   }
 
   // ---- team state detection ---------------------------------------------
@@ -64,13 +82,15 @@
       const us = comps.find((x) => x.team.abbreviation === C.TEAM_ABBR) || {};
       const them = comps.find((x) => x.team.abbreviation !== C.TEAM_ABBR) || {};
       const st = (c.status && c.status.type) || {};
-      data.game = data.game || {};
-      data.game.live = Object.assign(data.game.live || {}, {
+      const odds = c.odds && c.odds[0];
+      const next = {
         id: ev.id, name: ev.shortName, date: ev.date,
         state: st.state, status: st, clock: c.status && c.status.displayClock, period: c.status && c.status.period,
         us: { abbr: us.team && us.team.abbreviation, score: us.score, homeAway: us.homeAway, logo: us.team && us.team.logo },
         them: { abbr: them.team && them.team.abbreviation, name: them.team && them.team.displayName, score: them.score, homeAway: them.homeAway, logo: them.team && them.team.logo },
-      });
+      };
+      if (odds) next.odds = { details: odds.details, overUnder: odds.overUnder };
+      if (polled && polled.id === ev.id && polled.winProbability != null) next.winProbability = polled.winProbability;
       if (st.state === 'in' || st.state === 'post') {
         try {
           const sres = await fetch(C.live.summary(ev.id), { cache: 'no-store' });
@@ -79,19 +99,39 @@
             const wp = sum.winprobability && sum.winprobability[sum.winprobability.length - 1];
             if (wp) {
               const homeIsBills = us.homeAway === 'home';
-              data.game.live.winProbability = Math.round((homeIsBills ? wp.homeWinPercentage : 1 - wp.homeWinPercentage) * 100);
+              next.winProbability = Math.round((homeIsBills ? wp.homeWinPercentage : 1 - wp.homeWinPercentage) * 100);
             }
           }
         } catch (e) { /* optional */ }
       }
+      polled = next;
+      applyPolled();
+      renderHeader();
       if (location.hash.replace('#', '') === 'home' || !location.hash) renderHero();
+      manageLivePolling();
     } catch (e) { /* offline / blocked — snapshots carry us */ }
   }
 
+  // Poll ESPN directly from shortly before kickoff until the game is final.
+  // This can't wait for a snapshot to say "in progress": scheduled snapshot
+  // runs are hours apart, so they almost never land during a game.
+  const PRE_KICKOFF = 15 * 60 * 1000;
+  const MAX_GAME = 5 * 3600 * 1000;
+  function shouldPoll() {
+    const g = data.game || {};
+    if (g.live && g.live.state === 'in') return true;
+    const now = Date.now();
+    return [g.next, g.live].some((x) => {
+      if (!x || !x.date || x.state === 'post' || (polled && polled.id === x.id && polled.state === 'post')) return false;
+      const k = new Date(x.date).getTime();
+      return now >= k - PRE_KICKOFF && now <= k + MAX_GAME;
+    });
+  }
+
   function manageLivePolling() {
-    const live = teamState() === 'live';
-    if (live && !liveTimer) liveTimer = setInterval(pollLive, C.refresh.liveGame);
-    if (!live && liveTimer) { clearInterval(liveTimer); liveTimer = null; }
+    const on = shouldPoll();
+    if (on && !liveTimer) { liveTimer = setInterval(pollLive, C.refresh.liveGame); pollLive(); }
+    if (!on && liveTimer) { clearInterval(liveTimer); liveTimer = null; }
   }
 
   // ---- header + countdown ----------------------------------------------
@@ -105,6 +145,9 @@
     if (g.live && g.live.state === 'in') {
       chip.className = 'live-chip live-chip--on';
       chip.innerHTML = `<span class="dot"></span> ${esc(g.live.us.abbr)} ${esc(g.live.us.score || 0)} – ${esc(g.live.them.score || 0)} ${esc(g.live.them.abbr)} · ${esc((g.live.status && g.live.status.shortDetail) || 'LIVE')}`;
+    } else if (teamState() === 'post') {
+      chip.className = 'live-chip';
+      chip.textContent = `FINAL: ${g.live.us.abbr} ${sc(g.live.us.score)} – ${sc(g.live.them.score)} ${g.live.them.abbr}`;
     } else if (g.next) {
       chip.className = 'live-chip';
       chip.innerHTML = `NEXT: ${esc(g.next.name)}`;
@@ -157,7 +200,7 @@
     if (snow > 0.1) msg = `❄️ SNOW IN THE FORECAST — ${snow.toFixed(1)}" expected at kickoff. Classic Bills weather. Bundle up, Mafia.`;
     else if (temp <= 20) msg = `🥶 FRIGID — ${Math.round(temp)}°F at kickoff. Bring the layers.`;
     else if (wind >= 25) msg = `💨 HIGH WINDS — ${Math.round(wind)} mph gusts could wreak havoc on the kicking game.`;
-    else if (pop >= 70) msg = `🌧️ WET ONE — ${pop}% chance of rain at Highmark. Ball security weather.`;
+    else if (pop >= 70) msg = `🌧️ WET ONE — ${pop}% chance of rain at ${w.game.venue || 'kickoff'}. Ball security weather.`;
     if (!msg) { banner.hidden = true; return; }
     banner.hidden = false;
     banner.textContent = msg;
@@ -304,7 +347,7 @@
         el('div.sch-opp', { text: opp.abbr || 'BYE' }),
         el('div.sch-info', { text: done ? '' : fmtDate(e.date, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
         done
-          ? el(`div.sch-result.${res === 'W' ? 'win' : res === 'L' ? 'loss' : 'tie'}`, { text: `${res || 'T'} ${e.score.us || 0}-${e.score.them || 0}` })
+          ? el(`div.sch-result.${res === 'W' ? 'win' : res === 'L' ? 'loss' : 'tie'}`, { text: `${res || 'T'} ${sc(e.score.us)}-${sc(e.score.them)}` })
           : el('div.sch-result.upcoming', { text: (st.shortDetail || '').split(' - ').pop() || 'TBD' }),
       ]);
     });
@@ -329,7 +372,7 @@
         el('img.mini-logo', { src: opp.logo || teamLogo(opp.abbr) }),
         el('span.mini-opp', { text: opp.abbr || 'BYE' }),
         done
-          ? el(`span.mini-res.${e.result === 'W' ? 'win' : 'loss'}`, { text: `${e.result || 'T'} ${e.score.us || 0}-${e.score.them || 0}` })
+          ? el(`span.mini-res.${e.result === 'W' ? 'win' : 'loss'}`, { text: `${e.result || 'T'} ${sc(e.score.us)}-${sc(e.score.them)}` })
           : el('span.mini-date', { text: fmtDate(e.date, { month: 'short', day: 'numeric' }) }),
       ]);
     });
@@ -355,7 +398,7 @@
       el('div.countdown.countdown--big', { 'data-countdown': n.date }),
       el('div.grid', {}, [
         card('🌦️ Game Weather', weatherCard()),
-        card('📊 Betting Odds', oddsCard(g)),
+        card('📊 Betting Odds', oddsCard(g, n)),
         card('🥊 Head-to-Head', h2hCard(opp.abbr)),
         card('🎟️ Get Tickets', ticketsCard()),
       ])
@@ -388,8 +431,9 @@
   }
   const wxStat = (k, v) => el('div.wx-stat', {}, [el('span.wx-k', { text: k }), el('span.wx-v', { text: v })]);
 
-  function oddsCard(g) {
-    const o = (g.live && g.live.odds) || null;
+  function oddsCard(g, n) {
+    // Only show a line that belongs to the game this tab is about.
+    const o = (g.live && g.live.odds && n && g.live.id === n.id) ? g.live.odds : null;
     if (!o) return el('div.odds', {}, [
       emptyState('Lines post closer to kickoff.'),
       el('div.odds-links', {}, [el('a.btn.btn--sm', { href: 'https://www.espn.com/nfl/lines', target: '_blank', rel: 'noopener', text: 'View NFL Lines →' })]),
@@ -409,7 +453,7 @@
     return el('div.h2h', {}, [
       el('div.h2h-big', { html: `<b>${w}-${meetings.length - w}</b> this season` }),
       el('div', {}, meetings.map((m) => el('div.mini-row', {}, [
-        el(`span.mini-res.${m.result === 'W' ? 'win' : 'loss'}`, { text: `${m.result} ${m.score.us}-${m.score.them}` }),
+        el(`span.mini-res.${m.result === 'W' ? 'win' : 'loss'}`, { text: `${m.result || 'T'} ${sc(m.score.us)}-${sc(m.score.them)}` }),
         el('span.mini-date', { text: fmtDate(m.date, { month: 'short', day: 'numeric' }) }),
       ]))),
     ]);
@@ -492,7 +536,7 @@
   }
 
   function injuryList(limit) {
-    const inj = (data.injuries && data.injuries.injuries) || [];
+    const inj = ((data.injuries && data.injuries.injuries) || []).filter((x) => !/^active$/i.test(x.status || ''));
     if (!inj.length) return el('p.muted', { text: 'No injuries reported. Healthy as it gets. 💪' });
     return el('div.injuries', {}, inj.slice(0, limit).map((x) => {
       const a = x.athlete || {};
@@ -501,7 +545,7 @@
         a.headshot ? el('img.inj-img', { src: a.headshot, alt: a.name, loading: 'lazy' }) : el('div.inj-img.player-img--ph', { text: a.position || '?' }),
         el('div.inj-meta', {}, [
           el('div.player-name', { text: a.name || 'Unknown' }),
-          el('div.player-sub.muted', { text: x.type || '' }),
+          el('div.player-sub.muted', { text: [a.position, x.detail].filter(Boolean).join(' · ') || x.type || '' }),
         ]),
         el(`span.inj-status.${cls}`, { text: x.status || '—' }),
       ]);
