@@ -19,15 +19,15 @@
           },
           {
             "name": "avgPointsAgainst",
-            "value": 21.615385
+            "value": 22.071428
           },
           {
             "name": "avgPointsFor",
-            "value": 30
+            "value": 30.285715
           },
           {
             "name": "differential",
-            "value": 109
+            "value": 115
           },
           {
             "name": "divisionWinPercent",
@@ -39,7 +39,7 @@
           },
           {
             "name": "gamesPlayed",
-            "value": 13
+            "value": 14
           },
           {
             "name": "leagueWinPercent",
@@ -55,23 +55,23 @@
           },
           {
             "name": "pointDifferential",
-            "value": 109
+            "value": 115
           },
           {
             "name": "points",
-            "value": 4.5
+            "value": 5
           },
           {
             "name": "pointsAgainst",
-            "value": 281
+            "value": 309
           },
           {
             "name": "pointsFor",
-            "value": 390
+            "value": 424
           },
           {
             "name": "streak",
-            "value": 1
+            "value": 2
           },
           {
             "name": "ties",
@@ -79,11 +79,11 @@
           },
           {
             "name": "winPercent",
-            "value": 0.84615386
+            "value": 0.85714287
           },
           {
             "name": "wins",
-            "value": 11
+            "value": 12
           },
           {
             "name": "divisionLosses",
@@ -103,10 +103,10 @@
           },
           {
             "name": "lockedDivRank",
-            "value": 0
+            "value": 1
           }
         ],
-        "summary": "11-2",
+        "summary": "12-2",
         "type": "total"
       },
       {
@@ -114,7 +114,7 @@
         "stats": [
           {
             "name": "wins",
-            "value": 5
+            "value": 6
           },
           {
             "name": "losses",
@@ -126,14 +126,14 @@
           },
           {
             "name": "winPercent",
-            "value": 0.8333333
+            "value": 0.85714287
           },
           {
             "name": "OTLosses",
             "value": 0
           }
         ],
-        "summary": "5-1",
+        "summary": "6-1",
         "type": "home"
       },
       {
@@ -170,8 +170,8 @@
     {
       "competitions": [
         {
-          "attendance": 0,
-          "boxscoreAvailable": false,
+          "attendance": 60754,
+          "boxscoreAvailable": true,
           "broadcasts": [
             {
               "lang": "en",
@@ -198,6 +198,37 @@
               "homeAway": "home",
               "id": "2",
               "order": 0,
+              "record": [
+                {
+                  "abbreviation": "Game",
+                  "description": "Overall Record",
+                  "displayName": "Record Year To Date",
+                  "displayValue": "12-2",
+                  "id": "369",
+                  "shortDisplayName": "YTD",
+                  "type": "total"
+                },
+                {
+                  "description": "Home Record",
+                  "displayName": "Home",
+                  "displayValue": "6-1",
+                  "id": "13",
+                  "shortDisplayName": "HOME",
+                  "type": "home"
+                },
+                {
+                  "description": "Away Record",
+                  "displayName": "Road",
+                  "displayValue": "6-1",
+                  "id": "14",
+                  "shortDisplayName": "AWAY",
+                  "type": "road"
+                }
+              ],
+              "score": {
+                "displayValue": "34",
+                "value": 34
+              },
               "team": {
                 "abbreviation": "BUF",
                 "displayName": "Buffalo Bills",
@@ -511,7 +542,8 @@
                 "nickname": "Bills",
                 "shortDisplayName": "Bills"
               },
-              "type": "team"
+              "type": "team",
+              "winner": true
             },
             {
               "curatedRank": {
@@ -520,6 +552,37 @@
               "homeAway": "away",
               "id": "3",
               "order": 1,
+              "record": [
+                {
+                  "abbreviation": "Game",
+                  "description": "Overall Record",
+                  "displayName": "Record Year To Date",
+                  "displayValue": "11-3",
+                  "id": "369",
+                  "shortDisplayName": "YTD",
+                  "type": "total"
+                },
+                {
+                  "description": "Home Record",
+                  "displayName": "Home",
+                  "displayValue": "6-1",
+                  "id": "13",
+                  "shortDisplayName": "HOME",
+                  "type": "home"
+                },
+                {
+                  "description": "Away Record",
+                  "displayName": "Road",
+                  "displayValue": "5-2",
+                  "id": "14",
+                  "shortDisplayName": "AWAY",
+                  "type": "road"
+                }
+              ],
+              "score": {
+                "displayValue": "28",
+                "value": 28
+              },
               "team": {
                 "abbreviation": "CHI",
                 "displayName": "Chicago Bears",
@@ -833,7 +896,8 @@
                 "nickname": "Bears",
                 "shortDisplayName": "Bears"
               },
-              "type": "team"
+              "type": "team",
+              "winner": false
             }
           ],
           "date": "2026-12-20T01:20Z",
@@ -844,47 +908,18 @@
             "clock": 0,
             "displayClock": "0:00",
             "isTBDFlex": false,
-            "period": 0,
+            "period": 4,
             "type": {
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sat, December 19th at 8:20 PM EST",
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "shortDetail": "12/19 - 8:20 PM EST",
-              "state": "pre"
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "shortDetail": "Final",
+              "state": "post"
             }
           },
-          "tickets": [
-            {
-              "description": "Chicago Bears at Buffalo Bills",
-              "id": "6488375",
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/buffalo-bills-tickets-orchard-park-highmark-stadium-3-7-2026/production/6488375?wsUser=717",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "event"
-                  ]
-                },
-                {
-                  "href": "https://www.vividseats.com/highmark-stadium-tickets/venue/1385?wsUser=717",
-                  "rel": [
-                    "tickets",
-                    "desktop",
-                    "venue"
-                  ]
-                }
-              ],
-              "maxPrice": 4366,
-              "numberAvailable": 285,
-              "startingPrice": 443,
-              "summary": "Tickets as low as $443",
-              "totalPostings": 148
-            }
-          ],
-          "ticketsAvailable": true,
+          "ticketsAvailable": false,
           "timeValid": true,
           "type": {
             "abbreviation": "STD",
@@ -948,17 +983,123 @@
           "text": "Now"
         },
         {
-          "href": "https://www.espn.com/nfl/preview/_/gameId/401873126",
+          "href": "https://www.espn.com/nfl/matchup?gameId=401873126",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
           "rel": [
-            "preview",
+            "teamstats",
             "desktop",
             "event"
           ],
-          "shortText": "Preview",
-          "text": "Preview"
+          "shortText": "Team Stats",
+          "text": "Team Stats"
+        },
+        {
+          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Box Score",
+          "text": "Box Score"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "sportscenter",
+            "app",
+            "event"
+          ],
+          "shortText": "Box Score",
+          "text": "Box Score"
+        },
+        {
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "gamecast",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Gamecast",
+          "text": "Gamecast"
+        },
+        {
+          "href": "http://m.espn.com/nfl/gamecast?gameId=401873126&action=summary",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "gamecast",
+            "mobile",
+            "event"
+          ],
+          "shortText": "Gamecast",
+          "text": "Gamecast"
+        },
+        {
+          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "gamecast",
+            "sportscenter",
+            "app",
+            "event"
+          ],
+          "shortText": "Gamecast",
+          "text": "Gamecast"
+        },
+        {
+          "href": "https://www.espn.com/nfl/recap?gameId=401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Recap",
+          "text": "Recap"
+        },
+        {
+          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Play-by-Play",
+          "text": "Play-by-Play"
+        },
+        {
+          "href": "https://www.espn.com/nfl/video?gameId=401873126",
+          "isExternal": false,
+          "isPremium": false,
+          "language": "en-US",
+          "rel": [
+            "videos",
+            "desktop",
+            "event"
+          ],
+          "shortText": "Videos",
+          "text": "Videos"
         },
         {
           "href": "https://www.espn.com/nfl/odds/_/gameId/401873126",

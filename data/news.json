@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "headline": "Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears",
+      "description": "— Josh Allen threw four touchdown passes and the Bills rallied from a 14-point, first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo its sixth AFC East title in seven years.",
+      "published": "2026-12-20T05:07:32Z",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873126",
+      "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873126.png?templateId=espn.applewatch.awayhome.1",
+      "type": "Recap"
+    },
+    {
+      "headline": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+      "description": "Chicago Bears vs. Buffalo Bills: Game Highlights",
+      "published": "2026-12-20T04:57:07Z",
+      "url": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/9bd060c95f5248f99f81d36cf973b8711437/9bd060c95f5248f99f81d36cf973b8711437.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "Josh Allen fires 4 TD passes, Bills edge Bears, win AFC East",
+      "description": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
+      "published": "2026-12-20T04:56:10Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50832416/bears-bills-josh-allen-caleb-williams",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762239_1296x729_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+      "description": "Check here for Saturday's top moments and TDs.",
+      "published": "2026-12-20T04:47:16Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762225_1296x729_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "Bills DL Landon Jackson exits vs. Bears due to concussion",
+      "description": "The Bills have ruled defensive lineman Landon Jackson out for the remainder of Saturday's game against the Bears with a concussion.",
+      "published": "2026-12-20T02:39:14Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50833543/bills-dl-landon-jackson-exits-vs-bears-due-concussion",
+      "image": "https://a.espncdn.com/photo/2025/0722/r1522248_600x400_3-2.jpg",
+      "type": "HeadlineNews"
+    },
+    {
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "published": "2026-12-20T01:17:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
+      "type": "Story"
+    },
+    {
       "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
       "description": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
       "published": "2026-12-19T16:10:46Z",
@@ -41,27 +89,11 @@
       "type": "Story"
     },
     {
-      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-      "description": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-      "published": "2026-12-18T19:16:22Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
-      "image": "https://a.espncdn.com/photo/2026/1216/16x9.jpg",
-      "type": "Story"
-    },
-    {
       "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
       "description": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
       "published": "2026-12-18T17:24:27Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
       "image": "https://a.espncdn.com/photo/2026/0202/r1609489_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "description": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-      "published": "2026-12-18T18:38:59Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761424_608x342_16-9.jpg",
       "type": "Story"
     },
     {
@@ -86,14 +118,6 @@
       "published": "2026-12-17T18:21:51Z",
       "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ss_20261217_130805765_3794986/ss_20261217_130805765_3794986.jpg",
-      "type": "Media"
-    },
-    {
-      "headline": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "description": "Why Stephen A. says Bears-Bills game is more important for Chicago",
-      "published": "2026-12-16T15:43:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50799593/why-stephen-says-bears-bills-game-more-important-chicago",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1216/ss_20261216_103220326_3793024639/ss_20261216_103220326_3793024639.jpg",
       "type": "Media"
     },
     {
@@ -295,30 +319,6 @@
       "url": "http://www.espn.com/nfl/preview?gameId=401873122",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873122.png?templateId=espn.applewatch.awayhome.1",
       "type": "Preview"
-    },
-    {
-      "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-      "description": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-      "published": "2026-12-10T17:14:49Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757593_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 14 playoff picture: Clinching scenarios, standings",
-      "description": "No teams have clinched a playoff spot this NFL season. Here's how two of them could get into the postseason in Week 14.",
-      "published": "2026-12-09T20:41:51Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756574_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "description": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
-      "published": "2026-12-09T15:53:55Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757528_608x342_16-9.jpg",
-      "type": "Story"
     }
   ]
 }
