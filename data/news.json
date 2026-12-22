@@ -113,14 +113,6 @@
       "type": "Recap"
     },
     {
-      "headline": "Chicago Bears vs. Buffalo Bills: Game Highlights",
-      "description": "Chicago Bears vs. Buffalo Bills: Game Highlights",
-      "published": "2026-12-20T04:57:07Z",
-      "url": "https://www.espn.com/video/clip/_/id/50834795/game-highlights",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/9bd060c95f5248f99f81d36cf973b8711437/9bd060c95f5248f99f81d36cf973b8711437.jpg",
-      "type": "Media"
-    },
-    {
       "headline": "Josh Allen fires 4 TD passes as Bills edge Bears, win AFC East",
       "description": "Ex-Bears WR DJ Moore had two TD catches for the Bills, who scored 24 unanswered after a slow start.",
       "published": "2026-12-20T06:06:24Z",
@@ -319,6 +311,14 @@
       "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
       "image": "https://a.espncdn.com/photo/2026/1129/r1753265_608x342_16-9.jpg",
       "type": "Story"
+    },
+    {
+      "headline": "How fans handle Super Bowl losses",
+      "description": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "published": "2026-12-12T11:52:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1211/dm_261211_NFL_Fans_Video_final/dm_261211_NFL_Fans_Video_final.jpg",
+      "type": "Media"
     }
   ]
 }
