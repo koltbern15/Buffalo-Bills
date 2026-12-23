@@ -170,8 +170,8 @@
     {
       "competitions": [
         {
-          "attendance": 60754,
-          "boxscoreAvailable": true,
+          "attendance": 0,
+          "boxscoreAvailable": false,
           "broadcasts": [
             {
               "lang": "en",
@@ -180,13 +180,13 @@
                 "type": "National"
               },
               "media": {
-                "shortName": "CBS"
+                "shortName": "Netflix"
               },
               "partnered": false,
               "region": "us",
               "type": {
-                "id": "1",
-                "shortName": "TV"
+                "id": "4",
+                "shortName": "Streaming"
               }
             }
           ],
@@ -196,39 +196,330 @@
                 "current": 99
               },
               "homeAway": "home",
-              "id": "2",
+              "id": "7",
               "order": 0,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "12-2",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "6-1",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "6-1",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "34",
-                "value": 34
+              "team": {
+                "abbreviation": "DEN",
+                "displayName": "Denver Broncos",
+                "id": "7",
+                "links": [
+                  {
+                    "href": "https://www.espn.com/nfl/team/_/name/den/denver-broncos",
+                    "rel": [
+                      "clubhouse",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Clubhouse"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+                    "rel": [
+                      "roster",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Roster"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=roster",
+                    "rel": [
+                      "roster",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Roster"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/stats/_/name/den/denver-broncos",
+                    "rel": [
+                      "stats",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Statistics"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=stats",
+                    "rel": [
+                      "stats",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Statistics"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/schedule/_/name/den",
+                    "rel": [
+                      "schedule",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Schedule"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=scores",
+                    "rel": [
+                      "schedule",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Schedule"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/photos/_/name/den",
+                    "rel": [
+                      "photos",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "photos"
+                  },
+                  {
+                    "href": "https://www.vividseats.com/denver-broncos-tickets--sports-nfl-football/performer/234?wsUser=717",
+                    "rel": [
+                      "tickets",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Tickets"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/draft/teams/_/name/den/denver-broncos",
+                    "rel": [
+                      "draftpicks",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Draft Picks"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/transactions/_/name/den",
+                    "rel": [
+                      "transactions",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Transactions"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/injuries/_/name/den",
+                    "rel": [
+                      "injuries",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Injuries"
+                  },
+                  {
+                    "href": "https://www.espn.com/nfl/team/depth/_/name/den",
+                    "rel": [
+                      "depthchart",
+                      "desktop",
+                      "team"
+                    ],
+                    "text": "Depth Chart"
+                  },
+                  {
+                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:7&section=depthchart",
+                    "rel": [
+                      "depthchart",
+                      "sportscenter",
+                      "app",
+                      "team"
+                    ],
+                    "text": "Depth Chart"
+                  }
+                ],
+                "location": "Denver",
+                "logos": [
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+                    "rel": [
+                      "full",
+                      "default"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/den.png",
+                    "rel": [
+                      "full",
+                      "dark"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+                    "rel": [
+                      "full",
+                      "scoreboard"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/den.png",
+                    "rel": [
+                      "full",
+                      "scoreboard",
+                      "dark"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 500,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/grayscale.png",
+                    "rel": [
+                      "full",
+                      "grayscale"
+                    ],
+                    "width": 500
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_on_white_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_white_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_on_black_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_black_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_on_primary_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_primary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_on_secondary_color.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_on_secondary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_black.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_black"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/primary_logo_white.png",
+                    "rel": [
+                      "full",
+                      "primary_logo_white"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_on_white_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_white_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_on_black_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_black_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_on_primary_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_primary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_on_secondary_color.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_on_secondary_color"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_black.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_black"
+                    ],
+                    "width": 4096
+                  },
+                  {
+                    "alt": "",
+                    "height": 4096,
+                    "href": "https://a.espncdn.com/guid/51042145-e3c1-0694-ae0d-f720342ff8fc/logos/secondary_logo_white.png",
+                    "rel": [
+                      "full",
+                      "secondary_logo_white"
+                    ],
+                    "width": 4096
+                  }
+                ],
+                "nickname": "Broncos",
+                "shortDisplayName": "Broncos"
               },
+              "type": "team"
+            },
+            {
+              "curatedRank": {
+                "current": 99
+              },
+              "homeAway": "away",
+              "id": "2",
+              "order": 1,
               "team": {
                 "abbreviation": "BUF",
                 "displayName": "Buffalo Bills",
@@ -542,384 +833,58 @@
                 "nickname": "Bills",
                 "shortDisplayName": "Bills"
               },
-              "type": "team",
-              "winner": true
-            },
-            {
-              "curatedRank": {
-                "current": 99
-              },
-              "homeAway": "away",
-              "id": "3",
-              "order": 1,
-              "record": [
-                {
-                  "abbreviation": "Game",
-                  "description": "Overall Record",
-                  "displayName": "Record Year To Date",
-                  "displayValue": "11-3",
-                  "id": "369",
-                  "shortDisplayName": "YTD",
-                  "type": "total"
-                },
-                {
-                  "description": "Home Record",
-                  "displayName": "Home",
-                  "displayValue": "6-1",
-                  "id": "13",
-                  "shortDisplayName": "HOME",
-                  "type": "home"
-                },
-                {
-                  "description": "Away Record",
-                  "displayName": "Road",
-                  "displayValue": "5-2",
-                  "id": "14",
-                  "shortDisplayName": "AWAY",
-                  "type": "road"
-                }
-              ],
-              "score": {
-                "displayValue": "28",
-                "value": 28
-              },
-              "team": {
-                "abbreviation": "CHI",
-                "displayName": "Chicago Bears",
-                "id": "3",
-                "links": [
-                  {
-                    "href": "https://www.espn.com/nfl/team/_/name/chi/chicago-bears",
-                    "rel": [
-                      "clubhouse",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Clubhouse"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/roster/_/name/chi/chicago-bears",
-                    "rel": [
-                      "roster",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Roster"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=roster",
-                    "rel": [
-                      "roster",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Roster"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/stats/_/name/chi/chicago-bears",
-                    "rel": [
-                      "stats",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Statistics"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=stats",
-                    "rel": [
-                      "stats",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Statistics"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/schedule/_/name/chi",
-                    "rel": [
-                      "schedule",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Schedule"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=scores",
-                    "rel": [
-                      "schedule",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Schedule"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/photos/_/name/chi",
-                    "rel": [
-                      "photos",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "photos"
-                  },
-                  {
-                    "href": "https://www.vividseats.com/chicago-bears-tickets--sports-nfl-football/performer/159?wsUser=717",
-                    "rel": [
-                      "tickets",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Tickets"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/draft/teams/_/name/chi/chicago-bears",
-                    "rel": [
-                      "draftpicks",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Draft Picks"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/transactions/_/name/chi",
-                    "rel": [
-                      "transactions",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Transactions"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/injuries/_/name/chi",
-                    "rel": [
-                      "injuries",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Injuries"
-                  },
-                  {
-                    "href": "https://www.espn.com/nfl/team/depth/_/name/chi",
-                    "rel": [
-                      "depthchart",
-                      "desktop",
-                      "team"
-                    ],
-                    "text": "Depth Chart"
-                  },
-                  {
-                    "href": "sportscenter://x-callback-url/showClubhouse?uid=s:20~l:28~t:3&section=depthchart",
-                    "rel": [
-                      "depthchart",
-                      "sportscenter",
-                      "app",
-                      "team"
-                    ],
-                    "text": "Depth Chart"
-                  }
-                ],
-                "location": "Chicago",
-                "logos": [
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-                    "rel": [
-                      "full",
-                      "default"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/chi.png",
-                    "rel": [
-                      "full",
-                      "dark"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-                    "rel": [
-                      "full",
-                      "scoreboard"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/i/teamlogos/nfl/500-dark/scoreboard/chi.png",
-                    "rel": [
-                      "full",
-                      "scoreboard",
-                      "dark"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 500,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/grayscale.png",
-                    "rel": [
-                      "full",
-                      "grayscale"
-                    ],
-                    "width": 500
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_on_white_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_white_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_on_black_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_black_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_on_primary_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_primary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_on_secondary_color.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_on_secondary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_black.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_black"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/primary_logo_white.png",
-                    "rel": [
-                      "full",
-                      "primary_logo_white"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_on_white_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_white_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_on_black_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_black_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_on_primary_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_primary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_on_secondary_color.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_on_secondary_color"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_black.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_black"
-                    ],
-                    "width": 4096
-                  },
-                  {
-                    "alt": "",
-                    "height": 4096,
-                    "href": "https://a.espncdn.com/guid/19d73366-b5a5-cca2-a176-a2c024ce0bb3/logos/secondary_logo_white.png",
-                    "rel": [
-                      "full",
-                      "secondary_logo_white"
-                    ],
-                    "width": 4096
-                  }
-                ],
-                "nickname": "Bears",
-                "shortDisplayName": "Bears"
-              },
-              "type": "team",
-              "winner": false
+              "type": "team"
             }
           ],
-          "date": "2026-12-20T01:20Z",
-          "id": "401873126",
+          "date": "2026-12-25T21:30Z",
+          "id": "401873142",
           "neutralSite": false,
           "notes": [],
           "status": {
             "clock": 0,
             "displayClock": "0:00",
             "isTBDFlex": false,
-            "period": 4,
+            "period": 0,
             "type": {
-              "completed": true,
-              "description": "Final",
-              "detail": "Final",
-              "id": "3",
-              "name": "STATUS_FINAL",
-              "shortDetail": "Final",
-              "state": "post"
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, December 25th at 4:30 PM EST",
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "shortDetail": "12/25 - 4:30 PM EST",
+              "state": "pre"
             }
           },
-          "ticketsAvailable": false,
+          "tickets": [
+            {
+              "description": "Buffalo Bills at Denver Broncos",
+              "id": "6489674",
+              "links": [
+                {
+                  "href": "https://www.vividseats.com/denver-broncos-tickets-denver-empower-field-at-mile-high-3-4-2026/production/6489674?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "event"
+                  ]
+                },
+                {
+                  "href": "https://www.vividseats.com/empower-field-at-mile-high-tickets/venue/1092?wsUser=717",
+                  "rel": [
+                    "tickets",
+                    "desktop",
+                    "venue"
+                  ]
+                }
+              ],
+              "maxPrice": 4456,
+              "numberAvailable": 1935,
+              "startingPrice": 322,
+              "summary": "Tickets as low as $322",
+              "totalPostings": 759
+            }
+          ],
+          "ticketsAvailable": true,
           "timeValid": true,
           "type": {
             "abbreviation": "STD",
@@ -930,20 +895,20 @@
           },
           "venue": {
             "address": {
-              "city": "Orchard Park",
+              "city": "Denver",
               "country": "USA",
-              "state": "NY",
-              "zipCode": "14127"
+              "state": "CO",
+              "zipCode": "80204"
             },
-            "fullName": "Highmark Stadium"
+            "fullName": "Empower Field at Mile High"
           }
         }
       ],
-      "date": "2026-12-20T01:20Z",
-      "id": "401873126",
+      "date": "2026-12-25T21:30Z",
+      "id": "401873142",
       "links": [
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -956,7 +921,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873126",
+          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873142",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -970,7 +935,7 @@
           "text": "Gamecast"
         },
         {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873126",
+          "href": "https://www.espn.com/nfl/game/_/gameId/401873142",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -983,126 +948,7 @@
           "text": "Now"
         },
         {
-          "href": "https://www.espn.com/nfl/matchup?gameId=401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "teamstats",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Team Stats",
-          "text": "Team Stats"
-        },
-        {
-          "href": "https://www.espn.com/nfl/boxscore/_/gameId/401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "boxscore",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Box Score",
-          "text": "Box Score"
-        },
-        {
-          "href": "https://www.espn.com/nfl/game/_/gameId/401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "http://m.espn.com/nfl/gamecast?gameId=401873126&action=summary",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "mobile",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "sportscenter://x-callback-url/showGame?sportName=football&leagueAbbrev=nfl&gameId=401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "gamecast",
-            "sportscenter",
-            "app",
-            "event"
-          ],
-          "shortText": "Gamecast",
-          "text": "Gamecast"
-        },
-        {
-          "href": "https://www.espn.com/nfl/recap?gameId=401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "recap",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Recap",
-          "text": "Recap"
-        },
-        {
-          "href": "https://www.espn.com/nfl/playbyplay/_/gameId/401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "pbp",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Play-by-Play",
-          "text": "Play-by-Play"
-        },
-        {
-          "href": "https://www.espn.com/nfl/video?gameId=401873126",
-          "isExternal": false,
-          "isPremium": false,
-          "language": "en-US",
-          "rel": [
-            "videos",
-            "desktop",
-            "event"
-          ],
-          "shortText": "Videos",
-          "text": "Videos"
-        },
-        {
-          "href": "https://www.espn.com/nfl/odds/_/gameId/401873126",
+          "href": "https://www.espn.com/nfl/odds/_/gameId/401873142",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1115,7 +961,7 @@
           "text": "Odds"
         },
         {
-          "href": "https://m.espn.com/nfl/odds/_/gameId/401873126",
+          "href": "https://m.espn.com/nfl/odds/_/gameId/401873142",
           "isExternal": false,
           "isPremium": false,
           "language": "en-US",
@@ -1128,7 +974,7 @@
           "text": "Odds"
         }
       ],
-      "name": "Chicago Bears at Buffalo Bills",
+      "name": "Buffalo Bills at Denver Broncos",
       "season": {
         "displayName": "2026",
         "year": 2026
@@ -1139,11 +985,11 @@
         "name": "Regular Season",
         "type": 2
       },
-      "shortName": "CHI @ BUF",
+      "shortName": "BUF @ DEN",
       "timeValid": true,
       "week": {
-        "number": 15,
-        "text": "Week 15"
+        "number": 16,
+        "text": "Week 16"
       }
     }
   ]
