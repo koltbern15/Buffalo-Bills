@@ -877,11 +877,11 @@
                   ]
                 }
               ],
-              "maxPrice": 4456,
-              "numberAvailable": 1935,
+              "maxPrice": 12239,
+              "numberAvailable": 1936,
               "startingPrice": 322,
               "summary": "Tickets as low as $322",
-              "totalPostings": 759
+              "totalPostings": 760
             }
           ],
           "ticketsAvailable": true,
