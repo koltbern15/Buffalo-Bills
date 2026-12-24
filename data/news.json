@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
+      "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+      "published": "2026-12-24T00:26:37Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
+      "type": "HeadlineNews"
+    },
+    {
       "headline": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
       "description": "Why Stephen A. can't dismiss Mahomes, Chiefs when it comes to Bills",
       "published": "2026-12-23T15:51:56Z",
@@ -311,14 +319,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
       "image": "https://a.espncdn.com/photo/2026/1214/r1759811_600x400_3-2.jpg",
       "type": "HeadlineNews"
-    },
-    {
-      "headline": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
-      "description": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
-      "published": "2026-12-14T13:28:06Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759700_608x342_16-9.jpg",
-      "type": "Story"
     }
   ]
 }
