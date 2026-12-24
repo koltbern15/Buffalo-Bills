@@ -1,9 +1,25 @@
 {
   "articles": [
     {
+      "headline": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "description": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+      "published": "2026-12-24T15:05:40Z",
+      "url": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/ss_20261224_083748731_3805429523/ss_20261224_083748731_3805429523.jpg",
+      "type": "Media"
+    },
+    {
+      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "published": "2026-12-24T11:10:04Z",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+      "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
+      "type": "Eticket"
+    },
+    {
       "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
       "description": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
-      "published": "2026-12-24T00:26:37Z",
+      "published": "2026-12-24T14:05:09Z",
       "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763785_1024x576_16-9.jpg",
       "type": "HeadlineNews"
@@ -15,14 +31,6 @@
       "url": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
       "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104558984_3804531/ss_20261223_104558984_3804531.jpg",
       "type": "Media"
-    },
-    {
-      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "description": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-23T19:05:25Z",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-      "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
-      "type": "Eticket"
     },
     {
       "headline": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
@@ -310,14 +318,6 @@
       "published": "2026-12-14T08:18:34Z",
       "url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
       "image": "https://a.espncdn.com/photo/2026/1214/r1759817_600x400_3-2.jpg",
-      "type": "HeadlineNews"
-    },
-    {
-      "headline": "'Nothing wrong with Josh Allen': Bills QB leads comeback win over Packers",
-      "description": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
-      "published": "2026-12-14T07:35:02Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-      "image": "https://a.espncdn.com/photo/2026/1214/r1759811_600x400_3-2.jpg",
       "type": "HeadlineNews"
     }
   ]
