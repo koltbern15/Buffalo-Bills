@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "description": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-25T20:22:01Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
       "description": "Four sacks for the Bills? Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
       "published": "2026-12-25T11:36:28Z",
@@ -38,14 +46,6 @@
       "published": "2026-12-25T03:04:19Z",
       "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763992_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-      "description": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-24T23:59:07Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1764025_608x342_16-9.png",
       "type": "Story"
     },
     {
