@@ -533,6 +533,18 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5076951.png"
         },
         {
+          "id": "4241468",
+          "name": "Phidarian Mathis",
+          "jersey": "72",
+          "position": "DT",
+          "age": 28,
+          "height": "6' 4\"",
+          "weight": "312 lbs",
+          "experience": 5,
+          "college": "Alabama",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241468.png"
+        },
+        {
           "id": "4039303",
           "name": "Ed Oliver",
           "jersey": "91",
@@ -615,6 +627,18 @@
           "experience": 2,
           "college": "Kentucky",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4831989.png"
+        },
+        {
+          "id": "3042717",
+          "name": "Tre'Davious White",
+          "jersey": "27",
+          "position": "CB",
+          "age": 31,
+          "height": "5' 11\"",
+          "weight": "192 lbs",
+          "experience": 9,
+          "college": "LSU",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042717.png"
         },
         {
           "id": "4568624",
@@ -826,18 +850,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430270.png"
         },
         {
-          "id": "4241468",
-          "name": "Phidarian Mathis",
-          "jersey": "72",
-          "position": "DT",
-          "age": 28,
-          "height": "6' 4\"",
-          "weight": "312 lbs",
-          "experience": 5,
-          "college": "Alabama",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241468.png"
-        },
-        {
           "id": "4428232",
           "name": "Dell Pettus",
           "jersey": "31",
@@ -904,18 +916,6 @@
           "experience": 0,
           "college": "Arkansas",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682749.png"
-        },
-        {
-          "id": "3042717",
-          "name": "Tre'Davious White",
-          "jersey": "27",
-          "position": "CB",
-          "age": 31,
-          "height": "5' 11\"",
-          "weight": "192 lbs",
-          "experience": 9,
-          "college": "LSU",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3042717.png"
         }
       ]
     }

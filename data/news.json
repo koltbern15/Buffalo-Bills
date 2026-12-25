@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "description": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-24T23:59:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1764025_608x342_16-9.png",
+      "type": "Story"
+    },
+    {
       "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
       "description": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
       "published": "2026-12-24T21:10:40Z",
@@ -19,7 +27,7 @@
     {
       "headline": "A year after wild OT playoff finish, Broncos' Bo Nix and Bills' Josh Allen hit their stride again",
       "description": "— Heading into the Christmas Day showdown with Josh Allen and the Buffalo Bills, Denver Broncos quarterback Bo Nix finally looks like he's all the...",
-      "published": "2026-12-24T17:06:33Z",
+      "published": "2026-12-24T23:53:32Z",
       "url": "http://www.espn.com/nfl/preview?gameId=401873142",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873142.png?templateId=espn.applewatch.awayhome.1",
       "type": "Preview"
@@ -310,14 +318,6 @@
       "published": "2026-12-15T21:17:13Z",
       "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
       "image": "https://a.espncdn.com/photo/2026/1215/r1760444_608x342_16-9.jpg",
-      "type": "Story"
-    },
-    {
-      "headline": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
-      "description": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
-      "published": "2026-12-15T16:43:24Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
-      "image": "https://a.espncdn.com/photo/2026/1213/nfl_power_rankings_16x9.jpg",
       "type": "Story"
     }
   ]

@@ -1,21 +1,10 @@
 {
   "injuries": [
     {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Knee",
-      "date": "2026-12-23T05:15Z",
-      "athlete": {
-        "name": "Greg Rousseau",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
-      }
-    },
-    {
       "status": "Injured Reserve",
       "type": "Injured Reserve",
       "detail": "Neck",
-      "date": "2026-12-23T01:26Z",
+      "date": "2026-12-24T23:08Z",
       "athlete": {
         "name": "Zane Durant",
         "position": "DT",
@@ -23,10 +12,32 @@
       }
     },
     {
-      "status": "Questionable",
-      "type": "questionable",
+      "status": "Out",
+      "type": "out",
+      "detail": "Concussion",
+      "date": "2026-12-24T22:51Z",
+      "athlete": {
+        "name": "Landon Jackson",
+        "position": "DE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432715.png"
+      }
+    },
+    {
+      "status": "Injured Reserve",
+      "type": "Injured Reserve",
+      "detail": "Ankle",
+      "date": "2026-12-24T22:44Z",
+      "athlete": {
+        "name": "Greg Gaines",
+        "position": "DT",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3127294.png"
+      }
+    },
+    {
+      "status": "Out",
+      "type": "out",
       "detail": "Thumb",
-      "date": "2026-12-23T00:50Z",
+      "date": "2026-12-24T22:14Z",
       "athlete": {
         "name": "Keleki Latu",
         "position": "TE",
@@ -36,12 +47,12 @@
     {
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Ankle",
-      "date": "2026-12-22T23:01Z",
+      "detail": "Knee",
+      "date": "2026-12-24T22:07Z",
       "athlete": {
-        "name": "Greg Gaines",
-        "position": "DT",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3127294.png"
+        "name": "Greg Rousseau",
+        "position": "LB",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
       }
     },
     {
@@ -182,17 +193,6 @@
         "name": "Josh Allen",
         "position": "QB",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Concussion",
-      "date": "2026-12-20T02:03Z",
-      "athlete": {
-        "name": "Landon Jackson",
-        "position": "DE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432715.png"
       }
     },
     {
