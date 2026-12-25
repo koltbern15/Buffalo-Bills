@@ -878,10 +878,10 @@
                 }
               ],
               "maxPrice": 10670,
-              "numberAvailable": 1373,
-              "startingPrice": 376,
-              "summary": "Tickets as low as $376",
-              "totalPostings": 646
+              "numberAvailable": 1234,
+              "startingPrice": 387,
+              "summary": "Tickets as low as $387",
+              "totalPostings": 581
             }
           ],
           "ticketsAvailable": true,
