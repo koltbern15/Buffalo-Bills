@@ -1,6 +1,14 @@
 {
   "articles": [
     {
+      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "description": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-26T19:59:29Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
+      "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
+      "type": "Story"
+    },
+    {
       "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
       "description": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
       "published": "2026-12-26T17:55:41Z",
@@ -71,14 +79,6 @@
       "url": "http://www.espn.com/nfl/recap?gameId=401873142",
       "image": "https://s.espncdn.com/stitcher/sports/football/nfl/events/401873142.png?templateId=espn.applewatch.awayhome.1",
       "type": "Recap"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
-      "description": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-25T23:39:44Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16",
-      "image": "https://a.espncdn.com/photo/2026/1225/r1764100_1296x729_16-9.png",
-      "type": "Story"
     },
     {
       "headline": "NFL Christmas Day, Week 16 predictions: Upsets, stat lines, TD scorers, more",
@@ -159,14 +159,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
       "image": "https://a.espncdn.com/photo/2026/1221/r1762985_608x342_16-9.jpg",
       "type": "Story"
-    },
-    {
-      "headline": "Cook won't address potential frustrations after Bills' win",
-      "description": "Nick Suss discusses Bills RB James Cook not wanting to talk about his potential frustrations in win over the Bears.",
-      "published": "2026-12-22T22:55:45Z",
-      "url": "https://www.espn.com/video/clip/_/id/50862275/cook-address-potential-frustrations-bills-win",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1222/dm_261222_NFL_InstantAnalysis_Bills_12-22_IA/dm_261222_NFL_InstantAnalysis_Bills_12-22_IA.jpg",
-      "type": "Media"
     },
     {
       "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
@@ -318,6 +310,14 @@
       "published": "2026-12-19T11:00:12Z",
       "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760771_608x342_16-9.jpg",
+      "type": "Story"
+    },
+    {
+      "headline": "The Bears' WR room post-DJ Moore is deep and thriving",
+      "description": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
+      "published": "2026-12-19T11:49:59Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761688_2_1296x729_16-9.jpg",
       "type": "Story"
     }
   ]
