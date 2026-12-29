@@ -1,9 +1,19 @@
 {
   "injuries": [
     {
+      "status": "Active",
+      "type": "active",
+      "date": "2026-12-28T21:19Z",
+      "athlete": {
+        "name": "Zach Davidson",
+        "position": "TE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4746079.png"
+      }
+    },
+    {
       "status": "Questionable",
       "type": "questionable",
-      "detail": "Leg",
+      "detail": "Hip",
       "date": "2026-12-28T18:40Z",
       "athlete": {
         "name": "Dalton Kincaid",
