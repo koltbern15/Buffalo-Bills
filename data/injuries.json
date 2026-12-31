@@ -3,6 +3,28 @@
     {
       "status": "Questionable",
       "type": "questionable",
+      "detail": "Ankle",
+      "date": "2026-12-30T21:40Z",
+      "athlete": {
+        "name": "Dawson Knox",
+        "position": "TE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
+      }
+    },
+    {
+      "status": "Questionable",
+      "type": "questionable",
+      "detail": "Hip",
+      "date": "2026-12-30T21:35Z",
+      "athlete": {
+        "name": "Dalton Kincaid",
+        "position": "TE",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
+      }
+    },
+    {
+      "status": "Questionable",
+      "type": "questionable",
       "detail": "Knee",
       "date": "2026-12-30T21:28Z",
       "athlete": {
@@ -31,17 +53,6 @@
         "name": "Terrel Bernard",
         "position": "LB",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259166.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Ankle",
-      "date": "2026-12-30T21:25Z",
-      "athlete": {
-        "name": "Dawson Knox",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
       }
     },
     {
@@ -96,17 +107,6 @@
         "name": "Zach Davidson",
         "position": "TE",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4746079.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Hip",
-      "date": "2026-12-28T18:40Z",
-      "athlete": {
-        "name": "Dalton Kincaid",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
       }
     },
     {
