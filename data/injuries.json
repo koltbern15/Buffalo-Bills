@@ -1,169 +1,184 @@
 {
-  "injuries": [
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Calf",
-      "date": "2026-12-31T13:23Z",
-      "athlete": {
-        "name": "DeWayne Carter",
-        "position": "DT",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426883.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Ankle",
-      "date": "2026-12-30T21:40Z",
-      "athlete": {
-        "name": "Dawson Knox",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Hip",
-      "date": "2026-12-30T21:35Z",
-      "athlete": {
-        "name": "Dalton Kincaid",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Knee",
-      "date": "2026-12-30T21:28Z",
-      "athlete": {
-        "name": "Greg Rousseau",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Groin",
-      "date": "2026-12-30T21:28Z",
-      "athlete": {
-        "name": "Javon Solomon",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428548.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Chest",
-      "date": "2026-12-30T21:27Z",
-      "athlete": {
-        "name": "Terrel Bernard",
-        "position": "LB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259166.png"
-      }
-    },
-    {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Hamstring",
-      "date": "2026-12-30T19:12Z",
-      "athlete": {
-        "name": "Joshua Palmer",
-        "position": "WR",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242433.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Knee",
-      "date": "2026-12-30T17:29Z",
-      "athlete": {
-        "name": "DJ Moore",
-        "position": "WR",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Thumb",
-      "date": "2026-12-29T12:07Z",
-      "athlete": {
-        "name": "Keleki Latu",
-        "position": "TE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
-      }
-    },
-    {
-      "status": "Questionable",
-      "type": "questionable",
-      "detail": "Concussion",
-      "date": "2026-12-29T12:07Z",
-      "athlete": {
-        "name": "Landon Jackson",
-        "position": "DE",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432715.png"
-      }
-    },
-    {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Neck",
-      "date": "2026-12-24T23:08Z",
-      "athlete": {
-        "name": "Zane Durant",
-        "position": "DT",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685347.png"
-      }
-    },
-    {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Ankle",
-      "date": "2026-12-24T22:44Z",
-      "athlete": {
-        "name": "Greg Gaines",
-        "position": "DT",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3127294.png"
-      }
-    },
-    {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Forearm",
-      "date": "2026-12-15T19:25Z",
-      "athlete": {
-        "name": "Dee Alford",
-        "position": "CB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
-      }
-    },
-    {
-      "status": "Injured Reserve",
-      "type": "Injured Reserve",
-      "detail": "Back",
-      "date": "2026-11-18T01:37Z",
-      "athlete": {
-        "name": "Ar'maj Reed-Adams",
-        "position": "G",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4606712.png"
-      }
-    },
-    {
-      "status": "Out",
-      "type": "out",
-      "detail": "Neck",
-      "date": "2026-09-08T20:42Z",
-      "athlete": {
-        "name": "Dorian Strong",
-        "position": "CB",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568703.png"
-      }
-    }
-  ]
+ "injuries": [
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Calf",
+   "date": "2026-12-31T13:23Z",
+   "athlete": {
+    "id": "4426883",
+    "name": "DeWayne Carter",
+    "position": "DT",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426883.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Ankle",
+   "date": "2026-12-30T21:40Z",
+   "athlete": {
+    "id": "3930086",
+    "name": "Dawson Knox",
+    "position": "TE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Hip",
+   "date": "2026-12-30T21:35Z",
+   "athlete": {
+    "id": "4385690",
+    "name": "Dalton Kincaid",
+    "position": "TE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Knee",
+   "date": "2026-12-30T21:28Z",
+   "athlete": {
+    "id": "4362506",
+    "name": "Greg Rousseau",
+    "position": "LB",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Groin",
+   "date": "2026-12-30T21:28Z",
+   "athlete": {
+    "id": "4428548",
+    "name": "Javon Solomon",
+    "position": "LB",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428548.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Chest",
+   "date": "2026-12-30T21:27Z",
+   "athlete": {
+    "id": "4259166",
+    "name": "Terrel Bernard",
+    "position": "LB",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259166.png"
+   }
+  },
+  {
+   "status": "Injured Reserve",
+   "type": "Injured Reserve",
+   "detail": "Hamstring",
+   "date": "2026-12-30T19:12Z",
+   "athlete": {
+    "id": "4242433",
+    "name": "Joshua Palmer",
+    "position": "WR",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242433.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Knee",
+   "date": "2026-12-30T17:29Z",
+   "athlete": {
+    "id": "3915416",
+    "name": "DJ Moore",
+    "position": "WR",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Thumb",
+   "date": "2026-12-29T12:07Z",
+   "athlete": {
+    "id": "4688552",
+    "name": "Keleki Latu",
+    "position": "TE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
+   }
+  },
+  {
+   "status": "Questionable",
+   "type": "questionable",
+   "detail": "Concussion",
+   "date": "2026-12-29T12:07Z",
+   "athlete": {
+    "id": "4432715",
+    "name": "Landon Jackson",
+    "position": "DE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432715.png"
+   }
+  },
+  {
+   "status": "Injured Reserve",
+   "type": "Injured Reserve",
+   "detail": "Neck",
+   "date": "2026-12-24T23:08Z",
+   "athlete": {
+    "id": "4685347",
+    "name": "Zane Durant",
+    "position": "DT",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685347.png"
+   }
+  },
+  {
+   "status": "Injured Reserve",
+   "type": "Injured Reserve",
+   "detail": "Ankle",
+   "date": "2026-12-24T22:44Z",
+   "athlete": {
+    "id": "3127294",
+    "name": "Greg Gaines",
+    "position": "DT",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3127294.png"
+   }
+  },
+  {
+   "status": "Injured Reserve",
+   "type": "Injured Reserve",
+   "detail": "Forearm",
+   "date": "2026-12-15T19:25Z",
+   "athlete": {
+    "id": "4401823",
+    "name": "Dee Alford",
+    "position": "CB",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4401823.png"
+   }
+  },
+  {
+   "status": "Injured Reserve",
+   "type": "Injured Reserve",
+   "detail": "Back",
+   "date": "2026-11-18T01:37Z",
+   "athlete": {
+    "id": "4606712",
+    "name": "Ar'maj Reed-Adams",
+    "position": "G",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4606712.png"
+   }
+  },
+  {
+   "status": "Out",
+   "type": "out",
+   "detail": "Neck",
+   "date": "2026-09-08T20:42Z",
+   "athlete": {
+    "id": "4568703",
+    "name": "Dorian Strong",
+    "position": "CB",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568703.png"
+   }
+  }
+ ]
 }

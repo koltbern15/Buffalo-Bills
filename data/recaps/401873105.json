@@ -1,0 +1,888 @@
+{
+ "id": "401873105",
+ "date": "2026-12-06T21:25Z",
+ "state": "post",
+ "detail": "Final",
+ "venue": "Gillette Stadium",
+ "attendance": 64628,
+ "headline": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
+ "description": "With the Patriots clinging to a two-point lead and their defense staring at Bills quarterback Josh Allen as he lined up less than a yard from the goal line, linebacker Christian Elliss knew what was coming.",
+ "url": "http://www.espn.com/nfl/recap?gameId=401873105",
+ "us": {
+  "abbr": "BUF",
+  "name": "Buffalo Bills",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+  "homeAway": "away",
+  "score": 24,
+  "winner": false,
+  "periods": [
+   "7",
+   "3",
+   "7",
+   "7"
+  ],
+  "stats": {
+   "firstDowns": "20",
+   "firstDownsPassing": "8",
+   "firstDownsRushing": "9",
+   "firstDownsPenalty": "3",
+   "thirdDownEff": "4-10",
+   "fourthDownEff": "0-2",
+   "totalOffensivePlays": "57",
+   "totalYards": "353",
+   "yardsPerPlay": "6.2",
+   "totalDrives": "9",
+   "netPassingYards": "217",
+   "completionAttempts": "18/31",
+   "yardsPerPass": "7.0",
+   "interceptions": "1",
+   "sacksYardsLost": "0-0",
+   "rushingYards": "136",
+   "rushingAttempts": "26",
+   "yardsPerRushAttempt": "5.2",
+   "redZoneAttempts": "2-3",
+   "totalPenaltiesYards": "7-52",
+   "turnovers": "1",
+   "fumblesLost": "0",
+   "defensiveTouchdowns": "0",
+   "possessionTime": "25:16"
+  },
+  "leaders": [
+   {
+    "title": "Passing Yards",
+    "id": "3918298",
+    "name": "Josh Allen",
+    "line": "18/31, 217 YDS, 2 TD, 1 INT"
+   },
+   {
+    "title": "Rushing Yards",
+    "id": "3918298",
+    "name": "Josh Allen",
+    "line": "8 CAR, 70 YDS"
+   },
+   {
+    "title": "Receiving Yards",
+    "id": "4373678",
+    "name": "Khalil Shakir",
+    "line": "5 REC, 90 YDS, 1 TD"
+   },
+   {
+    "title": "Sacks",
+    "id": "4039303",
+    "name": "Ed Oliver",
+    "line": "1.5"
+   },
+   {
+    "title": "Tackles",
+    "id": "4568624",
+    "name": "Dorian Williams",
+    "line": "7"
+   }
+  ]
+ },
+ "them": {
+  "abbr": "NE",
+  "name": "New England Patriots",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+  "homeAway": "home",
+  "score": 26,
+  "winner": true,
+  "periods": [
+   "7",
+   "13",
+   "3",
+   "3"
+  ],
+  "stats": {
+   "firstDowns": "20",
+   "firstDownsPassing": "10",
+   "firstDownsRushing": "7",
+   "firstDownsPenalty": "3",
+   "thirdDownEff": "4-12",
+   "fourthDownEff": "2-2",
+   "totalOffensivePlays": "60",
+   "totalYards": "361",
+   "yardsPerPlay": "6.0",
+   "totalDrives": "10",
+   "netPassingYards": "222",
+   "completionAttempts": "19/25",
+   "yardsPerPass": "7.2",
+   "interceptions": "0",
+   "sacksYardsLost": "6-43",
+   "rushingYards": "139",
+   "rushingAttempts": "29",
+   "yardsPerRushAttempt": "4.8",
+   "redZoneAttempts": "1-4",
+   "totalPenaltiesYards": "8-65",
+   "turnovers": "0",
+   "fumblesLost": "0",
+   "defensiveTouchdowns": "0",
+   "possessionTime": "34:44"
+  },
+  "leaders": [
+   {
+    "title": "Passing Yards",
+    "id": "4240391",
+    "name": "Tommy DeVito",
+    "line": "19/25, 265 YDS, 2 TD"
+   },
+   {
+    "title": "Rushing Yards",
+    "id": "4569173",
+    "name": "Rhamondre Stevenson",
+    "line": "17 CAR, 92 YDS"
+   },
+   {
+    "title": "Receiving Yards",
+    "id": "4427095",
+    "name": "DeMario Douglas",
+    "line": "5 REC, 76 YDS"
+   },
+   {
+    "title": "Tackles",
+    "id": "4245273",
+    "name": "Christian Elliss",
+    "line": "12"
+   }
+  ]
+ },
+ "scoring": [
+  {
+   "team": "NE",
+   "period": 1,
+   "clock": "11:59",
+   "text": "Eli Raridon 1 Yd pass from Tommy DeVito (Andy Borregales Kick)",
+   "type": "Touchdown",
+   "home": 7,
+   "away": 0
+  },
+  {
+   "team": "BUF",
+   "period": 1,
+   "clock": "10:25",
+   "text": "Khalil Shakir 61 Yd pass from Josh Allen (Tyler Bass Kick)",
+   "type": "Touchdown",
+   "home": 7,
+   "away": 7
+  },
+  {
+   "team": "NE",
+   "period": 2,
+   "clock": "13:19",
+   "text": "Hunter Henry 25 Yd pass from Tommy DeVito (Andy Borregales Kick)",
+   "type": "Touchdown",
+   "home": 14,
+   "away": 7
+  },
+  {
+   "team": "NE",
+   "period": 2,
+   "clock": "4:27",
+   "text": "Andy Borregales 30 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 17,
+   "away": 7
+  },
+  {
+   "team": "NE",
+   "period": 2,
+   "clock": "2:06",
+   "text": "Andy Borregales 35 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 20,
+   "away": 7
+  },
+  {
+   "team": "BUF",
+   "period": 2,
+   "clock": "0:30",
+   "text": "Tyler Bass 49 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 20,
+   "away": 10
+  },
+  {
+   "team": "NE",
+   "period": 3,
+   "clock": "9:31",
+   "text": "Andy Borregales 54 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 23,
+   "away": 10
+  },
+  {
+   "team": "BUF",
+   "period": 3,
+   "clock": "5:16",
+   "text": "Dalton Kincaid 7 Yd pass from Josh Allen (Tyler Bass Kick)",
+   "type": "Touchdown",
+   "home": 23,
+   "away": 17
+  },
+  {
+   "team": "BUF",
+   "period": 4,
+   "clock": "11:27",
+   "text": "James Cook III 5 Yd Rush (Tyler Bass Kick)",
+   "type": "Touchdown",
+   "home": 23,
+   "away": 24
+  },
+  {
+   "team": "NE",
+   "period": 4,
+   "clock": "7:13",
+   "text": "Andy Borregales 41 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 26,
+   "away": 24
+  }
+ ],
+ "box": [
+  {
+   "name": "passing",
+   "title": "Passing",
+   "labels": [
+    "C/ATT",
+    "YDS",
+    "AVG",
+    "TD",
+    "INT",
+    "SACKS",
+    "QBR",
+    "RTG"
+   ],
+   "rows": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen",
+     "stats": [
+      "18/31",
+      "217",
+      "7.0",
+      "2",
+      "1",
+      "0-0",
+      "76.0",
+      "87.7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "rushing",
+   "title": "Rushing",
+   "labels": [
+    "CAR",
+    "YDS",
+    "AVG",
+    "TD",
+    "LONG"
+   ],
+   "rows": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen",
+     "stats": [
+      "8",
+      "70",
+      "8.8",
+      "0",
+      "20"
+     ]
+    },
+    {
+     "id": "4379399",
+     "name": "James Cook III",
+     "stats": [
+      "15",
+      "53",
+      "3.5",
+      "1",
+      "6"
+     ]
+    },
+    {
+     "id": "4037235",
+     "name": "Greg Dortch",
+     "stats": [
+      "1",
+      "7",
+      "7.0",
+      "0",
+      "7"
+     ]
+    },
+    {
+     "id": "3915411",
+     "name": "Ty Johnson",
+     "stats": [
+      "2",
+      "6",
+      "3.0",
+      "0",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "receiving",
+   "title": "Receiving",
+   "labels": [
+    "REC",
+    "YDS",
+    "AVG",
+    "TD",
+    "LONG",
+    "TGTS"
+   ],
+   "rows": [
+    {
+     "id": "4373678",
+     "name": "Khalil Shakir",
+     "stats": [
+      "5",
+      "90",
+      "18.0",
+      "1",
+      "61",
+      "7"
+     ]
+    },
+    {
+     "id": "4385690",
+     "name": "Dalton Kincaid",
+     "stats": [
+      "4",
+      "41",
+      "10.3",
+      "1",
+      "19",
+      "7"
+     ]
+    },
+    {
+     "id": "3915416",
+     "name": "DJ Moore",
+     "stats": [
+      "4",
+      "35",
+      "8.8",
+      "0",
+      "18",
+      "5"
+     ]
+    },
+    {
+     "id": "3930086",
+     "name": "Dawson Knox",
+     "stats": [
+      "1",
+      "20",
+      "20.0",
+      "0",
+      "20",
+      "3"
+     ]
+    },
+    {
+     "id": "3915411",
+     "name": "Ty Johnson",
+     "stats": [
+      "1",
+      "11",
+      "11.0",
+      "0",
+      "11",
+      "2"
+     ]
+    },
+    {
+     "id": "4241476",
+     "name": "Tyrell Shavers",
+     "stats": [
+      "1",
+      "10",
+      "10.0",
+      "0",
+      "10",
+      "3"
+     ]
+    },
+    {
+     "id": "4379399",
+     "name": "James Cook III",
+     "stats": [
+      "2",
+      "10",
+      "5.0",
+      "0",
+      "9",
+      "2"
+     ]
+    },
+    {
+     "id": "4573699",
+     "name": "Jackson Hawes",
+     "stats": [
+      "0",
+      "0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+     ]
+    },
+    {
+     "id": "4683153",
+     "name": "Skyler Bell",
+     "stats": [
+      "0",
+      "0",
+      "0.0",
+      "0",
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "defensive",
+   "title": "Defense",
+   "labels": [
+    "TOT",
+    "SOLO",
+    "SACKS",
+    "TFL",
+    "PD",
+    "QB HTS",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4568624",
+     "name": "Dorian Williams",
+     "stats": [
+      "7",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4379778",
+     "name": "Christian Benford",
+     "stats": [
+      "6",
+      "6",
+      "0",
+      "0",
+      "2",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4039303",
+     "name": "Ed Oliver",
+     "stats": [
+      "6",
+      "3",
+      "1.5",
+      "2",
+      "0",
+      "3",
+      "0"
+     ]
+    },
+    {
+     "id": "4832035",
+     "name": "Davison Igbinosun",
+     "stats": [
+      "6",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4676004",
+     "name": "Cole Bishop",
+     "stats": [
+      "5",
+      "4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4596480",
+     "name": "Jordan Hancock",
+     "stats": [
+      "5",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4036134",
+     "name": "Amani Hooker",
+     "stats": [
+      "4",
+      "3",
+      "0",
+      "1",
+      "1",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4259166",
+     "name": "Terrel Bernard",
+     "stats": [
+      "4",
+      "3",
+      "0",
+      "1",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4426883",
+     "name": "DeWayne Carter",
+     "stats": [
+      "4",
+      "2",
+      "1",
+      "1",
+      "0",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "4362506",
+     "name": "Greg Rousseau",
+     "stats": [
+      "3",
+      "1",
+      "1",
+      "0",
+      "0",
+      "2",
+      "0"
+     ]
+    },
+    {
+     "id": "4870886",
+     "name": "TJ Parker",
+     "stats": [
+      "3",
+      "1",
+      "1.5",
+      "1",
+      "0",
+      "2",
+      "0"
+     ]
+    },
+    {
+     "id": "4036060",
+     "name": "Damar Hamlin",
+     "stats": [
+      "2",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4044133",
+     "name": "Sam Franklin Jr.",
+     "stats": [
+      "2",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3116733",
+     "name": "Bradley Chubb",
+     "stats": [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3127294",
+     "name": "Greg Gaines",
+     "stats": [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4432715",
+     "name": "Landon Jackson",
+     "stats": [
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3918298",
+     "name": "Josh Allen",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4573699",
+     "name": "Jackson Hawes",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4594321",
+     "name": "Kaleb Elarms-Orr",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4682758",
+     "name": "Tommy Doman Jr.",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4033234",
+     "name": "Michael Hoecht",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4428548",
+     "name": "Javon Solomon",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4688552",
+     "name": "Keleki Latu",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4831989",
+     "name": "Deone Walker",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kickReturns",
+   "title": "Kick Returns",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "LONG",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4037235",
+     "name": "Greg Dortch",
+     "stats": [
+      "2",
+      "54",
+      "27.0",
+      "32",
+      "0"
+     ]
+    },
+    {
+     "id": "4429501",
+     "name": "Ray Davis",
+     "stats": [
+      "2",
+      "48",
+      "24.0",
+      "26",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "puntReturns",
+   "title": "Punt Returns",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "LONG",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4037235",
+     "name": "Greg Dortch",
+     "stats": [
+      "1",
+      "4",
+      "4.0",
+      "4",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kicking",
+   "title": "Kicking",
+   "labels": [
+    "FG",
+    "PCT",
+    "LONG",
+    "XP",
+    "PTS"
+   ],
+   "rows": [
+    {
+     "id": "3917232",
+     "name": "Tyler Bass",
+     "stats": [
+      "1/1",
+      "100.0",
+      "49",
+      "3/3",
+      "6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "punting",
+   "title": "Punting",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "TB",
+    "In 20",
+    "LONG"
+   ],
+   "rows": [
+    {
+     "id": "4682758",
+     "name": "Tommy Doman Jr.",
+     "stats": [
+      "2",
+      "98",
+      "49.0",
+      "0",
+      "0",
+      "54"
+     ]
+    }
+   ]
+  }
+ ]
+}

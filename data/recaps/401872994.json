@@ -1,0 +1,907 @@
+{
+ "id": "401872994",
+ "date": "2026-10-13T00:15Z",
+ "state": "post",
+ "detail": "Final/OT",
+ "venue": "SoFi Stadium",
+ "attendance": 73882,
+ "headline": "Josh Allen racks up 331 yards and Bills outlast Rams with help from blocked FG for 37-34 win in OT",
+ "description": "Josh Allen realized that his extraordinary efforts throughout this frenetic game might all amount to nothing Monday night when the Buffalo Bills fumbled deep in Rams territory early in overtime.",
+ "url": "http://www.espn.com/nfl/recap?gameId=401872994",
+ "us": {
+  "abbr": "BUF",
+  "name": "Buffalo Bills",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+  "homeAway": "away",
+  "score": 37,
+  "winner": true,
+  "periods": [
+   "6",
+   "7",
+   "6",
+   "15",
+   "3"
+  ],
+  "stats": {
+   "firstDowns": "25",
+   "firstDownsPassing": "7",
+   "firstDownsRushing": "14",
+   "firstDownsPenalty": "4",
+   "thirdDownEff": "2-7",
+   "fourthDownEff": "0-0",
+   "totalOffensivePlays": "57",
+   "totalYards": "436",
+   "yardsPerPlay": "7.6",
+   "totalDrives": "11",
+   "netPassingYards": "202",
+   "completionAttempts": "12/19",
+   "yardsPerPass": "10.1",
+   "interceptions": "1",
+   "sacksYardsLost": "1-8",
+   "rushingYards": "234",
+   "rushingAttempts": "37",
+   "yardsPerRushAttempt": "6.3",
+   "redZoneAttempts": "4-5",
+   "totalPenaltiesYards": "13-112",
+   "turnovers": "2",
+   "fumblesLost": "1",
+   "defensiveTouchdowns": "0",
+   "possessionTime": "30:08"
+  },
+  "leaders": [
+   {
+    "title": "Passing Yards",
+    "id": "3918298",
+    "name": "Josh Allen",
+    "line": "12/19, 210 YDS, 1 TD, 1 INT"
+   },
+   {
+    "title": "Rushing Yards",
+    "id": "3918298",
+    "name": "Josh Allen",
+    "line": "10 CAR, 121 YDS, 1 TD"
+   },
+   {
+    "title": "Receiving Yards",
+    "id": "4373678",
+    "name": "Khalil Shakir",
+    "line": "3 REC, 80 YDS"
+   },
+   {
+    "title": "Sacks",
+    "id": "4426883",
+    "name": "DeWayne Carter",
+    "line": "1"
+   },
+   {
+    "title": "Tackles",
+    "id": "4676004",
+    "name": "Cole Bishop",
+    "line": "11"
+   }
+  ]
+ },
+ "them": {
+  "abbr": "LAR",
+  "name": "Los Angeles Rams",
+  "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+  "homeAway": "home",
+  "score": 34,
+  "winner": false,
+  "periods": [
+   "0",
+   "7",
+   "7",
+   "20",
+   "0"
+  ],
+  "stats": {
+   "firstDowns": "33",
+   "firstDownsPassing": "23",
+   "firstDownsRushing": "6",
+   "firstDownsPenalty": "4",
+   "thirdDownEff": "7-14",
+   "fourthDownEff": "2-2",
+   "totalOffensivePlays": "78",
+   "totalYards": "454",
+   "yardsPerPlay": "5.8",
+   "totalDrives": "10",
+   "netPassingYards": "377",
+   "completionAttempts": "40/54",
+   "yardsPerPass": "6.9",
+   "interceptions": "0",
+   "sacksYardsLost": "1-6",
+   "rushingYards": "77",
+   "rushingAttempts": "23",
+   "yardsPerRushAttempt": "3.3",
+   "redZoneAttempts": "5-5",
+   "totalPenaltiesYards": "11-84",
+   "turnovers": "0",
+   "fumblesLost": "0",
+   "defensiveTouchdowns": "0",
+   "possessionTime": "37:57"
+  },
+  "leaders": [
+   {
+    "title": "Passing Yards",
+    "id": "12483",
+    "name": "Matthew Stafford",
+    "line": "40/54, 383 YDS, 3 TD"
+   },
+   {
+    "title": "Rushing Yards",
+    "id": "4430737",
+    "name": "Kyren Williams",
+    "line": "16 CAR, 49 YDS, 1 TD"
+   },
+   {
+    "title": "Receiving Yards",
+    "id": "4426515",
+    "name": "Puka Nacua",
+    "line": "17 REC, 138 YDS, 1 TD"
+   },
+   {
+    "title": "Sacks",
+    "id": "4682983",
+    "name": "Josaiah Stewart",
+    "line": "1"
+   },
+   {
+    "title": "Tackles",
+    "id": "4243181",
+    "name": "Nate Landman",
+    "line": "13"
+   }
+  ]
+ },
+ "scoring": [
+  {
+   "team": "BUF",
+   "period": 1,
+   "clock": "13:23",
+   "text": "Tyler Bass 49 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 0,
+   "away": 3
+  },
+  {
+   "team": "BUF",
+   "period": 1,
+   "clock": "0:10",
+   "text": "Tyler Bass 23 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 0,
+   "away": 6
+  },
+  {
+   "team": "LAR",
+   "period": 2,
+   "clock": "8:00",
+   "text": "Davante Adams 4 Yd pass from Matthew Stafford (Harrison Mevis Kick)",
+   "type": "Touchdown",
+   "home": 7,
+   "away": 6
+  },
+  {
+   "team": "BUF",
+   "period": 2,
+   "clock": "5:09",
+   "text": "James Cook III 17 Yd Rush (Tyler Bass Kick)",
+   "type": "Touchdown",
+   "home": 7,
+   "away": 13
+  },
+  {
+   "team": "LAR",
+   "period": 3,
+   "clock": "10:11",
+   "text": "Blake Corum 1 Yd Rush (Harrison Mevis Kick)",
+   "type": "Touchdown",
+   "home": 14,
+   "away": 13
+  },
+  {
+   "team": "BUF",
+   "period": 3,
+   "clock": "2:45",
+   "text": "Keon Coleman 7 Yd pass from Josh Allen (Tyler Bass PAT Failed)",
+   "type": "Touchdown",
+   "home": 14,
+   "away": 19
+  },
+  {
+   "team": "LAR",
+   "period": 4,
+   "clock": "14:16",
+   "text": "Puka Nacua 2 Yd pass from Matthew Stafford (Two-Point Pass Conversion Failed)",
+   "type": "Touchdown",
+   "home": 20,
+   "away": 19
+  },
+  {
+   "team": "BUF",
+   "period": 4,
+   "clock": "11:28",
+   "text": "Josh Allen 1 Yd Rush (Josh Allen Pass to Dalton Kincaid for Two-Point Conversion)",
+   "type": "Touchdown",
+   "home": 20,
+   "away": 27
+  },
+  {
+   "team": "LAR",
+   "period": 4,
+   "clock": "7:14",
+   "text": "Davante Adams 5 Yd pass from Matthew Stafford (Harrison Mevis Kick)",
+   "type": "Touchdown",
+   "home": 27,
+   "away": 27
+  },
+  {
+   "team": "BUF",
+   "period": 4,
+   "clock": "1:39",
+   "text": "James Cook III 5 Yd Rush (Tyler Bass Kick)",
+   "type": "Touchdown",
+   "home": 27,
+   "away": 34
+  },
+  {
+   "team": "LAR",
+   "period": 4,
+   "clock": "0:05",
+   "text": "Kyren Williams 1 Yd Rush (Harrison Mevis Kick)",
+   "type": "Touchdown",
+   "home": 34,
+   "away": 34
+  },
+  {
+   "team": "BUF",
+   "period": 5,
+   "clock": "1:55",
+   "text": "Tyler Bass 45 Yd Field Goal",
+   "type": "Field Goal",
+   "home": 34,
+   "away": 37
+  }
+ ],
+ "box": [
+  {
+   "name": "passing",
+   "title": "Passing",
+   "labels": [
+    "C/ATT",
+    "YDS",
+    "AVG",
+    "TD",
+    "INT",
+    "SACKS",
+    "QBR",
+    "RTG"
+   ],
+   "rows": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen",
+     "stats": [
+      "12/19",
+      "210",
+      "11.1",
+      "1",
+      "1",
+      "1-8",
+      "93.8",
+      "96.4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "rushing",
+   "title": "Rushing",
+   "labels": [
+    "CAR",
+    "YDS",
+    "AVG",
+    "TD",
+    "LONG"
+   ],
+   "rows": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen",
+     "stats": [
+      "10",
+      "121",
+      "12.1",
+      "1",
+      "22"
+     ]
+    },
+    {
+     "id": "4379399",
+     "name": "James Cook III",
+     "stats": [
+      "25",
+      "111",
+      "4.4",
+      "2",
+      "18"
+     ]
+    },
+    {
+     "id": "4429501",
+     "name": "Ray Davis",
+     "stats": [
+      "2",
+      "2",
+      "1.0",
+      "0",
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "receiving",
+   "title": "Receiving",
+   "labels": [
+    "REC",
+    "YDS",
+    "AVG",
+    "TD",
+    "LONG",
+    "TGTS"
+   ],
+   "rows": [
+    {
+     "id": "4373678",
+     "name": "Khalil Shakir",
+     "stats": [
+      "3",
+      "80",
+      "26.7",
+      "0",
+      "57",
+      "3"
+     ]
+    },
+    {
+     "id": "3915411",
+     "name": "Ty Johnson",
+     "stats": [
+      "4",
+      "72",
+      "18.0",
+      "0",
+      "40",
+      "4"
+     ]
+    },
+    {
+     "id": "4429501",
+     "name": "Ray Davis",
+     "stats": [
+      "1",
+      "31",
+      "31.0",
+      "0",
+      "31",
+      "1"
+     ]
+    },
+    {
+     "id": "4635008",
+     "name": "Keon Coleman",
+     "stats": [
+      "1",
+      "7",
+      "7.0",
+      "1",
+      "7",
+      "2"
+     ]
+    },
+    {
+     "id": "4379399",
+     "name": "James Cook III",
+     "stats": [
+      "1",
+      "7",
+      "7.0",
+      "0",
+      "7",
+      "1"
+     ]
+    },
+    {
+     "id": "4385690",
+     "name": "Dalton Kincaid",
+     "stats": [
+      "1",
+      "7",
+      "7.0",
+      "0",
+      "7",
+      "2"
+     ]
+    },
+    {
+     "id": "3930086",
+     "name": "Dawson Knox",
+     "stats": [
+      "1",
+      "6",
+      "6.0",
+      "0",
+      "6",
+      "3"
+     ]
+    },
+    {
+     "id": "4683153",
+     "name": "Skyler Bell",
+     "stats": [
+      "0",
+      "0",
+      "0.0",
+      "0",
+      "0",
+      "2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "fumbles",
+   "title": "Fumbles",
+   "labels": [
+    "FUM",
+    "LOST",
+    "REC"
+   ],
+   "rows": [
+    {
+     "id": "4379399",
+     "name": "James Cook III",
+     "stats": [
+      "2",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "4428696",
+     "name": "O'Cyrus Torrence",
+     "stats": [
+      "0",
+      "0",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "defensive",
+   "title": "Defense",
+   "labels": [
+    "TOT",
+    "SOLO",
+    "SACKS",
+    "TFL",
+    "PD",
+    "QB HTS",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4676004",
+     "name": "Cole Bishop",
+     "stats": [
+      "11",
+      "6",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4379778",
+     "name": "Christian Benford",
+     "stats": [
+      "10",
+      "7",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4568624",
+     "name": "Dorian Williams",
+     "stats": [
+      "9",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4034953",
+     "name": "C.J. Gardner-Johnson",
+     "stats": [
+      "7",
+      "4",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4832035",
+     "name": "Davison Igbinosun",
+     "stats": [
+      "7",
+      "4",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4259166",
+     "name": "Terrel Bernard",
+     "stats": [
+      "7",
+      "3",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "4036060",
+     "name": "Damar Hamlin",
+     "stats": [
+      "5",
+      "3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4684527",
+     "name": "T.J. Sanders",
+     "stats": [
+      "5",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4831989",
+     "name": "Deone Walker",
+     "stats": [
+      "4",
+      "2",
+      "0",
+      "1",
+      "0",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "4870886",
+     "name": "TJ Parker",
+     "stats": [
+      "3",
+      "2",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "5143279",
+     "name": "Anthony Kendall",
+     "stats": [
+      "3",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4426883",
+     "name": "DeWayne Carter",
+     "stats": [
+      "2",
+      "1",
+      "1",
+      "1",
+      "0",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "3116733",
+     "name": "Bradley Chubb",
+     "stats": [
+      "2",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3122168",
+     "name": "Trent Sherfield",
+     "stats": [
+      "2",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4033234",
+     "name": "Michael Hoecht",
+     "stats": [
+      "2",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3930086",
+     "name": "Dawson Knox",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4366349",
+     "name": "Joe Andreessen",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4428548",
+     "name": "Javon Solomon",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4594321",
+     "name": "Kaleb Elarms-Orr",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "1",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4688931",
+     "name": "Maxwell Hairston",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "5076951",
+     "name": "Jalon Kilgore",
+     "stats": [
+      "1",
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "3127294",
+     "name": "Greg Gaines",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "id": "4362506",
+     "name": "Greg Rousseau",
+     "stats": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "1",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kickReturns",
+   "title": "Kick Returns",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "LONG",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4429501",
+     "name": "Ray Davis",
+     "stats": [
+      "3",
+      "114",
+      "38.0",
+      "70",
+      "0"
+     ]
+    },
+    {
+     "id": "4037235",
+     "name": "Greg Dortch",
+     "stats": [
+      "4",
+      "105",
+      "26.3",
+      "29",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "puntReturns",
+   "title": "Punt Returns",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "LONG",
+    "TD"
+   ],
+   "rows": [
+    {
+     "id": "4037235",
+     "name": "Greg Dortch",
+     "stats": [
+      "1",
+      "14",
+      "14.0",
+      "14",
+      "0"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "kicking",
+   "title": "Kicking",
+   "labels": [
+    "FG",
+    "PCT",
+    "LONG",
+    "XP",
+    "PTS"
+   ],
+   "rows": [
+    {
+     "id": "3917232",
+     "name": "Tyler Bass",
+     "stats": [
+      "3/3",
+      "100.0",
+      "49",
+      "2/3",
+      "11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "punting",
+   "title": "Punting",
+   "labels": [
+    "NO",
+    "YDS",
+    "AVG",
+    "TB",
+    "In 20",
+    "LONG"
+   ],
+   "rows": [
+    {
+     "id": "4682758",
+     "name": "Tommy Doman Jr.",
+     "stats": [
+      "1",
+      "52",
+      "52.0",
+      "0",
+      "1",
+      "52"
+     ]
+    }
+   ]
+  }
+ ]
+}
