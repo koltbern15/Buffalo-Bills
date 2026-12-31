@@ -39,7 +39,9 @@
     "date": "2027-01-03T18:00Z",
     "name": "BUF @ MIA",
     "week": 17,
+    "weekText": "Week 17",
     "seasonType": 2,
+    "neutral": false,
     "status": {
       "id": "1",
       "name": "STATUS_SCHEDULED",

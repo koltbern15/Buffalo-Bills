@@ -12,7 +12,9 @@
       "date": "2026-09-13T17:00Z",
       "name": "BUF @ HOU",
       "week": 1,
+      "weekText": "Week 1",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -34,14 +36,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png"
       },
       "score": {
-        "us": {
-          "value": 36,
-          "displayValue": "36"
-        },
-        "them": {
-          "value": 31,
-          "displayValue": "31"
-        }
+        "us": 36,
+        "them": 31
       },
       "result": "W",
       "homeAbbr": "HOU",
@@ -52,7 +48,9 @@
       "date": "2026-09-18T00:15Z",
       "name": "DET @ BUF",
       "week": 2,
+      "weekText": "Week 2",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -74,14 +72,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png"
       },
       "score": {
-        "us": {
-          "value": 41,
-          "displayValue": "41"
-        },
-        "them": {
-          "value": 31,
-          "displayValue": "31"
-        }
+        "us": 41,
+        "them": 31
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -92,7 +84,9 @@
       "date": "2026-09-27T17:00Z",
       "name": "LAC @ BUF",
       "week": 3,
+      "weekText": "Week 3",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -114,14 +108,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png"
       },
       "score": {
-        "us": {
-          "value": 24,
-          "displayValue": "24"
-        },
-        "them": {
-          "value": 16,
-          "displayValue": "16"
-        }
+        "us": 24,
+        "them": 16
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -132,7 +120,9 @@
       "date": "2026-10-04T17:00Z",
       "name": "NE @ BUF",
       "week": 4,
+      "weekText": "Week 4",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -154,14 +144,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
       },
       "score": {
-        "us": {
-          "value": 26,
-          "displayValue": "26"
-        },
-        "them": {
-          "value": 29,
-          "displayValue": "29"
-        }
+        "us": 26,
+        "them": 29
       },
       "result": "L",
       "homeAbbr": "BUF",
@@ -172,7 +156,9 @@
       "date": "2026-10-13T00:15Z",
       "name": "BUF @ LAR",
       "week": 5,
+      "weekText": "Week 5",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -195,14 +181,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png"
       },
       "score": {
-        "us": {
-          "value": 37,
-          "displayValue": "37"
-        },
-        "them": {
-          "value": 34,
-          "displayValue": "34"
-        }
+        "us": 37,
+        "them": 34
       },
       "result": "W",
       "homeAbbr": "LAR",
@@ -213,7 +193,9 @@
       "date": "2026-10-18T20:25Z",
       "name": "BUF @ LV",
       "week": 6,
+      "weekText": "Week 6",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -235,14 +217,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png"
       },
       "score": {
-        "us": {
-          "value": 33,
-          "displayValue": "33"
-        },
-        "them": {
-          "value": 30,
-          "displayValue": "30"
-        }
+        "us": 33,
+        "them": 30
       },
       "result": "W",
       "homeAbbr": "LV",
@@ -253,7 +229,9 @@
       "date": "2026-11-01T18:00Z",
       "name": "BAL @ BUF",
       "week": 8,
+      "weekText": "Week 8",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -275,14 +253,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png"
       },
       "score": {
-        "us": {
-          "value": 36,
-          "displayValue": "36"
-        },
-        "them": {
-          "value": 10,
-          "displayValue": "10"
-        }
+        "us": 36,
+        "them": 10
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -293,7 +265,9 @@
       "date": "2026-11-10T01:15Z",
       "name": "BUF @ MIN",
       "week": 9,
+      "weekText": "Week 9",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -315,14 +289,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png"
       },
       "score": {
-        "us": {
-          "value": 23,
-          "displayValue": "23"
-        },
-        "them": {
-          "value": 6,
-          "displayValue": "6"
-        }
+        "us": 23,
+        "them": 6
       },
       "result": "W",
       "homeAbbr": "MIN",
@@ -333,7 +301,9 @@
       "date": "2026-11-15T18:00Z",
       "name": "BUF @ NYJ",
       "week": 10,
+      "weekText": "Week 10",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -355,14 +325,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png"
       },
       "score": {
-        "us": {
-          "value": 31,
-          "displayValue": "31"
-        },
-        "them": {
-          "value": 12,
-          "displayValue": "12"
-        }
+        "us": 31,
+        "them": 12
       },
       "result": "W",
       "homeAbbr": "NYJ",
@@ -373,7 +337,9 @@
       "date": "2026-11-22T18:00Z",
       "name": "MIA @ BUF",
       "week": 11,
+      "weekText": "Week 11",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -395,14 +361,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
       },
       "score": {
-        "us": {
-          "value": 26,
-          "displayValue": "26"
-        },
-        "them": {
-          "value": 9,
-          "displayValue": "9"
-        }
+        "us": 26,
+        "them": 9
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -413,7 +373,9 @@
       "date": "2026-11-27T01:20Z",
       "name": "KC @ BUF",
       "week": 12,
+      "weekText": "Week 12",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -435,14 +397,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png"
       },
       "score": {
-        "us": {
-          "value": 13,
-          "displayValue": "13"
-        },
-        "them": {
-          "value": 10,
-          "displayValue": "10"
-        }
+        "us": 13,
+        "them": 10
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -453,7 +409,9 @@
       "date": "2026-12-06T21:25Z",
       "name": "BUF @ NE",
       "week": 13,
+      "weekText": "Week 13",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -475,14 +433,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png"
       },
       "score": {
-        "us": {
-          "value": 24,
-          "displayValue": "24"
-        },
-        "them": {
-          "value": 26,
-          "displayValue": "26"
-        }
+        "us": 24,
+        "them": 26
       },
       "result": "L",
       "homeAbbr": "NE",
@@ -493,7 +445,9 @@
       "date": "2026-12-14T01:20Z",
       "name": "BUF @ GB",
       "week": 14,
+      "weekText": "Week 14",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -515,14 +469,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png"
       },
       "score": {
-        "us": {
-          "value": 40,
-          "displayValue": "40"
-        },
-        "them": {
-          "value": 37,
-          "displayValue": "37"
-        }
+        "us": 40,
+        "them": 37
       },
       "result": "W",
       "homeAbbr": "GB",
@@ -533,7 +481,9 @@
       "date": "2026-12-20T01:20Z",
       "name": "CHI @ BUF",
       "week": 15,
+      "weekText": "Week 15",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -555,14 +505,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png"
       },
       "score": {
-        "us": {
-          "value": 34,
-          "displayValue": "34"
-        },
-        "them": {
-          "value": 28,
-          "displayValue": "28"
-        }
+        "us": 34,
+        "them": 28
       },
       "result": "W",
       "homeAbbr": "BUF",
@@ -573,7 +517,9 @@
       "date": "2026-12-25T21:30Z",
       "name": "BUF @ DEN",
       "week": 16,
+      "weekText": "Week 16",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "3",
         "name": "STATUS_FINAL",
@@ -595,14 +541,8 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png"
       },
       "score": {
-        "us": {
-          "value": 24,
-          "displayValue": "24"
-        },
-        "them": {
-          "value": 20,
-          "displayValue": "20"
-        }
+        "us": 24,
+        "them": 20
       },
       "result": "W",
       "homeAbbr": "DEN",
@@ -613,7 +553,9 @@
       "date": "2027-01-03T18:00Z",
       "name": "BUF @ MIA",
       "week": 17,
+      "weekText": "Week 17",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "1",
         "name": "STATUS_SCHEDULED",
@@ -647,7 +589,9 @@
       "date": "2027-01-10T05:00Z",
       "name": "NYJ @ BUF",
       "week": 18,
+      "weekText": "Week 18",
       "seasonType": 2,
+      "neutral": false,
       "status": {
         "id": "1",
         "name": "STATUS_SCHEDULED",
