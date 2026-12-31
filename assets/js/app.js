@@ -14,10 +14,15 @@
     { id: 'news', label: '📰 News' },
   ];
 
-  const data = {}; // cache of loaded snapshots, keyed by name
+  const data = {}; // everything we render from, keyed by name
+  const SNAPSHOTS = ['team', 'schedule', 'roster', 'standings', 'news', 'game', 'injuries', 'weather', 'teamstats', 'players'];
+  const fetchedAt = {}; // when each entry was last fetched live from the source
+  const recaps = {};    // game id -> recap
+  let snapshotStamp = null; // updatedAt of the snapshots we've loaded
+  let liveAt = 0;           // last successful live refresh
   let liveTimer = null;
-  let countdownTimer = null;
-  let polled = null; // freshest Bills game from polling ESPN directly; beats stale snapshots
+  let polled = null; // freshest Bills game from ESPN; beats stale snapshots
+  let shown = '';    // signature of what's on screen, to skip pointless redraws
 
   // Score as a display string. Older snapshots stored ESPN's { value, displayValue }.
   const sc = (s) => {
@@ -28,32 +33,74 @@
 
   // ---- data loading -----------------------------------------------------
 
-  async function snap(name) {
+  async function getSnapshot(name) {
     try {
       const res = await fetch(C.snapshot(name), { cache: 'no-store' });
-      if (!res.ok) throw new Error(res.status);
-      data[name] = await res.json();
-    } catch (e) {
-      if (!data[name]) data[name] = null;
-    }
-    return data[name];
+      return res.ok ? await res.json() : null;
+    } catch (e) { return null; }
   }
 
-  async function loadAll() {
-    await Promise.all(
-      ['team', 'schedule', 'roster', 'standings', 'news', 'game', 'injuries', 'weather', 'meta']
-        .map((n) => snap(n))
-    );
+  // Load the committed snapshots, but only when newer ones were published, and
+  // never over something fetched live more recently.
+  async function loadSnapshots() {
+    const meta = await getSnapshot('meta');
+    if (!meta || meta.updatedAt === snapshotStamp) return;
+    const stamp = new Date(meta.updatedAt).getTime();
+    await Promise.all(SNAPSHOTS.map(async (n) => {
+      const v = await getSnapshot(n);
+      if (v && !(fetchedAt[n] > stamp)) data[n] = v;
+    }));
+    snapshotStamp = meta.updatedAt;
     applyPolled();
   }
 
-  // Snapshots can be hours old (GitHub runs scheduled jobs late), so they must
-  // not overwrite what we just polled live for the same game.
+  // Refresh from the source, so an open page is current no matter when the
+  // scheduled job last ran. Anything that fails keeps what we already have.
+  let refreshing = null;
+  function refreshLive() {
+    if (!refreshing) refreshing = doRefresh().finally(() => { refreshing = null; });
+    return refreshing;
+  }
+  async function doRefresh() {
+    const take = async (name, fn) => {
+      try { data[name] = await fn(); fetchedAt[name] = Date.now(); return true; } catch (e) { return false; }
+    };
+    const ok = await Promise.all([
+      take('news', ESPN.news),
+      take('injuries', ESPN.injuries),
+      take('standings', ESPN.standings),
+      take('game', async () => {
+        const live = await ESPN.liveGame();
+        polled = live;
+        return { live };
+      }),
+      take('team', ESPN.team),
+      take('teamstats', ESPN.teamStats),
+      take('schedule', ESPN.schedule),
+    ]);
+    applyPolled();
+    if (ok.slice(0, 4).every(Boolean)) liveAt = Date.now();
+    updateUI();
+    if (data.game.next && await take('weather', () => ESPN.weather(data.game.next))) updateUI();
+  }
+
+  // Snapshots can be hours old, so they must not overwrite what we just fetched
+  // for the same game. "Next" always comes from the schedule.
   function applyPolled() {
-    if (!polled) return;
     data.game = data.game || {};
-    const snapLive = data.game.live;
-    if (!snapLive || snapLive.id === polled.id) data.game.live = Object.assign({}, snapLive, polled);
+    const l = data.game.live;
+    if (polled && (!l || l.id === polled.id)) data.game.live = Object.assign({}, l, polled);
+    data.game.next = upcomingGame();
+  }
+
+  const MAX_GAME = 5 * 3600 * 1000;
+  const kickoff = (e) => new Date(e.date).getTime();
+  // The game being played now or the next one to be played.
+  function upcomingGame() {
+    const l = data.game && data.game.live;
+    return ((data.schedule && data.schedule.events) || [])
+      .filter((e) => (e.status || {}).state !== 'post' && kickoff(e) + MAX_GAME > Date.now() && !(l && l.id === e.id && l.state === 'post'))
+      .sort((a, b) => kickoff(a) - kickoff(b))[0] || null;
   }
 
   // ---- team state detection ---------------------------------------------
@@ -94,61 +141,24 @@
 
   async function pollLive() {
     try {
-      const res = await fetch(C.live.scoreboard, { cache: 'no-store' });
-      if (!res.ok) return;
-      const sb = await res.json();
-      const ev = (sb.events || []).find((e) =>
-        (e.competitions || []).some((c) => (c.competitors || []).some((t) => t.team && t.team.abbreviation === C.TEAM_ABBR)));
-      if (!ev) return;
-      const c = ev.competitions[0];
-      const comps = c.competitors || [];
-      const us = comps.find((x) => x.team.abbreviation === C.TEAM_ABBR) || {};
-      const them = comps.find((x) => x.team.abbreviation !== C.TEAM_ABBR) || {};
-      const st = (c.status && c.status.type) || {};
-      const odds = c.odds && c.odds[0];
-      const next = {
-        id: ev.id, name: ev.shortName, date: ev.date,
-        state: st.state, status: st, clock: c.status && c.status.displayClock, period: c.status && c.status.period,
-        us: { abbr: us.team && us.team.abbreviation, score: us.score, homeAway: us.homeAway, logo: us.team && us.team.logo },
-        them: { abbr: them.team && them.team.abbreviation, name: them.team && them.team.displayName, score: them.score, homeAway: them.homeAway, logo: them.team && them.team.logo },
-      };
-      if (odds) next.odds = { details: odds.details, overUnder: odds.overUnder };
-      if (polled && polled.id === ev.id && polled.winProbability != null) next.winProbability = polled.winProbability;
-      if (st.state === 'in' || st.state === 'post') {
-        try {
-          const sres = await fetch(C.live.summary(ev.id), { cache: 'no-store' });
-          if (sres.ok) {
-            const sum = await sres.json();
-            const wp = sum.winprobability && sum.winprobability[sum.winprobability.length - 1];
-            if (wp) {
-              const homeIsBills = us.homeAway === 'home';
-              next.winProbability = Math.round((homeIsBills ? wp.homeWinPercentage : 1 - wp.homeWinPercentage) * 100);
-            }
-          }
-        } catch (e) { /* optional */ }
-      }
-      polled = next;
+      const g = await ESPN.liveGame();
+      const wasLive = teamState() === 'live';
+      if (!g) { polled = null; data.game.live = null; } else polled = g;
       applyPolled();
       renderHeader();
-      if (location.hash.replace('#', '') === 'home' || !location.hash) renderHero();
+      if (currentTab() === 'home') renderHero();
       manageLivePolling();
-    } catch (e) { /* offline / blocked — snapshots carry us */ }
+      // Final whistle: pick up the new record, standings and result.
+      if (wasLive && g && g.state === 'post') refreshLive();
+    } catch (e) { /* offline / blocked — try again next tick */ }
   }
 
-  // Poll ESPN directly from shortly before kickoff until the game is final.
-  // This can't wait for a snapshot to say "in progress": scheduled snapshot
-  // runs are hours apart, so they almost never land during a game.
+  // Poll from shortly before kickoff until the game is final.
   const PRE_KICKOFF = 15 * 60 * 1000;
-  const MAX_GAME = 5 * 3600 * 1000;
   function shouldPoll() {
     const g = data.game || {};
     if (g.live && g.live.state === 'in') return true;
-    const now = Date.now();
-    return [g.next, g.live].some((x) => {
-      if (!x || !x.date || x.state === 'post' || (polled && polled.id === x.id && polled.state === 'post')) return false;
-      const k = new Date(x.date).getTime();
-      return now >= k - PRE_KICKOFF && now <= k + MAX_GAME;
-    });
+    return !!g.next && Date.now() >= kickoff(g.next) - PRE_KICKOFF;
   }
 
   function manageLivePolling() {
@@ -181,8 +191,8 @@
       chip.className = 'live-chip';
       chip.textContent = 'Offseason';
     }
-    const m = data.meta;
-    document.getElementById('updated-stamp').textContent = m && m.updatedAt ? `data ${timeAgo(m.updatedAt)}` : '';
+    const stamp = Math.max(liveAt, snapshotStamp ? new Date(snapshotStamp).getTime() : 0);
+    document.getElementById('updated-stamp').textContent = stamp ? `updated ${timeAgo(new Date(stamp).toISOString())}` : '';
   }
 
   function recordSummary() {
@@ -212,7 +222,7 @@
   // ---- weather alert banner --------------------------------------------
 
   function billsWeatherAlert() {
-    const w = data.weather;
+    const w = gameWeather();
     const banner = document.getElementById('weather-alert');
     if (!w || !w.weather || w.dome || !w.game) { banner.hidden = true; return; }
     const idx = gameHourIndex(w);
@@ -257,7 +267,7 @@
     const g = data.game || {};
     if (state === 'live' && g.live) return host.replaceChildren(heroLive(g.live));
     if (state === 'post' && g.live) return host.replaceChildren(heroFinal(g.live));
-    if (state === 'upcoming' && g.next) return host.replaceChildren(heroUpcoming(g.next));
+    if (state === 'upcoming' && g.next) { host.replaceChildren(heroUpcoming(g.next)); return tickCountdown(); }
     if (state === 'playoffs') return host.replaceChildren(heroPlayoffs());
     host.replaceChildren(heroOffseason());
   }
@@ -360,11 +370,13 @@
     root.replaceChildren(
       el('div#hero-wrap', {}, [el('div#hero')]),
       el('div.grid', {}, [
+        lastGameCard(),
         card('📰 Latest News', newsList(4), { link: '#news', linkText: 'All news →' }),
         card('📅 Schedule', miniSchedule(), { link: '#schedule', linkText: 'Full schedule →' }),
         card('🏆 AFC East', standingsTable(data.standings && data.standings.afcEast, true), { link: '#standings', linkText: 'Playoff picture →' }),
+        card('⭐ Team Leaders', leadersList(), { link: '#stats', linkText: 'All stats →' }),
         card('🤕 Injury Report', injuryList(5), { link: '#roster', linkText: 'Roster →' }),
-      ])
+      ].filter(Boolean))
     );
     renderHero();
     tickCountdown();
@@ -381,7 +393,9 @@
       const st = e.status || {};
       const done = st.state === 'post';
       const res = e.result;
-      return el('a.sch-row', { href: e.isHome ? '#matchup' : '#matchup' }, [
+      const isNext = data.game && data.game.next && data.game.next.id === e.id;
+      const href = done ? '#game/' + e.id : isNext ? '#matchup' : null;
+      return el(href ? 'a.sch-row' : 'div.sch-row', { href, title: done ? 'Game recap' : null }, [
         el('div.sch-wk', { text: weekShort(e) }),
         el('div.sch-where', { text: e.isHome ? 'vs' : '@' }),
         el('img.sch-logo', { src: opp.logo || teamLogo(opp.abbr), alt: opp.abbr || '' }),
@@ -408,7 +422,7 @@
     const list = (pick.length ? pick : sch.events.slice(0, 5)).map((e) => {
       const opp = e.opponent || {};
       const done = (e.status || {}).state === 'post';
-      return el('div.mini-row', {}, [
+      return el(done ? 'a.mini-row' : 'div.mini-row', { href: done ? '#game/' + e.id : null }, [
         el('span.mini-where', { text: (e.isHome ? 'vs ' : '@ ') }),
         el('img.mini-logo', { src: opp.logo || teamLogo(opp.abbr) }),
         el('span.mini-opp', { text: opp.abbr || 'BYE' }),
@@ -425,10 +439,9 @@
   function renderMatchup() {
     const root = document.getElementById('view');
     const g = data.game || {};
-    const n = g.next || (g.live && g.live.state !== 'post' ? null : null);
+    const n = g.next;
     if (!n) { root.replaceChildren(emptyCard('No upcoming game scheduled. Check back when the next slate drops. 🦬')); return; }
     const opp = n.opponent || {};
-    const w = data.weather;
     root.replaceChildren(
       el('div.matchup-hero', {}, [
         el('div.mt', {}, [el('img.mt-logo', { src: teamLogo('BUF') }), el('span', { text: 'Buffalo Bills' })]),
@@ -447,8 +460,14 @@
     tickCountdown();
   }
 
+  // The forecast we hold, if it's for the game we're showing.
+  function gameWeather() {
+    const w = data.weather, n = data.game && data.game.next;
+    return w && w.game && n && w.game.date === n.date ? w : null;
+  }
+
   function weatherCard() {
-    const w = data.weather;
+    const w = gameWeather();
     if (!w || !w.game) return emptyState('No game weather yet.');
     if (w.dome) return el('div.weather', {}, [el('div.wx-big', { text: '🏟️' }), el('div.wx-desc', { html: `<b>${esc(w.game.venue)}</b><br>Climate controlled — no weather worries indoors.` })]);
     if (!w.weather) return emptyState('Weather loads closer to game day.');
@@ -493,9 +512,9 @@
     const w = meetings.filter((m) => m.result === 'W').length;
     return el('div.h2h', {}, [
       el('div.h2h-big', { html: `<b>${w}-${meetings.length - w}</b> this season` }),
-      el('div', {}, meetings.map((m) => el('div.mini-row', {}, [
+      el('div', {}, meetings.map((m) => el('a.mini-row', { href: '#game/' + m.id }, [
         el(`span.mini-res.${m.result === 'W' ? 'win' : 'loss'}`, { text: `${m.result || 'T'} ${sc(m.score.us)}-${sc(m.score.them)}` }),
-        el('span.mini-date', { text: fmtDate(m.date, { month: 'short', day: 'numeric' }) }),
+        el('span.mini-date', { text: fmtDate(m.date, { month: 'short', day: 'numeric' }) + ' · Recap →' }),
       ]))),
     ]);
   }
@@ -533,11 +552,16 @@
         bigStat('Standing', (data.team && data.team.standingSummary) || '—'),
       ])));
     }
+    cards.push(card('⭐ Team Leaders', leadersList()));
+    cards.push(card('⚔️ Bills vs. Opponents', teamCompare()));
     cards.push(card('👥 Roster Composition', rosterBreakdown()));
     cards.push(card('🔗 Deep Stats', el('div.odds-links', {}, [
       el('a.btn.btn--sm', { href: 'https://www.espn.com/nfl/team/stats/_/name/buf/buffalo-bills', target: '_blank', rel: 'noopener', text: 'Full team stats on ESPN →' }),
     ])));
-    root.replaceChildren(el('div.grid', {}, cards));
+    root.replaceChildren(el('div.stack', {}, [
+      el('div.grid', {}, cards),
+      ...STAT_TABLES.map((t) => { const n = playerStatTable(t); return n && card(t.title, n); }).filter(Boolean),
+    ]));
   }
   const bigStat = (k, v) => el('div.bstat', {}, [el('div.bstat-v', { text: v }), el('div.bstat-k', { text: k })]);
 
@@ -566,14 +590,300 @@
 
   function playerGrid(items) {
     const sorted = (items || []).slice().sort((a, b) => (parseInt(a.jersey) || 999) - (parseInt(b.jersey) || 999));
-    return el('div.players', {}, sorted.map((p) => el('div.player', {}, [
-      p.headshot ? el('img.player-img', { src: p.headshot, alt: p.name, loading: 'lazy' }) : el('div.player-img.player-img--ph', { text: (p.position || '?') }),
-      el('div.player-meta', {}, [
-        el('div.player-name', { html: `<span class="jersey">#${esc(p.jersey || '–')}</span> ${esc(p.name)}` }),
-        el('div.player-sub', { text: `${p.position || ''} · ${p.height || ''} ${p.weight || ''} · ${p.age ? p.age + 'yo' : ''}` }),
-        el('div.player-sub.muted', { text: p.college ? '🎓 ' + p.college : '' }),
-      ]),
+    return el('div.players', {}, sorted.map((p) => {
+      const sum = playerSummary(p);
+      return el('button.player', { type: 'button', onclick: () => openPlayer(p.id) }, [
+        el('div.player-top', {}, [
+          headshot(p),
+          el('div.player-meta', {}, [
+            el('div.player-name', { html: `<span class="jersey">#${esc(p.jersey || '–')}</span> ${esc(p.name)}` }),
+            el('div.player-sub', { text: [p.position, p.height, p.weight, p.age && p.age + 'yo'].filter(Boolean).join(' · ') }),
+            el('div.player-sub', { text: p.college ? '🎓 ' + p.college : '' }),
+          ]),
+        ]),
+        statChips(p),
+        el('div.player-blurb', { text: sum.headline }),
+      ]);
+    }));
+  }
+
+  function headshot(p, big) {
+    const cls = big ? '.player-img--big' : '';
+    return p.headshot
+      ? el('img.player-img' + cls, { src: p.headshot, alt: '', loading: 'lazy' })
+      : el('div.player-img.player-img--ph' + cls, { text: p.position || '?' });
+  }
+
+  // ---- player stats -----------------------------------------------------
+
+  const playerStats = (id) => (data.players && data.players.players && data.players.players[id]) || null;
+  const rosterPlayer = (id) => ESPN.allPlayers(data.roster).find((p) => String(p.id) === String(id));
+  const seasonYear = () => String((data.schedule && data.schedule.season && data.schedule.season.year) || '');
+
+  // One stat from this season (or null), as ESPN displays it.
+  function stat(s, name) {
+    const row = s && s.year === seasonYear() && s.rows.find((r) => r.season);
+    const i = row ? s.names.indexOf(name) : -1;
+    return i < 0 ? null : row.stats[i];
+  }
+  const num = (v) => parseFloat(String(v == null ? '' : v).replace(/,/g, '')) || 0;
+
+  // The few numbers that matter for what this player does.
+  function highlights(p, s) {
+    const has = (n) => s && s.names.includes(n);
+    const pick = has('passingAttempts') ? [['YDS', 'passingYards'], ['TD', 'passingTouchdowns'], ['INT', 'interceptions'], ['RTG', 'QBRating']]
+      : has('totalTackles') ? [['TKL', 'totalTackles'], ['SACK', 'sacks'], ['INT', 'interceptions'], ['PD', 'passesDefended']]
+      : has('fieldGoalPct') ? [['FG', 'fieldGoalsMade-fieldGoalAttempts'], ['FG%', 'fieldGoalPct'], ['LONG', 'longFieldGoalMade'], ['PTS', 'totalKickingPoints']]
+      : has('punts') ? [['PUNTS', 'punts'], ['AVG', 'grossAvgPuntYards'], ['NET', 'netAvgPuntYards'], ['IN 20', 'puntsInside20']]
+      : /RB|FB/.test(p.position || '') ? [['RUSH', 'rushingYards'], ['AVG', 'yardsPerRushAttempt'], ['TD', 'rushingTouchdowns'], ['REC', 'receptions']]
+      : [['REC', 'receptions'], ['YDS', 'receivingYards'], ['AVG', 'yardsPerReception'], ['TD', 'receivingTouchdowns']];
+    const out = pick.map(([k, n]) => [k, stat(s, n)]).filter((x) => x[1] != null);
+    if (!out.length && s && s.gamesPlayed) out.push(['GAMES', s.gamesPlayed]);
+    return out;
+  }
+
+  function statChips(p, s) {
+    const h = highlights(p, s || playerStats(p.id));
+    if (!h.length) return el('div.chips.muted', { text: `No ${seasonYear()} stats` });
+    return el('div.chips', {}, h.map(([k, v]) => el('div.chip', {}, [el('b', { text: v }), el('span', { text: k })])));
+  }
+
+  // ESPN's latest player note, or a plain sentence from the roster.
+  function playerSummary(p, s) {
+    s = s || playerStats(p.id);
+    if (s && s.summary) return s.summary;
+    const yrs = p.experience ? `year ${p.experience}` : 'rookie season';
+    return { headline: `${p.positionName || p.position || 'Player'}${p.college ? ' out of ' + p.college : ''}, ${yrs} in the NFL.` };
+  }
+
+  function leaders() {
+    const all = ESPN.allPlayers(data.roster).map((p) => ({ p, s: playerStats(p.id) })).filter((x) => x.s);
+    const best = (label, unit, names, only) => {
+      const top = all.filter((x) => !only || x.s.names.includes(only))
+        .map((x) => ({ ...x, v: names.reduce((t, n) => t + num(stat(x.s, n)), 0) })).sort((a, b) => b.v - a.v)[0];
+      return top && top.v ? { label, unit, p: top.p, v: top.v.toLocaleString('en-US') } : null;
+    };
+    return [
+      best('Passing', 'yds', ['passingYards']), best('Rushing', 'yds', ['rushingYards']), best('Receiving', 'yds', ['receivingYards']),
+      best('Rush + rec TD', '', ['rushingTouchdowns', 'receivingTouchdowns']),
+      best('Tackles', '', ['totalTackles'], 'totalTackles'), best('Sacks', '', ['sacks'], 'totalTackles'), best('Interceptions', '', ['interceptions'], 'totalTackles'),
+    ].filter(Boolean);
+  }
+
+  function leadersList() {
+    const list = leaders();
+    if (!list.length) return emptyState('No player stats yet.');
+    return el('div', {}, list.map((l) => el('button.leader', { type: 'button', onclick: () => openPlayer(l.p.id) }, [
+      headshot(l.p),
+      el('div.inj-meta', {}, [el('div.player-sub', { text: l.label }), el('div.player-name', { text: l.p.name })]),
+      el('div.leader-v', { text: `${l.v}${l.unit ? ' ' + l.unit : ''}` }),
     ])));
+  }
+
+  const STAT_TABLES = [
+    { title: '🎯 Passing', key: 'passingAttempts', sort: 'passingYards', cols: [['CMP', 'completions'], ['ATT', 'passingAttempts'], ['PCT', 'completionPct'], ['YDS', 'passingYards'], ['TD', 'passingTouchdowns'], ['INT', 'interceptions'], ['RTG', 'QBRating']] },
+    { title: '🏃 Rushing', key: 'rushingAttempts', sort: 'rushingYards', cols: [['CAR', 'rushingAttempts'], ['YDS', 'rushingYards'], ['AVG', 'yardsPerRushAttempt'], ['TD', 'rushingTouchdowns'], ['LNG', 'longRushing']] },
+    { title: '🙌 Receiving', key: 'receptions', sort: 'receivingYards', cols: [['REC', 'receptions'], ['TGT', 'receivingTargets'], ['YDS', 'receivingYards'], ['AVG', 'yardsPerReception'], ['TD', 'receivingTouchdowns'], ['LNG', 'longReception']] },
+    { title: '🛡️ Defense', key: 'totalTackles', sort: 'totalTackles', cols: [['TOT', 'totalTackles'], ['SOLO', 'soloTackles'], ['SACK', 'sacks'], ['INT', 'interceptions'], ['PD', 'passesDefended'], ['FF', 'fumblesForced']] },
+  ];
+
+  function playerStatTable(t) {
+    const rows = ESPN.allPlayers(data.roster).map((p) => ({ p, s: playerStats(p.id) }))
+      .filter((x) => x.s && num(stat(x.s, t.key)) > 0)
+      .sort((a, b) => num(stat(b.s, t.sort)) - num(stat(a.s, t.sort)));
+    if (!rows.length) return null;
+    return dataTable(['Player'].concat(t.cols.map((c) => c[0])),
+      rows.map(({ p, s }) => [playerLink(p.id, p.name)].concat(t.cols.map((c) => stat(s, c[1]) || '–'))));
+  }
+
+  function dataTable(head, rows) {
+    return el('div.table-wrap', {}, [el('table.dt', {}, [
+      el('thead', {}, [el('tr', {}, head.map((h) => el('th', { text: h, scope: 'col' })))]),
+      el('tbody', {}, rows.map((r) => el('tr', {}, r.map((c, i) => el(i ? 'td' : 'th', i ? {} : { scope: 'row' }, [c instanceof Node ? c : String(c == null ? '–' : c)]))))),
+    ])]);
+  }
+
+  const playerLink = (id, name) => (id ? el('button.plink', { type: 'button', text: name, onclick: () => openPlayer(id, name) }) : el('span', { text: name || '' }));
+
+  const COMPARE = [
+    ['Points / game', 'passing.totalPointsPerGame'], ['Total yards / game', 'passing.yardsPerGame'],
+    ['Passing yards / game', 'passing.netPassingYardsPerGame'], ['Rushing yards / game', 'rushing.rushingYardsPerGame'],
+    ['Third down %', 'miscellaneous.thirdDownConvPct'], ['Red zone TD %', 'miscellaneous.redzoneTouchdownPct'],
+    ['Sacks', 'defensive.sacks'], ['Takeaways', 'miscellaneous.totalTakeaways'],
+    ['Penalties–yards', 'miscellaneous.totalPenaltiesYards', true],
+  ];
+  function teamCompare() {
+    const t = data.teamstats;
+    if (!t || !t.us) return emptyState('Team stats unavailable.');
+    return compareRows('BUF', 'OPP', COMPARE.map(([label, k, low]) => [label, t.us[k], (t.opp || {})[k], low]));
+  }
+
+  // Two-sided comparison; the better side is bold. low = smaller is better,
+  // rate = values are "made-attempted", so compare percentages.
+  function compareRows(a, b, rows) {
+    return el('div.cmp', {}, [el('div.cmp-row.cmp-head', {}, [el('span', { text: a }), el('span'), el('span', { text: b })])].concat(
+      rows.filter((r) => r[1] != null && r[2] != null).map(([label, x, y, low, rate]) => {
+        const val = (v) => { const [m, a] = String(v).split('-'); return rate ? num(m) / (num(a) || 1) : num(v); };
+        const d = (val(x) - val(y)) * (low ? -1 : 1);
+        const tidy = (v) => (/^\d+\.\d+$/.test(v) ? num(v).toFixed(1) : v);
+        return el('div.cmp-row', {}, [el(d > 0 ? 'b' : 'span', { text: tidy(x) }), el('span.cmp-k', { text: label }), el(d < 0 ? 'b' : 'span', { text: tidy(y) })]);
+      })));
+  }
+
+  // ---- player detail (dialog, so the page behind keeps its place) --------
+
+  let openId = null;
+  function openPlayer(id, name) {
+    const dlg = document.getElementById('player-dialog');
+    openId = String(id);
+    const p = rosterPlayer(id) || { id, name: name || 'Player' };
+    const draw = (s, loading) => dlg.replaceChildren(playerDetail(p, s, loading));
+    const have = playerStats(id);
+    draw(have, !have);
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+    ESPN.player(id).then((s) => {
+      if (data.players && data.players.players) data.players.players[id] = s;
+      if (openId === String(id) && dlg.open) draw(s);
+    }).catch(() => { if (!have && openId === String(id)) draw(null); });
+  }
+
+  function playerDetail(p, s, loading) {
+    const inj = ((data.injuries && data.injuries.injuries) || []).find((x) => x.athlete && String(x.athlete.id) === String(p.id));
+    const sum = playerSummary(p, s);
+    const bio = [p.positionName || p.position, p.height, p.weight, p.age && `Age ${p.age}`, p.college].filter(Boolean).join(' · ');
+    const kids = [
+      el('button.dlg-close', { type: 'button', 'aria-label': 'Close', text: '✕', onclick: () => document.getElementById('player-dialog').close() }),
+      el('div.pd-head', {}, [
+        headshot(p, true),
+        el('div', {}, [
+          el('h2.pd-name', { html: `${p.jersey ? `<span class="jersey">#${esc(p.jersey)}</span> ` : ''}${esc(p.name)}` }),
+          el('div.player-sub', { text: bio }),
+          inj ? el('div.pd-inj', {}, [el(`span.inj-status.${injClass(inj.status)}`, { text: [inj.status, inj.detail].filter(Boolean).join(' · ') })]) : null,
+        ]),
+      ]),
+    ];
+    if (loading) kids.push(el('div.state.state--loading', { text: 'Loading stats…' }));
+    else {
+      kids.push(statChips(p, s));
+      kids.push(el('h3', { text: 'Summary' }), el('p', {}, [el('b', { text: sum.headline })]));
+      if (sum.story) kids.push(el('p', { text: sum.story }));
+      if (sum.date) kids.push(el('p.muted.small', { text: `ESPN / RotoWire · ${fmtDate(sum.date + 'T12:00:00Z', { month: 'long', day: 'numeric', year: 'numeric' })}` }));
+    }
+    if (s && s.awards.length) kids.push(el('h3', { text: 'Awards' }), el('p', { text: s.awards.map((a) => `${a.name}${a.seasons ? ` (${a.seasons.join(', ')})` : ''}`).join(' · ') }));
+    if (s && s.rows.length) {
+      kids.push(el('h3', { text: 'Stats' }), dataTable([''].concat(s.rows.map((r) => r.label)),
+        s.titles.map((t, i) => [t].concat(s.rows.map((r) => r.stats[i])))));
+    }
+    if (s) s.games.forEach((g) => {
+      kids.push(el('h3', { text: `Recent games · ${g.title}` }), dataTable(['Game', 'Result'].concat(g.labels),
+        g.rows.map((r) => [`${r.week ? 'W' + r.week + ' ' : ''}${r.opp}`, `${r.result || ''} ${r.score || ''}`.trim()].concat(r.stats))));
+    });
+    kids.push(el('p', {}, [el('a.btn.btn--sm', { href: `https://www.espn.com/nfl/player/_/id/${encodeURIComponent(p.id)}`, target: '_blank', rel: 'noopener', text: 'Full profile on ESPN →' })]));
+    return el('div.pd', {}, kids);
+  }
+
+  const injClass = (st) => (/Out|IR|Injured Reserve|Doubtful|Suspen|Unable/i.test(st || '') ? 'out' : /Question/i.test(st || '') ? 'q' : 'ok');
+
+  // ---- game recap -------------------------------------------------------
+
+  async function loadRecap(id) {
+    if (recaps[id]) return recaps[id];
+    const saved = await getSnapshot('recaps/' + encodeURIComponent(id));
+    let r = saved && saved.state === 'post' ? saved : null;
+    // Not published yet, or published before ESPN's story was written.
+    if (!r || !r.headline) {
+      try { r = await ESPN.recap(id); } catch (e) { if (!r) throw e; }
+    }
+    if (r.state === 'post') recaps[id] = r;
+    return r;
+  }
+
+  function recapText(r) {
+    if (r.headline) return { head: r.headline, body: r.description };
+    const d = r.us.score - r.them.score;
+    const top = r.us.leaders.slice(0, 3).map((l) => `${l.name} (${l.line})`).join(', ');
+    return {
+      head: `Bills ${d > 0 ? 'beat' : d < 0 ? 'lost to' : 'tied'} the ${r.them.name}, ${r.us.score}–${r.them.score}`,
+      body: top ? `Top performers: ${top}.` : '',
+    };
+  }
+
+  function lastFinal() {
+    const done = ((data.schedule && data.schedule.events) || []).filter((e) => (e.status || {}).state === 'post');
+    return done.sort((a, b) => kickoff(a) - kickoff(b))[done.length - 1] || null;
+  }
+
+  function lastGameCard() {
+    const e = lastFinal();
+    if (!e) return null;
+    const r = recaps[e.id];
+    if (!r) loadRecap(e.id).then(() => { if (currentTab() === 'home') render(); }).catch(() => {});
+    const t = r && recapText(r);
+    return card(`🏈 Last Game · ${weekShort(e)}`, el('div', {}, [
+      el('a.mini-row', { href: '#game/' + e.id }, [
+        el('span.mini-where', { text: e.isHome ? 'vs' : '@' }),
+        el('img.mini-logo', { src: e.opponent.logo, alt: '' }),
+        el('span.mini-opp', { text: e.opponent.name }),
+        el(`span.mini-res.${e.result === 'W' ? 'win' : 'loss'}`, { text: `${e.result || 'T'} ${sc(e.score.us)}-${sc(e.score.them)}` }),
+      ]),
+      t ? el('p.recap-head', { text: t.head }) : null,
+      t && t.body ? el('p.muted.small', { text: t.body }) : null,
+      r ? el('div', {}, r.us.leaders.slice(0, 3).map((l) => el('div.mini-row', {}, [playerLink(l.id, l.name), el('span.mini-date', { text: l.line })]))) : null,
+    ]), { link: '#game/' + e.id, linkText: 'Full recap →' });
+  }
+
+  function renderGame(id) {
+    const root = document.getElementById('view');
+    if (recaps[id]) return root.replaceChildren(gamePage(recaps[id]));
+    setState(root, 'loading', 'Loading the recap…');
+    const here = () => location.hash === '#game/' + id;
+    loadRecap(id).then((r) => { if (here()) root.replaceChildren(gamePage(r)); })
+      .catch(() => { if (here()) root.replaceChildren(emptyCard('That recap isn’t available right now.')); });
+  }
+
+  const BOX = [
+    ['Total yards', 'totalYards'], ['Yards / play', 'yardsPerPlay'], ['Passing', 'netPassingYards'], ['Rushing', 'rushingYards'],
+    ['First downs', 'firstDowns'], ['Third downs', 'thirdDownEff', false, true], ['Red zone', 'redZoneAttempts', false, true], ['Turnovers', 'turnovers', true],
+    ['Penalties', 'totalPenaltiesYards', true], ['Possession', 'possessionTime'],
+  ];
+
+  function gamePage(r) {
+    const t = recapText(r);
+    const away = r.us.homeAway === 'away' ? r.us : r.them, home = away === r.us ? r.them : r.us;
+    const n = Math.max(away.periods.length, home.periods.length);
+    const q = (i) => (i < 4 ? String(i + 1) : i === 4 ? 'OT' : `${i - 3}OT`);
+    const line = (x) => [x.abbr].concat(Array.from({ length: n }, (_, i) => x.periods[i] || '0'), [el('b', { text: x.score })]);
+    const leaders = (x) => el('div', {}, [el('h3', { text: x.name })].concat(x.leaders.map((l) =>
+      el('div.leader-row', {}, [el('div.player-sub', { text: l.title }), playerLink(x === r.us ? l.id : null, l.name), el('div.small', { text: l.line })]))));
+    let period = 0;
+    const scoring = [];
+    r.scoring.forEach((p) => {
+      if (p.period !== period) { period = p.period; scoring.push(el('h3', { text: period > 4 ? 'Overtime' : ['1st', '2nd', '3rd', '4th'][period - 1] + ' quarter' })); }
+      scoring.push(el(`div.play${p.team === C.TEAM_ABBR ? '.play--us' : ''}`, {}, [
+        el('div', {}, [el('b', { text: `${p.team} · ${p.type || 'Score'}` }), el('div.small', { text: `${p.text} (${p.clock || ''})` })]),
+        el('div.play-score', { text: `${p.away}–${p.home}` }),
+      ]));
+    });
+    return el('div.stack', {}, [
+      el('a.card-link', { href: '#schedule', text: '← Schedule' }),
+      el('div.hero', {}, [
+        el('div.hero-tag', { text: (r.detail || 'Final').toUpperCase() }),
+        el('div.hero-score', {}, [scoreRow(r.us), el('div.score-sep', { text: '–' }), scoreRow(r.them)]),
+        el('div.hero-venue', { text: [fmtDate(r.date, { weekday: 'long', month: 'long', day: 'numeric' }), r.venue, r.attendance ? r.attendance.toLocaleString('en-US') + ' fans' : ''].filter(Boolean).join(' · ') }),
+      ]),
+      card('📝 Recap', el('div', {}, [
+        el('p.recap-head', { text: t.head }), t.body ? el('p', { text: t.body }) : null,
+        r.url ? el('a.btn.btn--sm', { href: r.url, target: '_blank', rel: 'noopener', text: 'Full story on ESPN →' }) : null,
+      ])),
+      el('div.grid', {}, [
+        card('🔢 By Quarter', dataTable([''].concat(Array.from({ length: n }, (_, i) => q(i)), ['T']), [line(away), line(home)])),
+        card('⭐ Leaders', el('div.two', {}, [leaders(r.us), leaders(r.them)])),
+        card('📈 Scoring', scoring.length ? el('div', {}, [el('p.muted.small', { text: `Score shown as ${away.abbr}–${home.abbr}` })].concat(scoring)) : emptyState('No scoring plays.')),
+        card('⚔️ Team Stats', compareRows('BUF', r.them.abbr, BOX.map(([label, k, low, rate]) => [label, r.us.stats[k], r.them.stats[k], low, rate]))),
+      ]),
+      ...r.box.map((c) => card(`Bills ${c.title}`, dataTable(['Player'].concat(c.labels), c.rows.map((x) => [playerLink(x.id, x.name)].concat(x.stats))))),
+    ]);
   }
 
   function injuryList(limit) {
@@ -581,8 +891,8 @@
     if (!inj.length) return el('p.muted', { text: 'No injuries reported. Healthy as it gets. 💪' });
     return el('div.injuries', {}, inj.slice(0, limit).map((x) => {
       const a = x.athlete || {};
-      const cls = /Out|IR|Doubtful/i.test(x.status || '') ? 'out' : /Question/i.test(x.status || '') ? 'q' : 'ok';
-      return el('div.injury', {}, [
+      const cls = injClass(x.status);
+      return el(a.id ? 'button.injury' : 'div.injury', { type: a.id ? 'button' : null, onclick: a.id ? () => openPlayer(a.id, a.name) : null }, [
         a.headshot ? el('img.inj-img', { src: a.headshot, alt: a.name, loading: 'lazy' }) : el('div.inj-img.player-img--ph', { text: a.position || '?' }),
         el('div.inj-meta', {}, [
           el('div.player-name', { text: a.name || 'Unknown' }),
@@ -687,12 +997,34 @@
     roster: renderRoster, standings: renderStandings, media: renderMedia, news: renderNews,
   };
 
+  const currentTab = () => location.hash.replace('#', '').split('/')[0] || 'home';
+
+  // Redraw the current view in place, without moving the reader.
+  function render() {
+    const [id, arg] = (location.hash.replace('#', '') || 'home').split('/');
+    if (id === 'game' && arg) renderGame(arg);
+    else (ROUTES[id] || renderHome)();
+    shown = signature();
+  }
+
   function route() {
-    const id = (location.hash.replace('#', '') || 'home');
-    const fn = ROUTES[id] || renderHome;
-    document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('tab--active', t.dataset.tab === id));
-    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
-    fn();
+    const id = currentTab();
+    const tab = id === 'game' ? 'schedule' : id;
+    document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('tab--active', t.dataset.tab === tab));
+    const dlg = document.getElementById('player-dialog');
+    if (dlg.open) dlg.close();
+    window.scrollTo(0, 0);
+    render();
+  }
+
+  const signature = () => location.hash + teamState() + JSON.stringify(data);
+
+  function updateUI() {
+    applyPolled();
+    renderHeader();
+    billsWeatherAlert();
+    manageLivePolling();
+    if (signature() !== shown) render();
   }
 
   // ---- init -------------------------------------------------------------
@@ -706,23 +1038,21 @@
     buildChrome();
     setupTheme();
     setState(document.getElementById('view'), 'loading', 'Loading the latest… 🦬');
-    await loadAll();
-    renderHeader();
-    billsWeatherAlert();
-    route();
-    manageLivePolling();
-
-    countdownTimer = setInterval(tickCountdown, C.refresh.countdown);
+    await loadSnapshots();
     window.addEventListener('hashchange', route);
+    const dlg = document.getElementById('player-dialog');
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    updateUI();
+    route();
+    refreshLive();
 
-    // Periodic snapshot refresh keeps every tab fresh (picks up the cron).
-    setInterval(async () => {
-      await loadAll();
-      renderHeader();
-      billsWeatherAlert();
-      manageLivePolling();
-      route(); // re-render current tab with fresh data
-    }, C.refresh.snapshots);
+    setInterval(tickCountdown, C.refresh.countdown);
+    setInterval(async () => { await loadSnapshots(); updateUI(); }, C.refresh.snapshots);
+    setInterval(() => { if (!document.hidden) refreshLive(); }, C.refresh.live);
+    // Coming back to the tab after a while: catch up right away.
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && Date.now() - liveAt > 60000) refreshLive();
+    });
   }
 
   function setupTheme() {
