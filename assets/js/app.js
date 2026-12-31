@@ -63,8 +63,31 @@
     if (g.live && g.live.state === 'in') return 'live';
     if (g.live && g.live.state === 'post' && isRecent(g.live.date)) return 'post';
     if (g.next) return 'upcoming';
+    if (awaitingPlayoffGame()) return 'playoffs';
     return 'offseason';
   }
+
+  // Still alive but no game on the books: first-round bye, or the next
+  // opponent isn't decided yet.
+  function awaitingPlayoffGame() {
+    const played = ((data.schedule && data.schedule.events) || []).filter((e) => (e.status || {}).state === 'post');
+    const last = played[played.length - 1];
+    if (!last || Date.now() - new Date(last.date).getTime() > 21 * 24 * 3600 * 1000) return false;
+    if (last.seasonType === 3) return last.result === 'W' && !/super bowl/i.test(last.weekText || '');
+    const us = ((data.standings && data.standings.afcEast) || []).find((x) => x.abbr === C.TEAM_ABBR);
+    return last.week >= 17 && !!us && parseInt(us.seed, 10) <= 7;
+  }
+
+  // Games without a set time carry a midnight-Eastern placeholder.
+  const timeTBD = (e) => /TBD/i.test((e.status && e.status.shortDetail) || '');
+  function whenText(e, opts) {
+    if (!timeTBD(e)) return fmtDate(e.date, opts);
+    const { hour, minute, ...day } = opts;
+    return fmtDate(e.date, { ...day, timeZone: 'America/New_York' }) + ' · Time TBD';
+  }
+  const PO_SHORT = { 1: 'WC', 2: 'DIV', 3: 'CONF', 5: 'SB' };
+  const weekShort = (e) => (e.seasonType === 3 ? PO_SHORT[e.week] || 'PO' : 'W' + (e.week || ''));
+  const weekLong = (e) => (e.seasonType === 3 ? (e.weekText || 'Playoffs').toUpperCase() : `WEEK ${e.week || ''}`);
   const isRecent = (iso) => iso && (Date.now() - new Date(iso).getTime()) < 24 * 3600 * 1000;
 
   // ---- live in-game polling (direct from ESPN) --------------------------
@@ -151,6 +174,9 @@
     } else if (g.next) {
       chip.className = 'live-chip';
       chip.innerHTML = `NEXT: ${esc(g.next.name)}`;
+    } else if (teamState() === 'playoffs') {
+      chip.className = 'live-chip';
+      chip.textContent = 'Playoffs';
     } else {
       chip.className = 'live-chip';
       chip.textContent = 'Offseason';
@@ -210,10 +236,13 @@
   function gameHourIndex(w) {
     if (!w.weather || !w.weather.hourly || !w.game) return -1;
     const times = w.weather.hourly.time;
+    // Forecast times are stadium-side local strings with no zone; without the
+    // offset they'd be read in the viewer's own time zone.
+    const off = (w.weather.utc_offset_seconds || 0) * 1000;
     const target = new Date(w.game.date).getTime();
     let best = -1, bestDiff = Infinity;
     for (let i = 0; i < times.length; i++) {
-      const diff = Math.abs(new Date(times[i]).getTime() - target);
+      const diff = Math.abs(new Date(times[i] + 'Z').getTime() - off - target);
       if (diff < bestDiff) { bestDiff = diff; best = i; }
     }
     return bestDiff < 6 * 3600 * 1000 ? best : -1;
@@ -229,6 +258,7 @@
     if (state === 'live' && g.live) return host.replaceChildren(heroLive(g.live));
     if (state === 'post' && g.live) return host.replaceChildren(heroFinal(g.live));
     if (state === 'upcoming' && g.next) return host.replaceChildren(heroUpcoming(g.next));
+    if (state === 'playoffs') return host.replaceChildren(heroPlayoffs());
     host.replaceChildren(heroOffseason());
   }
 
@@ -275,16 +305,27 @@
     const opp = n.opponent || {};
     const where = n.isHome ? 'vs' : '@';
     return el('div.hero.hero--up', {}, [
-      el('div.hero-tag', { text: `WEEK ${n.week || ''} · NEXT UP` }),
+      el('div.hero-tag', { text: `${weekLong(n)} · NEXT UP` }),
       el('div.hero-matchup', {}, [
         el('div.mt', {}, [el('img.mt-logo', { src: teamLogo('BUF') }), el('span', { text: 'Bills' })]),
         el('div.mt-vs', { text: where }),
         el('div.mt', {}, [el('img.mt-logo', { src: opp.logo || teamLogo(opp.abbr) }), el('span', { text: opp.name || opp.abbr || 'TBD' })]),
       ]),
-      el('div.hero-when', { text: fmtDate(n.date, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
-      el('div.countdown', { 'data-countdown': n.date }),
+      el('div.hero-when', { text: whenText(n, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
+      timeTBD(n) ? null : el('div.countdown', { 'data-countdown': n.date }),
       n.venue ? el('div.hero-venue', { text: `📍 ${n.venue.name}${n.venue.city ? ' · ' + n.venue.city + ', ' + (n.venue.state || '') : ''}` }) : null,
       el('div.hero-cta', {}, [el('a.btn.btn--primary', { href: '#matchup', text: '🔮 Full Matchup' }), el('a.btn', { href: C.tickets.ticketmaster, target: '_blank', rel: 'noopener', text: '🎟️ Tickets' })]),
+    ]);
+  }
+
+  function heroPlayoffs() {
+    const us = ((data.standings && data.standings.afcEast) || []).find((x) => x.abbr === C.TEAM_ABBR) || {};
+    return el('div.hero.hero--up', {}, [
+      el('div.hero-tag', { text: 'PLAYOFFS' }),
+      el('img.hero-biglogo', { src: teamLogo('BUF'), alt: 'Bills' }),
+      el('div.hero-when', { text: [recordSummary(), us.seed ? `AFC No. ${us.seed} seed` : ''].filter(Boolean).join(' · ') }),
+      el('div.hero-status', { text: 'Still in it. Next opponent and kickoff to be announced. 🦬' }),
+      el('div.hero-cta', {}, [el('a.btn.btn--primary', { href: '#standings', text: '🏆 Playoff Picture' })]),
     ]);
   }
 
@@ -341,11 +382,11 @@
       const done = st.state === 'post';
       const res = e.result;
       return el('a.sch-row', { href: e.isHome ? '#matchup' : '#matchup' }, [
-        el('div.sch-wk', { text: 'W' + (e.week || '') }),
+        el('div.sch-wk', { text: weekShort(e) }),
         el('div.sch-where', { text: e.isHome ? 'vs' : '@' }),
         el('img.sch-logo', { src: opp.logo || teamLogo(opp.abbr), alt: opp.abbr || '' }),
         el('div.sch-opp', { text: opp.abbr || 'BYE' }),
-        el('div.sch-info', { text: done ? '' : fmtDate(e.date, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
+        el('div.sch-info', { text: done ? '' : whenText(e, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) }),
         done
           ? el(`div.sch-result.${res === 'W' ? 'win' : res === 'L' ? 'loss' : 'tie'}`, { text: `${res || 'T'} ${sc(e.score.us)}-${sc(e.score.them)}` })
           : el('div.sch-result.upcoming', { text: (st.shortDetail || '').split(' - ').pop() || 'TBD' }),
@@ -394,8 +435,8 @@
         el('div.mt-vs', { text: n.isHome ? 'vs' : '@' }),
         el('div.mt', {}, [el('img.mt-logo', { src: opp.logo || teamLogo(opp.abbr) }), el('span', { text: opp.name || opp.abbr })]),
       ]),
-      el('div.matchup-when', { text: fmtDate(n.date, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + (n.venue ? ` · ${n.venue.name}` : '') }),
-      el('div.countdown.countdown--big', { 'data-countdown': n.date }),
+      el('div.matchup-when', { text: whenText(n, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + (n.venue ? ` · ${n.venue.name}` : '') }),
+      timeTBD(n) ? '' : el('div.countdown.countdown--big', { 'data-countdown': n.date }),
       el('div.grid', {}, [
         card('🌦️ Game Weather', weatherCard()),
         card('📊 Betting Odds', oddsCard(g, n)),
@@ -580,8 +621,9 @@
 
   function playoffPicture(afc) {
     if (!afc || !afc.length) return emptyState('No playoff data.');
-    const seeded = afc.filter((t) => parseInt(t.seed) >= 1 && parseInt(t.seed) <= 7);
-    const list = (seeded.length ? seeded : afc.slice(0, 7));
+    // No seeds means no picture: division order is not seeding, so don't guess.
+    const list = afc.filter((t) => parseInt(t.seed) >= 1 && parseInt(t.seed) <= 7);
+    if (!list.length) return emptyState('Playoff seeding is unavailable right now.');
     return el('div.playoff', {}, list.map((t, i) => {
       const seed = t.seed || (i + 1);
       const inField = parseInt(seed) <= 7;
