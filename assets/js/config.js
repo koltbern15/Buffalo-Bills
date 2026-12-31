@@ -7,17 +7,11 @@ window.BILLS = {
   // These are the reliable source the page renders from.
   snapshot: (name) => `data/${name}.json?t=${Math.floor(Date.now() / 60000)}`,
 
-  // Live ESPN endpoints hit directly from the browser for in-game freshness.
-  // CORS-friendly (Access-Control-Allow-Origin: *).
-  live: {
-    scoreboard: 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard',
-    summary: (id) => `https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=${id}`,
-  },
-
-  // How often to refresh (ms).
+  // How often to refresh (ms). Live requests go through assets/js/espn.js.
   refresh: {
-    snapshots: 60000,   // re-read committed JSON every minute (picks up cron)
-    liveGame: 20000,    // poll ESPN directly every 20s during a live game
+    snapshots: 60000,   // check whether newer committed JSON was published
+    live: 300000,       // re-fetch news, injuries, odds, standings… from the source
+    liveGame: 20000,    // poll the score during a game
     countdown: 1000,    // tick the kickoff clock every second
   },
 

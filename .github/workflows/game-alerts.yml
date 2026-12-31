@@ -1,0 +1,38 @@
+name: Game-day phone alerts
+
+# Off until the NTFY_TOPIC secret exists (see README). Each run exits within
+# seconds unless the Bills play in the next 10 hours.
+on:
+  schedule:
+    - cron: '5,35 * * * *' # best effort; GitHub may run it far less often
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: write # to start a follow-on run when a game outlasts the job limit
+
+concurrency:
+  group: game-alerts
+  cancel-in-progress: false
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      - id: alerts
+        run: node scripts/game-alerts.js
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+
+      - name: Continue in a new run
+        if: steps.alerts.outputs.again == 'true'
+        run: gh workflow run game-alerts.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}
