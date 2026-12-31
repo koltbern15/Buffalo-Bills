@@ -21,6 +21,7 @@ const TEAM_ABBR = 'BUF';
 const DATA_DIR = path.join(__dirname, '..', 'data');
 
 const SITE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl';
+const STANDINGS = 'https://site.api.espn.com/apis/v2/sports/football/nfl/standings';
 const CORE = 'https://sports.core.api.espn.com/v2/sports/football/leagues/nfl';
 const CDN = 'https://cdn.espn.com/core/nfl';
 
@@ -92,6 +93,15 @@ async function task(label, fn) {
   }
 }
 
+// ESPN sends scores as a plain string on the scoreboard but as
+// { value, displayValue } on the team schedule. Normalize to a number.
+function scoreValue(s) {
+  if (s == null || s === '') return null;
+  if (typeof s === 'object') s = s.value != null ? s.value : s.displayValue;
+  const n = Number(s);
+  return Number.isFinite(n) ? n : null;
+}
+
 // ---- individual sources -------------------------------------------------
 
 async function fetchTeam() {
@@ -112,7 +122,18 @@ async function fetchTeam() {
 
 async function fetchSchedule() {
   const d = await getJSON(`${SITE}/teams/${TEAM_ID}/schedule`);
-  const events = (d.events || []).map((e) => {
+  const year = (d.requestedSeason && d.requestedSeason.year) || (d.season && d.season.year);
+  // The default response is regular season only; playoff games are a separate
+  // request that has no events until a matchup is set. If it fails, keep the
+  // regular season rather than losing the whole schedule.
+  let post = [];
+  try {
+    const p = await getJSON(`${SITE}/teams/${TEAM_ID}/schedule?season=${year}&seasontype=3`);
+    post = p.events || [];
+  } catch (e) { console.error(`  postseason schedule: ${e.message}`); }
+  const seen = new Set();
+  const all = (d.events || []).concat(post).filter((e) => !seen.has(e.id) && seen.add(e.id));
+  const events = all.map((e) => {
     const c = (e.competitions && e.competitions[0]) || {};
     const comps = c.competitors || [];
     const home = comps.find((x) => x.homeAway === 'home') || {};
@@ -124,14 +145,16 @@ async function fetchSchedule() {
       date: e.date,
       name: e.shortName,
       week: e.week && e.week.number,
+      weekText: e.week && e.week.text,
       seasonType: e.seasonType && e.seasonType.type,
+      neutral: !!c.neutralSite,
       status: (c.status && c.status.type) || {},
       venue: c.venue ? { name: c.venue.fullName, city: c.venue.address && c.venue.address.city, state: c.venue.address && c.venue.address.state } : null,
       isHome: us.homeAway === 'home',
       opponent: them.team
         ? { abbr: them.team.abbreviation, name: them.team.displayName, logo: (them.team.logos && them.team.logos[0] && them.team.logos[0].href) || `https://a.espncdn.com/i/teamlogos/nfl/500/${(them.team.abbreviation || '').toLowerCase()}.png` }
         : null,
-      score: { us: us.score || null, them: them.score || null },
+      score: { us: scoreValue(us.score), them: scoreValue(them.score) },
       result: us.winner === true ? 'W' : them.winner === true ? 'L' : null,
       homeAbbr: home.team && home.team.abbreviation,
       awayAbbr: away.team && away.team.abbreviation,
@@ -174,15 +197,25 @@ async function fetchStandings() {
       wins: stats.wins, losses: stats.losses, ties: stats.ties,
       pct: stats.winPercent, pf: stats.pointsFor, pa: stats.pointsAgainst,
       diff: stats.differential, streak: stats.streak, home: stats.Home,
-      road: stats.Road, div: stats.vsDiv, conf: stats.vsConf,
+      road: stats.Road, div: stats['vs. Div.'] || stats.vsDiv, conf: stats['vs. Conf.'] || stats.vsConf,
       seed: stats.playoffSeed, gb: stats.gamesBehind,
     };
   };
+  // The CDN feed has the divisions but no playoff seeds; those come from here.
+  const seeds = {};
+  try {
+    const s = await getJSON(STANDINGS);
+    (s.children || []).forEach((conf) => ((conf.standings && conf.standings.entries) || []).forEach((ent) => {
+      const stat = (n) => ((ent.stats || []).find((x) => x.name === n) || {}).displayValue;
+      seeds[ent.team.abbreviation] = { seed: stat('playoffSeed'), clincher: stat('clincher') };
+    }));
+  } catch (e) { console.error(`  playoff seeds: ${e.message}`); }
   const out = { afcEast: [], afc: [], nfc: [] };
   confs.forEach((conf) => {
     const isAFC = /American/.test(conf.name);
     (conf.groups || []).forEach((div) => {
-      const entries = ((div.standings && div.standings.entries) || []).map(parseEntry);
+      const entries = ((div.standings && div.standings.entries) || []).map(parseEntry)
+        .map((e) => ({ ...e, ...seeds[e.abbr] }));
       if (div.name === 'AFC East') out.afcEast = entries;
       const bucket = isAFC ? out.afc : out.nfc;
       entries.forEach((e) => bucket.push({ ...e, division: div.name }));
@@ -271,6 +304,8 @@ async function fetchInjuries() {
   for (const s of settled) {
     if (s.status !== 'fulfilled') continue;
     const inj = s.value;
+    // ESPN keeps players on this list after they're cleared; skip those.
+    if (/^active$/i.test(inj.status || '')) continue;
     let athlete = null;
     if (inj.athlete && inj.athlete.$ref) {
       try {
@@ -292,7 +327,12 @@ async function fetchInjuries() {
 async function fetchWeather(nextGame) {
   if (!nextGame) { write('weather.json', { game: null }); return; }
   const hostAbbr = nextGame.isHome ? TEAM_ABBR : nextGame.homeAbbr;
-  const stadium = STADIUMS[hostAbbr] || STADIUMS.BUF;
+  // Neutral site (Super Bowl): the "home" team's stadium is the wrong place.
+  const venueName = nextGame.venue && nextGame.venue.name;
+  const stadium = nextGame.neutral
+    ? Object.values(STADIUMS).find((s) => s.name === venueName)
+    : STADIUMS[hostAbbr];
+  if (!stadium) { write('weather.json', { game: null }); return; }
   let weather = null;
   if (!stadium.dome) {
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${stadium.lat}&longitude=${stadium.lon}` +
