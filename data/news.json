@@ -1,9 +1,33 @@
 {
  "articles": [
   {
+   "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+   "description": "NFL players set the tone in Week 17 by arriving in style.",
+   "published": "2026-12-31T23:30:55Z",
+   "url": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+   "image": "https://a.espncdn.com/photo/2026/1231/r1766105_608x342_16-9.png",
+   "type": "Story"
+  },
+  {
+   "headline": "Bills notch 6 Pro Bowl nods for 2026 season",
+   "description": "Nick Suss details the Bills' six Pro Bowl nods for the 2026 season.",
+   "published": "2026-12-31T21:54:32Z",
+   "url": "https://www.espn.com/video/clip/_/id/50932389/bills-notch-6-pro-bowl-nods-2026-season",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Bills_notch_6_Pro_Bowl_nods_for_2026_season/dm_261231_Bills_notch_6_Pro_Bowl_nods_for_2026_season.jpg",
+   "type": "Media"
+  },
+  {
+   "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+   "description": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+   "published": "2026-12-31T21:37:25Z",
+   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
+   "type": "Eticket"
+  },
+  {
    "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
    "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
-   "published": "2026-12-31T20:22:37Z",
+   "published": "2026-12-31T21:31:18Z",
    "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
    "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
    "type": "Story"
@@ -95,14 +119,6 @@
    "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
    "image": "https://a.espncdn.com/photo/2026/1228/r1765119_608x342_16-9.jpg",
    "type": "Story"
-  },
-  {
-   "headline": "Live tracking 2026 NFL playoff picture post-Week 16: Bracket, seeds, draft order",
-   "description": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-   "published": "2026-12-29T20:07:34Z",
-   "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-   "image": "https://a.espncdn.com/photo/2026/1217/nfl_playoffprobabilities_tt_1296x729.jpg",
-   "type": "Eticket"
   },
   {
    "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
@@ -302,22 +318,6 @@
    "published": "2026-12-22T17:07:22Z",
    "url": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
    "image": "https://a.espncdn.com/photo/2026/1113/r1745160_608x342_16-9.jpg",
-   "type": "Story"
-  },
-  {
-   "headline": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
-   "description": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
-   "published": "2026-12-22T15:28:24Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft",
-   "image": "https://a.espncdn.com/photo/2026/1221/nfl_power_rankings_608x342.png",
-   "type": "Story"
-  },
-  {
-   "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
-   "description": "NFL players set the tone in Week 15 by arriving in style.",
-   "published": "2026-12-22T00:29:11Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-   "image": "https://a.espncdn.com/photo/2026/1222/r1763048_608x342_16-9.png",
    "type": "Story"
   }
  ]
