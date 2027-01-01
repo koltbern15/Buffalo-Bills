@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "headline": "Joe Brady for Coach of the Year? Josh Allen and the Bills certainly think so",
+   "description": "At 13-2 heading into Week 17, Brady in his first year already is tied for the most wins by a head coach in Buffalo.",
+   "published": "2027-01-01T11:00:12Z",
+   "url": "https://www.espn.com/nfl/story/_/id/50924441/bills-joe-brady-coach-year-josh-allen",
+   "image": "https://a.espncdn.com/photo/2026/1231/r1766042_608x342_16-9.jpg",
+   "type": "Story"
+  },
+  {
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 17",
+   "description": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 17. Who is trending toward a top-10 pick?",
+   "published": "2027-01-01T11:32:22Z",
+   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
+   "type": "Story"
+  },
+  {
+   "headline": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
+   "description": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
+   "published": "2027-01-01T13:15:16Z",
+   "url": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765800_2_608x342_16-9.jpg",
+   "type": "Story"
+  },
+  {
    "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
    "description": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
    "published": "2027-01-01T04:53:18Z",
@@ -126,14 +150,6 @@
    "published": "2026-12-29T15:52:36Z",
    "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
    "image": "https://a.espncdn.com/photo/2026/1228/nfl_power_rankings_608x342.png",
-   "type": "Story"
-  },
-  {
-   "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
-   "description": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-   "published": "2026-12-29T11:43:03Z",
-   "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-   "image": "https://a.espncdn.com/photo/2026/0601/r1666608_608x342_16-9.jpg",
    "type": "Story"
   },
   {
@@ -302,22 +318,6 @@
    "published": "2026-12-23T16:44:27Z",
    "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026",
    "image": "https://a.espncdn.com/photo/2026/1222/nfl_107-skills_16x9.jpg",
-   "type": "Story"
-  },
-  {
-   "headline": "Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype",
-   "description": "With a Christmas showdown in Denver looming, Buffalo is downplaying a game with a ton of playoff implications.",
-   "published": "2026-12-23T11:00:12Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50851504/bills-broncos-matchup-afc-no-1-seed",
-   "image": "https://a.espncdn.com/photo/2026/1221/r1762985_608x342_16-9.jpg",
-   "type": "Story"
-  },
-  {
-   "headline": "NFL Week 16 playoff picture: Clinching scenarios for postseason spots, divisions",
-   "description": "Four teams have clinched playoff spots and division titles. Here's how five more can get into the postseason in Week 16, plus scenarios for the two 1-seeds.",
-   "published": "2026-12-22T17:07:22Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50850102/nfl-playoff-picture-2026-clinching-scenarios-week-16",
-   "image": "https://a.espncdn.com/photo/2026/1113/r1745160_608x342_16-9.jpg",
    "type": "Story"
   }
  ]
