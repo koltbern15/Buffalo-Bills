@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "headline": "Khalil Shakir poised to clinch first 1,000-yard season",
+   "description": "Nick Suss previews Khalil Shakir's expanded role vs. the Dolphins with other Bills weapons out.",
+   "published": "2027-01-01T22:04:42Z",
+   "url": "https://www.espn.com/video/clip/_/id/50940602/khalil-shakir-poised-clinch-first-1000-yard-season",
+   "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2027/0101/dm_270101_Khalil_Shakir_poised_to_clinch_first_1000_yard_season/dm_270101_Khalil_Shakir_poised_to_clinch_first_1000_yard_season.jpg",
+   "type": "Media"
+  },
+  {
+   "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+   "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+   "published": "2027-01-01T19:47:50Z",
+   "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+   "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
+   "type": "Story"
+  },
+  {
+   "headline": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+   "description": "The Bills will be without DJ Moore and Dawson Knox against the Dolphins.",
+   "published": "2027-01-01T21:09:09Z",
+   "url": "https://www.espn.com/nfl/story/_/id/50939377/bills-pass-game-doubt-no-1-seed-reach",
+   "image": "https://a.espncdn.com/photo/2026/1230/r1765786_600x400_3-2.jpg",
+   "type": "HeadlineNews"
+  },
+  {
    "headline": "Joe Brady for Coach of the Year? Josh Allen and the Bills certainly think so",
    "description": "At 13-2 heading into Week 17, Brady in his first year already is tied for the most wins by a head coach in Buffalo.",
    "published": "2027-01-01T11:00:12Z",
@@ -47,14 +71,6 @@
    "url": "https://www.espn.com/video/clip/_/id/50932389/bills-notch-6-pro-bowl-nods-2026-season",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Bills_notch_6_Pro_Bowl_nods_for_2026_season/dm_261231_Bills_notch_6_Pro_Bowl_nods_for_2026_season.jpg",
    "type": "Media"
-  },
-  {
-   "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
-   "description": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
-   "published": "2027-01-01T02:33:15Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
-   "image": "https://a.espncdn.com/photo/2026/1230/16x9.jpg",
-   "type": "Story"
   },
   {
    "headline": "The AFC's No. 1 seed is in Buffalo's grasp this weekend, and Bills can clinch with win at Dolphins",
@@ -303,22 +319,6 @@
    "url": "https://www.espn.com/video/clip/_/id/50867119/why-stephen-dismiss-mahomes-chiefs-comes-bills",
    "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1223/ss_20261223_104558984_3804531/ss_20261223_104558984_3804531.jpg",
    "type": "Media"
-  },
-  {
-   "headline": "NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-   "description": "Do the Denver comebacks point to clutchness or playoff concern? Will Drake Maye return for the Pats -- and when? And what's the latest on the coaching carousel?",
-   "published": "2026-12-23T20:31:15Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50858076/week-16-buzz-predictions-coaching-graziano-fowler-2026",
-   "image": "https://a.espncdn.com/photo/2026/1222/r1763351_608x342_16-9.jpg",
-   "type": "Story"
-  },
-  {
-   "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
-   "description": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
-   "published": "2026-12-23T16:44:27Z",
-   "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026",
-   "image": "https://a.espncdn.com/photo/2026/1222/nfl_107-skills_16x9.jpg",
-   "type": "Story"
   }
  ]
 }

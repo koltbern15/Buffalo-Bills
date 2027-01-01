@@ -1,27 +1,51 @@
 {
  "injuries": [
   {
-   "status": "Questionable",
-   "type": "questionable",
-   "detail": "Knee",
-   "date": "2026-12-31T21:51Z",
+   "status": "Out",
+   "type": "out",
+   "detail": "Thumb",
+   "date": "2027-01-01T22:38Z",
    "athlete": {
-    "id": "3915416",
-    "name": "DJ Moore",
-    "position": "WR",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
+    "id": "4688552",
+    "name": "Keleki Latu",
+    "position": "TE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
+   }
+  },
+  {
+   "status": "Out",
+   "type": "out",
+   "detail": "Ankle",
+   "date": "2027-01-01T20:28Z",
+   "athlete": {
+    "id": "3930086",
+    "name": "Dawson Knox",
+    "position": "TE",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
    }
   },
   {
    "status": "Questionable",
    "type": "questionable",
    "detail": "Hip",
-   "date": "2026-12-31T19:56Z",
+   "date": "2027-01-01T19:02Z",
    "athlete": {
     "id": "4385690",
     "name": "Dalton Kincaid",
     "position": "TE",
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png"
+   }
+  },
+  {
+   "status": "Out",
+   "type": "out",
+   "detail": "Knee",
+   "date": "2027-01-01T18:37Z",
+   "athlete": {
+    "id": "3915416",
+    "name": "DJ Moore",
+    "position": "WR",
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png"
    }
   },
   {
@@ -34,30 +58,6 @@
     "name": "DeWayne Carter",
     "position": "DT",
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426883.png"
-   }
-  },
-  {
-   "status": "Questionable",
-   "type": "questionable",
-   "detail": "Ankle",
-   "date": "2026-12-30T21:40Z",
-   "athlete": {
-    "id": "3930086",
-    "name": "Dawson Knox",
-    "position": "TE",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3930086.png"
-   }
-  },
-  {
-   "status": "Questionable",
-   "type": "questionable",
-   "detail": "Knee",
-   "date": "2026-12-30T21:28Z",
-   "athlete": {
-    "id": "4362506",
-    "name": "Greg Rousseau",
-    "position": "LB",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362506.png"
    }
   },
   {
@@ -82,18 +82,6 @@
     "name": "Joshua Palmer",
     "position": "WR",
     "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242433.png"
-   }
-  },
-  {
-   "status": "Questionable",
-   "type": "questionable",
-   "detail": "Thumb",
-   "date": "2026-12-29T12:07Z",
-   "athlete": {
-    "id": "4688552",
-    "name": "Keleki Latu",
-    "position": "TE",
-    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688552.png"
    }
   },
   {
